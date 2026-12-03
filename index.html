@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HABGDB — Harmful Algal Bloom Genomic Database</title>
+<style>
+  :root { --fg:#1f2937; --muted:#475569; --accent:#7c3aed; --rule:#e2e8f0; }
+  html { color-scheme: light; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    color: var(--fg); max-width: 44rem; margin: 3rem auto; padding: 0 1.25rem 4rem;
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; letter-spacing: -0.01em; }
+  .subtitle { color: var(--muted); font-size: 0.95rem; font-style: italic; margin-bottom: 2rem; }
+  h2 { margin-top: 2.5rem; font-size: 1.15rem; color: var(--accent); border-bottom: 1px solid var(--rule); padding-bottom: 0.35rem; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { border-bottom-color: var(--accent); }
+  .card-list { display: grid; gap: 1rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+  .card {
+    border: 1px solid var(--rule); border-radius: 8px; padding: 1rem 1.25rem;
+    background: #fcfcfd;
+  }
+  .card h3 { font-size: 1rem; margin: 0 0 0.25rem; }
+  .card p  { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.9rem; }
+  .meta { font-size: 0.8rem; color: var(--muted); margin-top: 0.5rem; }
+  code { font-family: "JetBrains Mono", ui-monospace, monospace; background: #f1f5f9; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.85em; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--rule); padding-top: 1rem; }
+</style>
+</head>
+<body>
+
+<h1>HABGDB</h1>
+<div class="subtitle">The <strong>Harmful Algal Bloom Genomic Database</strong>: the IOC-UNESCO harmful microalgae, tiered by the NCBI sequence resources available for each species.</div>
+
+<h2>What this is</h2>
+<p>
+Detecting harmful algal bloom species in shotgun metagenomes needs reference genomes for the species that matter. HABGDB takes the species from the <a href="https://www.marinespecies.org/hab/">IOC-UNESCO Taxonomic Reference List of Harmful Microalgae</a> and the non-toxigenic harmful list (Zingone &amp; Escalera 2025). It retrieves them the way <a href="https://sharksmhi.github.io/SHARK4R/articles/retrieve_hab_data.html">SHARK4R</a> does, links each species to the toxins the <a href="https://toxins.hais.ioc-unesco.org/">IOC-UNESCO Toxins database</a> attributes to it, and asks NCBI what sequence exists for it.
+</p>
+<p>
+HABGDB uses the same tier scheme and NCBI pipeline as <a href="https://github.com/rec3141/AISGDB">AISGDB</a> (aquatic invasive species) and <a href="https://github.com/rec3141/SARGDB">SARGDB</a> (species at risk). The toxin biosynthetic-gene-cluster panel that danaSeq's <code>nanopore_live</code> maps reads against is in <a href="https://rec3141.github.io/TOXGDB/">TOXGDB</a>, which used the HABGDB name until 2026-12-03.
+</p>
+
+<h2>Inventories</h2>
+<ul class="card-list">
+
+  <li class="card">
+    <h3><a href="habgdb_inventory.html">IOC-UNESCO harmful microalgae → NCBI genome inventory</a></h3>
+    <p>345 species, one row per accepted species: 283 toxin producers and 62 harmful non-toxic species. Each row is tiered against the NCBI Datasets v2 and Entrez APIs and shows the IOC toxin groups attributed to the species. You can filter by IOC list and class. Outputs: <a href="habgdb_inventory.tsv">TSV</a> · <a href="habgdb_inventory.json">JSON</a>.</p>
+    <div class="meta">345 species · 67 (19%) assembled WGS · 34 (10%) SRA WGS / no assembly · 67 (19%) transcriptome · 144 (42%) markers-only · 33 (10%) absent · IOC snapshot 2026-12-03</div>
+  </li>
+
+  <li class="card">
+    <h3><a href="habgdb_toxins.tsv">IOC-UNESCO toxin table</a></h3>
+    <p>All 605 toxins in the IOC-UNESCO Toxins database, one row each: group, name, CAS, formula, InChIKey, HAEDAT id, human syndromes, producer species (WoRMS AphiaIDs) and the matching TOXGDB BGC reference where one exists.</p>
+  </li>
+
+</ul>
+
+<h2>Reproducing the inventory</h2>
+<pre style="background:#f1f5f9;padding:0.75rem 1rem;border-radius:4px;overflow-x:auto;font-size:0.85em"><code># refresh the IOC-UNESCO / WoRMS snapshots in data/ (optional)
+python3 fetch_ioc_lists.py
+
+# resolve NCBI names and tier every species (cached in build/)
+python3 habgdb_inventory.py</code></pre>
+
+<footer>
+Repo: <a href="https://github.com/rec3141/HABGDB">github.com/rec3141/HABGDB</a> ·
+Siblings: <a href="https://github.com/rec3141/TOXGDB">TOXGDB</a> · <a href="https://github.com/rec3141/AISGDB">AISGDB</a> · <a href="https://github.com/rec3141/SARGDB">SARGDB</a> ·
+Pipeline: <a href="https://github.com/rec3141/danaSeq">github.com/rec3141/danaSeq</a>
+</footer>
+
+</body>
+</html>

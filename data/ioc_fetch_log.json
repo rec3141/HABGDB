@@ -1,0 +1,24 @@
+{
+  "fetched_at": "2026-12-03T20:21:55Z",
+  "method": "Python port of SHARK4R R/hab_api_functions.R (get_hab_list, get_toxin_list)",
+  "files": {
+    "ioc_hab_taxlist.tsv": {
+      "url": "https://www.marinespecies.org/hab/aphia.php?p=export&what=taxlist",
+      "method": "POST export form (all columns)",
+      "rows": 905,
+      "sha256": "f48cdbe6016dd6e7e7a197a2875714618af0a23576ddfadc131ec441c1da6d37"
+    },
+    "ioc_harmful_nontoxic.tsv": {
+      "url": "https://www.marinespecies.org/aphia.php?p=taxlist&nType=Harmful+effects+and+toxins&nComp=contains&nName=Non-toxigenic+marine+microalgal+species&rSkips=0&adv=1",
+      "records_url": "https://www.marinespecies.org/rest/AphiaRecordsByAphiaIDs",
+      "search_hits": 67,
+      "rows": 67,
+      "sha256": "50bd0e1fbd8c4ebd623fbb66af883cb0e6fd6f2d705c5ba4b1f5bd4fb653da1f"
+    },
+    "ioc_toxins.json.gz": {
+      "url": "https://toxins.hais.ioc-unesco.org/api/toxins/",
+      "toxins": 605,
+      "sha256_uncompressed": "dc7eec4d941ca9261206af52595e7e23dcb5c13dd79ea69883dbc2f550fe141a"
+    }
+  }
+}

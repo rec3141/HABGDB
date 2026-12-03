@@ -1,0 +1,606 @@
+toxin_id	toxin_group	recommended_name	recommended_acronym	cas_number	formula	exact_mono_isotopic_mass	inchi_key	haedat_identifier	human_toxic_syndrome	producer_aphia_ids	producer_species	producers_on_hab_list	toxgdb_ref
+603	Anatoxin	10-OH-H2-anatoxin-a											anatoxin_a
+604	Anatoxin	10-OH-H2-homoanatoxin-a											anatoxin_a
+605	Anatoxin	10-OH-anatoxin-a											anatoxin_a
+606	Anatoxin	10-OH-homoanatoxin-a											anatoxin_a
+596	Anatoxin	11-carboxyanatoxin-a											anatoxin_a
+591	Anatoxin	2,3-dihydroanatoxin-a	H2ATX										anatoxin_a
+592	Anatoxin	2,3-dihydrohomoanatoxin-a	H2hATX										anatoxin_a
+598	Anatoxin	3-OH-anatoxin-a											anatoxin_a
+599	Anatoxin	3-OH-homoanatoxin-a											anatoxin_a
+600	Anatoxin	CH3O-anatoxin-a											anatoxin_a
+601	Anatoxin	CH3O-homoanatoxin-a											anatoxin_a
+602	Anatoxin	CH3SH-anatoxin-a											anatoxin_a
+595	Anatoxin	N-acetylanatoxin-a											anatoxin_a
+589	Anatoxin	N-methylanatoxin-a	M-AnTX										anatoxin_a
+587	Anatoxin	anatoxin-a	ATX										anatoxin_a
+597	Anatoxin	carboxyhomoanatoxin-a											anatoxin_a
+593	Anatoxin	epoxyanatoxin-a											anatoxin_a
+594	Anatoxin	epoxyhomoanatoxin-a											anatoxin_a
+588	Anatoxin	homoanatoxin-a	hATX										anatoxin_a
+590	Anatoxin	noranatoxin-a											anatoxin_a
+2	Azaspiracid	Azaspiracid-1	AZA-1	214899-21-5	C47H71NO12	841.49763	BVZWTQCTAVYACS-KVGHCGRPSA-N	http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=AZP&mapOnly=1	Azaspiracid Shellfish Poisoning	391509	Azadinium spinosum	391509	
+528	Azaspiracid	Azaspiracid-10	AZA-10		C47H71NO13	857.49254			Azaspiracid Shellfish Poisoning				
+529	Azaspiracid	Azaspiracid-11	AZA-11		C48H73NO13	871.50819			Azaspiracid Shellfish Poisoning	624513	Azadinium poporum	624513	
+530	Azaspiracid	Azaspiracid-12	AZA-12		C48H73NO13	871.50819			Azaspiracid Shellfish Poisoning				
+531	Azaspiracid	Azaspiracid-13	AZA-13		C46H69NO14	859.47181			Azaspiracid Shellfish Poisoning				
+532	Azaspiracid	Azaspiracid-14	AZA-14		C47H71NO14	873.48746			Azaspiracid Shellfish Poisoning				
+533	Azaspiracid	Azaspiracid-15	AZA-15		C47H71NO14	873.48746			Azaspiracid Shellfish Poisoning				
+534	Azaspiracid	Azaspiracid-16	AZA-16		C48H73NO14	887.5			Azaspiracid Shellfish Poisoning				
+535	Azaspiracid	Azaspiracid-17	AZA-17		C47H69NO14	871.47181	PJNXFLIXJMYNEJ-BVCOPVJQSA-N		Azaspiracid Shellfish Poisoning				
+563	Azaspiracid	Azaspiracid-18	AZA-18										
+537	Azaspiracid	Azaspiracid-19	AZA-19		C48H71NO14	885.48746	GDGNAKSMOSAOSA-LMGDDPOQSA-N		Azaspiracid Shellfish Poisoning				
+468	Azaspiracid	Azaspiracid-2	AZA-2		C48H73NO12	855.5133	FWMJPUBOGPIFOU-ITRIPTHSSA-N		Azaspiracid Shellfish Poisoning	391509;624513;729889	Azadinium spinosum; Azadinium poporum; Amphidoma languida	391509;624513;729889	
+564	Azaspiracid	Azaspiracid-20	AZA-20										
+538	Azaspiracid	Azaspiracid-21	AZA-21		C47H69NO15	887.46672			Azaspiracid Shellfish Poisoning				
+567	Azaspiracid	Azaspiracid-22	AZA-22										
+568	Azaspiracid	Azaspiracid-23	AZA-23		C48H71NO15	901.4818			Azaspiracid Shellfish Poisoning				
+570	Azaspiracid	Azaspiracid-24	AZA-24										
+571	Azaspiracid	Azaspiracid-25	AZA-25		C46H67NO11	809.4709			Azaspiracid Shellfish Poisoning				
+611	Azaspiracid	Azaspiracid-26	AZA-26		C46H65NO12	823.4501			Azaspiracid Shellfish Poisoning				
+541	Azaspiracid	Azaspiracid-27	AZA-27		C47H69NO11	823.4865			Azaspiracid Shellfish Poisoning				
+612	Azaspiracid	Azaspiracid-28	AZA-28		C47H67NO12	837.4658			Azaspiracid Shellfish Poisoning				
+574	Azaspiracid	Azaspiracid-29	AZA-29		C47H71NO12	841.4971			Azaspiracid Shellfish Poisoning				
+469	Azaspiracid	Azaspiracid-3	AZA3	265996-93-8	C46H69NO12	827.48198	XGHMSEQYABFWLF-CXNMSKCESA-N		Azaspiracid Shellfish Poisoning				
+575	Azaspiracid	Azaspiracid-30	AZA-30		C48H73NO12	855.5127			Azaspiracid Shellfish Poisoning				
+576	Azaspiracid	Azaspiracid-31	AZA-31						Azaspiracid Shellfish Poisoning				
+577	Azaspiracid	Azaspiracid-32	AZA-32		C49H75NO12	869.5284			Azaspiracid Shellfish Poisoning				
+578	Azaspiracid	Azaspiracid-33	AZA-33		C41H65NO9	715.4654			Azaspiracid Shellfish Poisoning	391509	Azadinium spinosum	391509	
+579	Azaspiracid	Azaspiracid-34	AZA-34		C45H69NO12	815.482			Azaspiracid Shellfish Poisoning	391509	Azadinium spinosum	391509	
+581	Azaspiracid	Azaspiracid-35	AZA-35		C46H71NO12	829.4971			Azaspiracid Shellfish Poisoning	391509	Azadinium spinosum	391509	
+582	Azaspiracid	Azaspiracid-36	AZA-36		C47H71NO13	857.49254			Azaspiracid Shellfish Poisoning	624513	Azadinium poporum	624513	
+583	Azaspiracid	Azaspiracid-37	AZA-37		C46H71NO13	845.49254			Azaspiracid Shellfish Poisoning	624513	Azadinium poporum	624513	
+584	Azaspiracid	Azaspiracid-38	AZA-38		C46H71NO12	829.49763			Azaspiracid Shellfish Poisoning	729889	Amphidoma languida	729889	
+585	Azaspiracid	Azaspiracid-39	AZA-39		C45H69NO12	815.48198			Ciguatera Poisoning	729889	Amphidoma languida	729889	
+470	Azaspiracid	Azaspiracid-4	AZA-4		C46H69NO13	843.47689			Azaspiracid Shellfish Poisoning				
+613	Azaspiracid	Azaspiracid-44	AZA-44		C47H69NO15	887.4662			Azaspiracid Shellfish Poisoning				
+614	Azaspiracid	Azaspiracid-45	AZA-45		C48H71NO15	901.4818			Azaspiracid Shellfish Poisoning				
+615	Azaspiracid	Azaspiracid-46	AZA-46		C47H69NO16	903.4611			Azaspiracid Shellfish Poisoning				
+616	Azaspiracid	Azaspiracid-47	AZA-47		C48H71NO16	917.4767			Azaspiracid Shellfish Poisoning				
+617	Azaspiracid	Azaspiracid-48	AZA-48		C46H67NO12	825.4658			Azaspiracid Shellfish Poisoning				
+618	Azaspiracid	Azaspiracid-49	AZA-49		C47H69NO12	839.4814			Azaspiracid Shellfish Poisoning				
+471	Azaspiracid	Azaspiracid-5	AZA-5		C46H69NO13	843.47689			Azaspiracid Shellfish Poisoning				
+472	Azaspiracid	Azaspiracid-6	AZA-6		C47H71NO12	839.51836			Azaspiracid Shellfish Poisoning				
+619	Azaspiracid	Azaspiracid-60	AZA-60		C46H67NO12	825.4658			Azaspiracid Shellfish Poisoning				
+620	Azaspiracid	Azaspiracid-61	AZA-61		C47H69NO12	839.4814			Azaspiracid Shellfish Poisoning				
+621	Azaspiracid	Azaspiracid-65	AZA-65		C47H71NO13	857.492			Azaspiracid Shellfish Poisoning				
+622	Azaspiracid	Azaspiracid-66	AZA-66		C48H73NO14	871.5076			Azaspiracid Shellfish Poisoning				
+623	Azaspiracid	Azaspiracid-67	AZA-67		C47H71NO14	873.4869			Azaspiracid Shellfish Poisoning				
+624	Azaspiracid	Azaspiracid-68	AZA-68		C48H73NO14	887.5026			Azaspiracid Shellfish Poisoning				
+525	Azaspiracid	Azaspiracid-7	AZA-7		C47H71NO13	857.49254			Azaspiracid Shellfish Poisoning				
+526	Azaspiracid	Azaspiracid-8	AZA-8		C47H71NO13	857.49254			Azaspiracid Shellfish Poisoning				
+527	Azaspiracid	Azaspiracid-9	AZA-9		C48H73NO12	855.51328			Azaspiracid Shellfish Poisoning				
+586	Azaspiracid	Azaspriracid-40	AZA-40		C47H71NO12	841.49763			Azaspiracid Shellfish Poisoning	624513	Azadinium poporum	624513	
+635	Brevetoxin	27S, 28R epoxy brevetoxin B (= PbTx-6)	27, 28-epoxy-BTX-B										
+610	Brevetoxin	37-O acetate brevetoxin B (= PbTx-5 = BTX-5 = GB-5)	37-O-acetate BTX-B		C52H72O15	936.48712	TUNQZXMSQOZOOQ-PRICFVRHSA-N						
+642	Brevetoxin	41-dihydro, 42-dihydro brevetoxin B (= PbTX-9)	tetrahydro-BTX-B										
+609	Brevetoxin	42-dihydro brevetoxin B (= PbTx-3 = BTX-3 = GB-3)	42-dihydro BTX-B		C50H72O14	896.49221	BKMHDYJRAAJTAD-FGRVLNGBSA-N						
+643	Brevetoxin	43-dihydro, 44-dihydro brevetoxin A (= PbTx-10)	tetrahydro-BTX-A										
+641	Brevetoxin	44-dihydro brevetoxin A (= PbTX-7)	44-dihydro-BTX-A										
+607	Brevetoxin	Brevetoxin A (=PbTx-1 = BTX-1 = GB-1)	BTX-A		C49H70O13	866.4816	MGVIMUPHKPHTKF-HQUFVKSZSA-N						
+608	Brevetoxin	Brevetoxin B (= PbTX-2 = GB-2 = BTX-2)	BTX-B		C50H70O14	894.4766	LYTCVQQGCSNFJU-FGRVLNGBSA-N	https://haedat.iode.org/browse-events/?q=karenia+brevis&nature=toxin&page=1	Neurotoxic Shellfish Poisoning	233020;233015	Karenia cristata; Karenia brevis	233020;233015	
+636	Brevetoxin	Brevetoxin B1	BTX-B1										
+637	Brevetoxin	Brevetoxin B2	BTX-B2										
+638	Brevetoxin	Brevetoxin B3	BTX-B3										
+633	Brevetoxin	Brevetoxin C (= PbTX-8)	BTX-C										
+639	Brevetoxin	N-myristoyl brevetoxin B2 (= BTX-B4 (a))	N-myristoyl BTX B2										
+640	Brevetoxin	N-palmitoyl brevetoxin B2 (= BTX-B4 (b))	N-palmitoyl BTX B2										
+26	Ciguatoxin	Caribbean Ciguatoxin-1	C-CTX1	193363-37-0	C62H92O19	1140.6233	WFCQOYJANLJDGJ-AWRGGPNBSA-N	http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=CFP	Ciguatera Poisoning	833053	Gambierdiscus silvae	833053	
+466	Ciguatoxin	Caribbean Ciguatoxin-3	C-CTX3	2800906-38-9	C62H94O19	1142.6389	JIAYBHFWDNTJFD-UUAAWTOFSA-N		Ciguatera Poisoning				
+467	Ciguatoxin	Caribbean Ciguatoxin-5	C-CTX5		C62H90O19	1138.6076	FXLDETAZHDUMMU-OYAXWEKPSA-N		Ciguatera Poisoning	833053;623628	Gambierdiscus silvae; Gambierdiscus caribaeus	833053;623628	
+658	Ciguatoxin	Pacific 2,3-dihydro 2,3‑dihydroxyciguatoxin 3C	2,3‑dihydroxy CTX3C										
+661	Ciguatoxin	Pacific 2,3‑dihydro‑2,3,51‑trihydroxyciguatoxin 3C	2,3,51‑(OH)3 CTX3C										
+659	Ciguatoxin	Pacific 2,3‑dihydro‑2‑hydroxyciguatoxin 3C	2‑hydroxy CTX3C										
+660	Ciguatoxin	Pacific 2,3‑dihydro‑51‑hydroxy‑2‑oxociguatoxin 3C	51‑OH‑2‑oxo CTX3C										
+655	Ciguatoxin	Pacific 4‑hydroxy‑7‑oxociguatoxin 1B	4‑hydroxy‑7‑oxoCTX1B										
+657	Ciguatoxin	Pacific 51‑hydroxyciguatoxin 3C	51‑hydroxy CTX3C										
+651	Ciguatoxin	Pacific 52‑epi‑54‑deoxyciguatoxin 1B (= CTX2)	52‑epi‑54‑deoxyCTX1B										
+650	Ciguatoxin	Pacific 54‑deoxyciguatoxin 1B (= CTX3)	54‑deoxy CTX1B										
+656	Ciguatoxin	Pacific 54‑deoxy‑50‑hydroxyciguatoxin 1B	54deoxy50hydroxyCTX1										
+653	Ciguatoxin	Pacific 7-oxociguatoxin 1B	7‑oxo CTX1B										
+654	Ciguatoxin	Pacific 7‑hydroxyciguatoxin 1B	7‑hydroxy CTX1B										
+662	Ciguatoxin	Pacific A‑seco‑2,3‑dihydro‑51‑hydroxyciguatoxin 3C	A‑seco‑51‑OH CTX3C										
+646	Ciguatoxin	Pacific Ciguatoxin 3C	P-CTX3C										
+647	Ciguatoxin	Pacific Ciguatoxin 4A (= scaritoxin = 52-epi-CTX4B)	P-CTX4A										
+645	Ciguatoxin	Pacific Ciguatoxin 4B	P-CTX4B										
+652	Ciguatoxin	Pacific M-seco ciguatoxin 4A/4B	M‑seco‑CTX4A/4B										
+663	Ciguatoxin	Pacific M‑seco‑ciguatoxin 3C	M‑seco‑CTX3C										
+664	Ciguatoxin	Pacific M‑seco‑ciguatoxin 3C methylacetal	M‑seco‑CTX3C 49-OCH3										
+648	Ciguatoxin	Pacific ciguatoxin 1A	P-CTX1A										
+644	Ciguatoxin	Pacific ciguatoxin 1B	P-CTX1B										
+649	Ciguatoxin	Pacific ciguatoxin 3B (= 49-epi-CTX3C)	P-CTX3B										
+180	Cylindrospermopsin	7-Deoxycylindrospermopsin	7-deoxyCYN										cylindrospermopsin
+179	Cylindrospermopsin	7-epi-Cylindrospermopsin	7-epi-CYN										cylindrospermopsin
+465	Cylindrospermopsin	Cylindrospermopsin	CYN	143545-90-8	C15H21N5O7S	415.116172	LHJPHMKIGRLKDR-VDPNAHCISA-N			146538;160567;1308940;146585;656423;609460;836508	Lyngbya; Aphanizomenon; Raphidiopsis raciborskii; Anabaena; Raphidiopsis curvata; Aphanizomenon flosaquae; Kamptonema	1308940;656423	cylindrospermopsin
+3	Domoic Acid	Domoic acid	DA	14277-97-5	C15H21NO6	311.13687	VZFRNCSOCOPNDB-FRRDOAHDSA-N	http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs	Amnesic Shellfish Poisoning				
+665	Domoic Acid	epi-domoic acid	epi-DA										
+672	Gambierdiscus-toxins	44-methylgambierone											
+675	Gambierdiscus-toxins	Dihydro-sulfo-gambierone											
+666	Gambierdiscus-toxins	Gambieric acid A	GA-A										
+667	Gambierdiscus-toxins	Gambieric acid B	GA-B										
+668	Gambierdiscus-toxins	Gambieric acid C	GA-C										
+669	Gambierdiscus-toxins	Gambieric acid D	GA-D										
+671	Gambierdiscus-toxins	Gambierol											
+670	Gambierdiscus-toxins	Gambierone											
+673	Gambierdiscus-toxins	Gambieroxide											
+674	Gambierdiscus-toxins	Sulfo-gambierone											
+556	Goniodomin	34-desmethylgoniodomin A	34-desMeGDA		C42H58O12	754.39283	LEJIUQVHVOTWGU-RGKLZDBOSA-N			109713	Alexandrium pseudogonyaulax	109713	
+557	Goniodomin	9-desemthyl-goniodomin A	9-desmeGDA		C42H58O12	754.39283	SNBWXDUBKXIRDO-LSZCIBPZSA-N						
+550	Goniodomin	Gomiodomin B	GDB		C43H60O12	768.41							
+548	Goniodomin	Goniodomin A	GDA	112923-40-7	C43H60O12	768.40848	UBLDAHNUOSMNHW-JYRVWZFOSA-N			109713;233440;231875;109715	Alexandrium pseudogonyaulax; Alexandrium hiranoi; Alexandrium monilatum; Alexandrium taylori	109713;233440;231875	
+553	Goniodomin	Goniodomin A seco acid	GDA-sa		C43H60O12	768.41	JSHIQCMMWBSBIH-QKVMJORQSA-N						
+551	Goniodomin	Goniodomin B	GDB		C43H60O12	768.40848	SUFFTSRDKPVOOK-CONSMQGSSA-N						
+552	Goniodomin	Goniodomin C	GDC		C43H62O13	786.42	JQDTWLIIYSLLLN-QPJIIYJHSA-N						
+555	Goniodomin	Goniodomin-C-seco acid	GDC-sa		C43H64O14	804.42961	VLORCHPSGNYEIW-QPJIIYJHSA-N						
+676	Gymnocin	Gymnocin A											
+677	Gymnocin	Gymnocin B											
+463	Gymnodimine	12-Methylgymnodimine-A	12-MeGYM-A		C33H47NO4	521.35051	IFJZMBMXBYAZGF-AGUKPVBSSA-N			109712	Alexandrium ostenfeldii	109712	
+464	Gymnodimine	12-Methylgymnodimine-B	12-Me-GYM-B		C33H47NO5	537.34542	LIQCBTBVLUNCBK-VRIDBTFQSA-N			109712	Alexandrium ostenfeldii	109712	
+462	Gymnodimine	16-Desmethylgymnodimine-D	16-desmethylGYM-D		C31H43NO5	509.31412	XVQXTSLXSFMQCE-ADHFKMMISA-N			109712	Alexandrium ostenfeldii	109712	
+12	Gymnodimine	Gymnodimine A	GYM-A		C32H45NO4	507.33486	DVXZVCNEGRKLMW-KQZYCKQJSA-N			246594;109712	Karenia selliformis; Alexandrium ostenfeldii	246594;109712	
+13	Gymnodimine	Gymnodimine-B	GYM-B		C32H45NO5	523.714	QVXVRMLMEOIRPY-UFQMMXIBSA-N			246594	Karenia selliformis	246594	
+14	Gymnodimine	Gymnodimine-C	GYM-C		C32H45NO5	523.32977	QVXVRMLMEOIRPY-XNUQZYIESA-N			246594	Karenia selliformis	246594	
+15	Gymnodimine	Gymnodimine-D	GYM-D		C32H45NO5	523.32977	FMHGCQPOFVARAI-SZARKWMASA-N			109712	Alexandrium ostenfeldii	109712	
+17	Gymnodimine	Gymnodimine-E	GYM-E		C31H43NO6	525.30904	FRPZJALYWYAASK-CGAYNJRRSA-N			109712	Alexandrium ostenfeldii	109712	
+686	Karenia brevisulcata toxin	Brevisculcenal A1	KBT-A1										
+680	Karenia brevisulcata toxin	Brevisulcatic acid 1	BSA-1										
+681	Karenia brevisulcata toxin	Brevisulcatic acid 2	BSA-2										
+682	Karenia brevisulcata toxin	Brevisulcatic acid 4	BSA-4										
+683	Karenia brevisulcata toxin	Brevisulcatic acid 5	BSA-5										
+688	Karenia brevisulcata toxin	Brevisulcatic acid 7	BSX-7										
+687	Karenia brevisulcata toxin	Brevisulcenal A2	KBT-A2										
+678	Karenia brevisulcata toxin	Brevisulcenal F	KBT-F										
+679	Karenia brevisulcata toxin	Brevisulcenal G	KBT-G										
+684	Karenia brevisulcata toxin	Brevisulcenal H	KBT-H										
+685	Karenia brevisulcata toxin	Brevisulcenal I	KBT-I										
+474	Lyngbyatoxin	Lyngbyatoxin-A	LTX-A		C27H39N3O2	437.3042	KISDGNGREAJPQR-OICBGKIFSA-N			836500;146585	Moorea; Anabaena		
+24	Maitotoxin	Desulfomaitotoxin	desulfoMTX1		C164H257O65SNa	3321.64232				233378	Gambierdiscus belizeanus	233378	
+25	Maitotoxin	Didehydrodemethyldesulfomaitotoxin			C163H253O65SNa	3305.61102				231798	Gambierdiscus		
+18	Maitotoxin	Maitotoxin 1	MTX1	59392-53-9	C164H258O68S2Na2	3423.58108				233377;231798;233382	Gambierdiscus australes; Gambierdiscus; Gambierdiscus toxicus	233377;233382	
+19	Maitotoxin	Maitotoxin 2	MTX2		not determined	3298.0				233382	Gambierdiscus toxicus	233382	
+20	Maitotoxin	Maitotoxin 4	MTX4		C157H239NO68S2Na2	3336.45113				579358	Gambierdiscus excentricus	579358	
+21	Maitotoxin	Maitotoxin 5	MTX5		C161H250O68S2Na2	3381.53413				233377	Gambierdiscus australes	233377	
+22	Maitotoxin	Maitotoxin 6	MTX6		C164H255O66SNa	3335.62159				889873	Gambierdiscus cheloniae	889873	
+23	Maitotoxin	Maitotoxin 7	MTX7		C165H257O67SNa	3365.63215				231798	Gambierdiscus		
+333	Microcystin	Microcystin-(H2)YA	MC-(H2)YA										microcystin
+334	Microcystin	Microcystin-(H2)YG	MC-(H2)YG										microcystin
+335	Microcystin	Microcystin-(H2)YR	MC-(H2)YR										microcystin
+485	Microcystin	Microcystin-(H4)Y(H4)Y											microcystin
+54	Microcystin	Microcystin-(H4)YR	MC-(H4)YR										microcystin
+60	Microcystin	Microcystin-AHar	MC-AHar										microcystin
+55	Microcystin	Microcystin-AR	MC-AR										microcystin
+56	Microcystin	Microcystin-AW	MC-AW										microcystin
+337	Microcystin	Microcystin-AhppaAhppa	MC-AhppaAhppa										microcystin
+338	Microcystin	Microcystin-AhppaR	MC-AhppaR										microcystin
+61	Microcystin	Microcystin-AnaR	MC-AnaR										microcystin
+339	Microcystin	Microcystin-E(OMe)R	MC-E(OMe)R										microcystin
+340	Microcystin	Microcystin-EE	MC-EE										microcystin
+341	Microcystin	Microcystin-ER	MC-ER										microcystin
+57	Microcystin	Microcystin-FA	MC-FA										microcystin
+62	Microcystin	Microcystin-FAba	MC-FAba										microcystin
+59	Microcystin	Microcystin-FL	MC-FL										microcystin
+58	Microcystin	Microcystin-FR	MC-FR										microcystin
+342	Microcystin	Microcystin-FV	MC-FV										microcystin
+63	Microcystin	Microcystin-HarHar	MC-HarHar										microcystin
+343	Microcystin	Microcystin-HarR	MC-HarR										microcystin
+344	Microcystin	Microcystin-HilA	MC-HilA										microcystin
+345	Microcystin	Microcystin-HilAba	MC-HilAba										microcystin
+64	Microcystin	Microcystin-HilR	MC-HilR										microcystin
+65	Microcystin	Microcystin-HphHph	MC-HphHph										microcystin
+66	Microcystin	Microcystin-HphHty	MC-HphHty										microcystin
+67	Microcystin	Microcystin-HphR	MC-HphR										microcystin
+346	Microcystin	Microcystin-HtyAhppa	MC-HtyAhppa										microcystin
+68	Microcystin	Microcystin-HtyR	MC-HtyR										microcystin
+72	Microcystin	Microcystin-LA	MC-LA										microcystin
+73	Microcystin	Microcystin-LAba	MC-LAba										microcystin
+74	Microcystin	Microcystin-LBu	MC-LBu										microcystin
+347	Microcystin	Microcystin-LE	MC-LE										microcystin
+75	Microcystin	Microcystin-LF	MC-LF										microcystin
+76	Microcystin	Microcystin-LHar	MC-LHar										microcystin
+77	Microcystin	Microcystin-LHph	MC-LHph										microcystin
+78	Microcystin	Microcystin-LHty	MC-LHty										microcystin
+79	Microcystin	Microcystin-LL	MC-LL										microcystin
+80	Microcystin	Microcystin-LM	MC-LM										microcystin
+348	Microcystin	Microcystin-LNfk	MC-LNfk										microcystin
+27	Microcystin	Microcystin-LR	MC-LR	101043-37-2	C49H74N10O12	994.54877	ZYZCGGRZINLQBL-GWRQVWKTSA-N	http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs		146558;160572;146557;707594;609460;578476;409630;146994;146552;393172	Microcystis aeruginosa; Synechococcus; Microcystis; Roseofilum; Aphanizomenon flosaquae; Dolichospermum; Gloeotrichia echinulata; Leptolyngbya; Planktothrix agardhii; Nostoc	146558;409630;146552	microcystin
+81	Microcystin	Microcystin-LV	MC-LV										microcystin
+82	Microcystin	Microcystin-LW	MC-LW										microcystin
+83	Microcystin	Microcystin-LY	MC-LY										microcystin
+84	Microcystin	Microcystin-LY(OMe)	MC-LY(OMe)										microcystin
+480	Microcystin	Microcystin-M(O)R											microcystin
+482	Microcystin	Microcystin-M(O2)R											microcystin
+87	Microcystin	Microcystin-MHtyR	MC-MHtyR										microcystin
+88	Microcystin	Microcystin-MR	MC-MR										microcystin
+95	Microcystin	Microcystin-RA	MC-RA										microcystin
+96	Microcystin	Microcystin-RAba	MC-RAba										microcystin
+97	Microcystin	Microcystin-RApa	MC-RApa										microcystin
+350	Microcystin	Microcystin-RE	MC-RE										microcystin
+98	Microcystin	Microcystin-RF	MC-RF										microcystin
+99	Microcystin	Microcystin-RL	MC-RL										microcystin
+351	Microcystin	Microcystin-RM	MC-RM										microcystin
+100	Microcystin	Microcystin-RR	MC-RR										microcystin
+101	Microcystin	Microcystin-RY	MC-RY										microcystin
+102	Microcystin	Microcystin-RY(OMe)	MC-RY(OMe)										microcystin
+103	Microcystin	Microcystin-VA	MC-VA										microcystin
+104	Microcystin	Microcystin-VF	MC-VF										microcystin
+105	Microcystin	Microcystin-VR	MC-VR										microcystin
+106	Microcystin	Microcystin-WA	MC-WA										microcystin
+107	Microcystin	Microcystin-WAba	MC-WAba										microcystin
+108	Microcystin	Microcystin-WL	MC-WL										microcystin
+109	Microcystin	Microcystin-WR	MC-WR										microcystin
+352	Microcystin	Microcystin-WV	MC-WV										microcystin
+110	Microcystin	Microcystin-Y(OMe)R	MC-Y(OMe)R										microcystin
+111	Microcystin	Microcystin-YA	MC-YA										microcystin
+112	Microcystin	Microcystin-YAba	MC-YAba										microcystin
+113	Microcystin	Microcystin-YL	MC-YL										microcystin
+114	Microcystin	Microcystin-YM	MC-YM										microcystin
+115	Microcystin	Microcystin-YM(O)	MC-YM(O)										microcystin
+116	Microcystin	Microcystin-YR	MC-YR										microcystin
+117	Microcystin	Microcystin-YY	MC-YY										microcystin
+486	Microcystin	[(6Z)-Adda5,Dha7]Microcystin-LR											microcystin
+487	Microcystin	[(6Z)‐Adda5]Microcystin‐LR											microcystin
+492	Microcystin	[(6Z)‐Adda5]Microcystin‐RR											microcystin
+128	Microcystin	[ADMAdda5,Dha7]Microcystin-LR	[ADMAdda5,Dha7]MC-LR										microcystin
+355	Microcystin	[ADMAdda5,MSer7]Microcystin-LR											microcystin
+129	Microcystin	[ADMAdda5]Microcystin-(H4)YHar	[ADMAdda5]MC-(H4)YHa										microcystin
+130	Microcystin	[ADMAdda5]Microcystin-(H4)YR	[ADMAdda5]MC-(H4)YR										microcystin
+131	Microcystin	[ADMAdda5]Microcystin-FR	[ADMAdda5]MC-FR										microcystin
+132	Microcystin	[ADMAdda5]Microcystin-HilHar	[ADMAdda5]MC-HilHar										microcystin
+133	Microcystin	[ADMAdda5]Microcystin-HilR	[ADMAdda5]MC-HilR										microcystin
+134	Microcystin	[ADMAdda5]Microcystin-LHar	[ADMAdda5]MC-LHar										microcystin
+135	Microcystin	[ADMAdda5]Microcystin-LR	[ADMAdda5]MC-LR										microcystin
+136	Microcystin	[ADMAdda5]Microcystin-RHar	[ADMAdda5]MC-RHar										microcystin
+137	Microcystin	[ADMAdda5]Microcystin-RR	[ADMAdda5]MC-RR										microcystin
+138	Microcystin	[ADMAdda5]Microcystin-YR	[ADMAdda5]MC-YR										microcystin
+261	Microcystin	[D-Aba1]Microcystin-LR	[D-Aba1]MC-LR										microcystin
+139	Microcystin	[D-Asp3,(E)-Dha7]Microcystin-LW	[Asp3,(E)-Dha7]MC-LW										microcystin
+140	Microcystin	[D-Asp3,(E)-Dha7]Microcystin-YR	[Asp3,(E)-Dha7]MC-YR										microcystin
+360	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-HphR											microcystin
+363	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-HtyW											microcystin
+365	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-LR											microcystin
+366	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-LW											microcystin
+367	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-RR											microcystin
+368	Microcystin	[D-Asp3,(E)-Dhb7]Microcystin-YR											microcystin
+370	Microcystin	[D-Asp3,(Z)-Dhb7]Microcystin-LR											microcystin
+375	Microcystin	[D-Asp3,ADMAdda5,Dha7]Microcystin-LR											microcystin
+371	Microcystin	[D-Asp3,ADMAdda5,Dhb7]Microcystin-HtyR											microcystin
+372	Microcystin	[D-Asp3,ADMAdda5,Dhb7]Microcystin-LR											microcystin
+373	Microcystin	[D-Asp3,ADMAdda5,Dhb7]Microcystin-RR											microcystin
+376	Microcystin	[D-Asp3,ADMAdda5,Thr7]Microcystin-LR											microcystin
+378	Microcystin	[D-Asp3,ADMAdda5]Microcystin-HphR											microcystin
+379	Microcystin	[D-Asp3,ADMAdda5]Microcystin-HtyR											microcystin
+380	Microcystin	[D-Asp3,ADMAdda5]Microcystin-LHar											microcystin
+381	Microcystin	[D-Asp3,ADMAdda5]Microcystin-LR											microcystin
+141	Microcystin	[D-Asp3,ADMAdda5]Microcystin-RR	[Asp3,ADMAdda5]MC-RR										microcystin
+394	Microcystin	[D-Asp3,D-Glu(OMe)6]Microcystin-HtyR											microcystin
+396	Microcystin	[D-Asp3,D-Glu(OMe)6]Microcystin-LR											microcystin
+397	Microcystin	[D-Asp3,D-Glu(OMe)6]Microcystin-RR											microcystin
+479	Microcystin	[D-Asp3,D-MGlu6]Microcystin-HtyR											microcystin
+357	Microcystin	[D-Asp3,DMAdda5,Dhb7]Microcystin-LR											microcystin
+390	Microcystin	[D-Asp3,DMAdda5]Microcystin-HtyR											microcystin
+393	Microcystin	[D-Asp3,DMAdda5]Microcystin-RR											microcystin
+358	Microcystin	[D-Asp3,DMAdda5]Microcystin-RY											microcystin
+384	Microcystin	[D-Asp3,Dha7]Microcystin-E(OMe)E(OMe)											microcystin
+385	Microcystin	[D-Asp3,Dha7]Microcystin-EE(OMe)											microcystin
+262	Microcystin	[D-Asp3,Dha7]Microcystin-HtyR	[D-Asp3,Dha7]MC-HtyR										microcystin
+388	Microcystin	[D-Asp3,Dha7]Microcystin-LR											microcystin
+142	Microcystin	[D-Asp3,Dha7]Microcystin-LY	[D-Asp3,Dha7]MC-LY										microcystin
+389	Microcystin	[D-Asp3,Dha7]Microcystin-RR											microcystin
+264	Microcystin	[D-Asp3,Dha7]Microcystin-RY	[D-Asp3,Dha7]MC‐RY										microcystin
+145	Microcystin	[D-Asp3,Dha7]Microcystin-YA	[D-Asp3,Dha7]MC-YA										microcystin
+266	Microcystin	[D-Asp3,Dhb7]Microcystin-AhaR	[D-Asp3,Dhb7]MC-AhaR										microcystin
+362	Microcystin	[D-Asp3,Dhb7]Microcystin-HtyR											microcystin
+259	Microcystin	[D-Asp3,Dhb7]Microcystin-LY	[D-Asp3,Dhb7]MC-LY										microcystin
+267	Microcystin	[D-Asp3,Dhb7]Microcystin-RY	[D-Asp3,Dhb7]MC‐RY										microcystin
+268	Microcystin	[D-Asp3,MSer7]Microcystin-LR	[D-Asp3,MeSer7]MC‐LR										microcystin
+269	Microcystin	[D-Asp3,MSer7]Microcystin-LY	[D-Asp3,MSer7]MC‐LY										microcystin
+270	Microcystin	[D-Asp3,MSer7]Microcystin-RY	[D-Asp3,MSer7]MC-RY										microcystin
+398	Microcystin	[D-Asp3,Mdha-GSH7]Microcystin-RR											microcystin
+399	Microcystin	[D-Asp3,Mser7]Microcystin-HtyR											microcystin
+401	Microcystin	[D-Asp3,NMSer7]Microcystin-YHar											microcystin
+402	Microcystin	[D-Asp3,Ser7]Microcystin-E(OMe)E(OMe)											microcystin
+272	Microcystin	[D-Asp3,Ser7]Microcystin-LR	[D-Asp3,Ser7]MC-LR										microcystin
+273	Microcystin	[D-Asp3,Ser7]Microcystin-RR	[D-Asp3,Ser7]MC-RR										microcystin
+274	Microcystin	[D-Asp3,Thr7]Microcystin-RR	[D-Asp3,Thr7]MC‐RR										microcystin
+275	Microcystin	[D-Asp3]Microcystin-(H2)YR	[D-Asp3]MC-(H2)YR										microcystin
+276	Microcystin	[D-Asp3]Microcystin-(H4)YR	[D-Asp3]MC‐(H4)YR										microcystin
+277	Microcystin	[D-Asp3]Microcystin-EE	[D-Asp3]MC-EE										microcystin
+278	Microcystin	[D-Asp3]Microcystin-ER	[D-Asp3]MC-ER										microcystin
+161	Microcystin	[D-Asp3]Microcystin-FA	[D-Asp3]MC-FA										microcystin
+162	Microcystin	[D-Asp3]Microcystin-FR	[D-Asp3]MC-FR										microcystin
+279	Microcystin	[D-Asp3]Microcystin-HarAba	[D-Asp3]MC-HarAba										microcystin
+163	Microcystin	[D-Asp3]Microcystin-HilR	[D-Asp3]MC-HilR										microcystin
+150	Microcystin	[D-Asp3]Microcystin-HilY	[D-Asp3]MC-HilY										microcystin
+151	Microcystin	[D-Asp3]Microcystin-HphR	[D-Asp3]MC-HphR										microcystin
+152	Microcystin	[D-Asp3]Microcystin-Hty(OMe)R	[D-Asp3]MC-Hty(OMe)R										microcystin
+164	Microcystin	[D-Asp3]Microcystin-HtyR	[D-Asp3]MC-HtyR										microcystin
+165	Microcystin	[D-Asp3]Microcystin-LA	[D-Asp3]MC-LA										microcystin
+260	Microcystin	[D-Asp3]Microcystin-LE	[D-Asp3]MC-LE										microcystin
+166	Microcystin	[D-Asp3]Microcystin-LF	[D-Asp3]MC-LF										microcystin
+153	Microcystin	[D-Asp3]Microcystin-LL	[D-Asp3]MC-LL										microcystin
+167	Microcystin	[D-Asp3]Microcystin-LR	[D-Asp3]MC-LR										microcystin
+168	Microcystin	[D-Asp3]Microcystin-LV	[D-Asp3]MC-LV										microcystin
+169	Microcystin	[D-Asp3]Microcystin-LW	[D-Asp3]MC-LW										microcystin
+154	Microcystin	[D-Asp3]Microcystin-LY	[D-Asp3]MC-LY										microcystin
+481	Microcystin	[D-Asp3]Microcystin-M(O)R											microcystin
+483	Microcystin	[D-Asp3]Microcystin-M(O2)R											microcystin
+157	Microcystin	[D-Asp3]Microcystin-MR	[D-Asp3]MC-MR										microcystin
+170	Microcystin	[D-Asp3]Microcystin-RA	[D-Asp3]MC-RA										microcystin
+171	Microcystin	[D-Asp3]Microcystin-RAba	[D-Asp3]MC-RAba										microcystin
+287	Microcystin	[D-Asp3]Microcystin-RCit	[D-Asp3]MC-RCit										microcystin
+288	Microcystin	[D-Asp3]Microcystin-RE	[D-Asp3]MC-RE										microcystin
+158	Microcystin	[D-Asp3]Microcystin-RF	[D-Asp3]MC-RF										microcystin
+290	Microcystin	[D-Asp3]Microcystin-RHar	[D-Asp3]MC-RHar										microcystin
+172	Microcystin	[D-Asp3]Microcystin-RR	[D-Asp3]MC-RR										microcystin
+291	Microcystin	[D-Asp3]Microcystin-RW	[D-Asp3]MC-RW										microcystin
+159	Microcystin	[D-Asp3]Microcystin-RY	[D-Asp3]MC-RY										microcystin
+174	Microcystin	[D-Asp3]Microcystin-VA	[D-Asp3]MC-VA										microcystin
+175	Microcystin	[D-Asp3]Microcystin-WA	[D-Asp3]MC-WA										microcystin
+176	Microcystin	[D-Asp3]Microcystin-WR	[D-Asp3]MC-WR										microcystin
+177	Microcystin	[D-Asp3]Microcystin-Y(OMe)R	[D-Asp3]MC-Y(OMe)R										microcystin
+178	Microcystin	[D-Asp3]Microcystin-YR	[D-Asp3]MC-YR										microcystin
+160	Microcystin	[D-Asp3]Microcystin-YY	[D-Asp3]MC-YY										microcystin
+305	Microcystin	[D-Glu(OMe)6]Microcystin-FR	[D-MeO-Glu6]MC-FR										microcystin
+405	Microcystin	[D-Glu(OMe)6]Microcystin-LA	[D-Glu(OMe)6]MC-LA										microcystin
+477	Microcystin	[D-Glu(OMe)6]Microcystin-LR	[D-Glu(OMe)6]MC-LR										microcystin
+406	Microcystin	[D-Glu(OMe)6]Microcystin-RR	[D-Glu(OMe)6]MC-RR										microcystin
+192	Microcystin	[D-Glu(OMe)6]Microcystin-YR	[D-Glu(OMe)6]MC-YR										microcystin
+438	Microcystin	[D-Gly1,D-Asp3,ADMAdda5,Dhb7]Microcystin-LHar											microcystin
+439	Microcystin	[D-Gly1,D-Asp3,ADMAdda5,Dhb7]Microcystin-LR											microcystin
+440	Microcystin	[D-Gly1,D-Asp3,ADMAdda5,Dhb7]Microcystin-RHar											microcystin
+441	Microcystin	[D-Gly1,D-Asp3,ADMAdda5,Dhb7]Microcystin-RR											microcystin
+442	Microcystin	[D-Gly1,D-Asp3,ADMAdda5]Microcystin-LHar											microcystin
+443	Microcystin	[D-Gly1,D-Asp3,ADMAdda5]Microcystin-LR											microcystin
+444	Microcystin	[D-Gly1,D-Asp3,ADMAdda5]Microcystin-RHar											microcystin
+445	Microcystin	[D-Gly1,D-Asp3,ADMAdda5]Microcystin-RR											microcystin
+437	Microcystin	[D-Gly1,D-Asp3,Dhb7]Microcystin-LHar											microcystin
+446	Microcystin	[D-Gly1,D-Asp3,Dhb7]Microcystin-LR											microcystin
+447	Microcystin	[D-Gly1,D-Asp3,Dhb7]Microcystin-RHar											microcystin
+448	Microcystin	[D-Gly1,D-Asp3,Dhb7]Microcystin-RR											microcystin
+311	Microcystin	[D-Gly1,D-Asp3]Microcystin-LHar	[Gly1,D-Asp3]MC-LHar										microcystin
+312	Microcystin	[D-Gly1,D-Asp3]Microcystin-LR	[Gly1,D-Asp3]MC-LR										microcystin
+313	Microcystin	[D-Gly1,D-Asp3]Microcystin-RHar	[Gly1,D-Asp3]MC-RHar										microcystin
+314	Microcystin	[D-Gly1,D-Asp3]Microcystin-RR	[Gly1,D-Asp3]MC-RR										microcystin
+295	Microcystin	[D-Hil1]Microcystin-LR	[D-Hil1]MC-LR										microcystin
+408	Microcystin	[D-Leu1,(6Z)-Adda5]Microcystin-LY											microcystin
+411	Microcystin	[D-Leu1,ADMAdda5]Microcystin-LHar											microcystin
+412	Microcystin	[D-Leu1,ADMAdda5]Microcystin-LR											microcystin
+489	Microcystin	[D-Leu1,Adda(O)5]Microcystin-LR											microcystin
+413	Microcystin	[D-Leu1,D-Asp3,ADMAdda5]Microcystin-LR											microcystin
+414	Microcystin	[D-Leu1,D-Asp3,DMAdda5]Microcystin-LR											microcystin
+216	Microcystin	[D-Leu1,D-Asp3]Microcystin-HphR	[D-Leu1,Asp3]MC-HphR										microcystin
+217	Microcystin	[D-Leu1,D-Asp3]Microcystin-LR	[Leu1,Asp3]MC-LR										microcystin
+218	Microcystin	[D-Leu1,D-Asp3]Microcystin-RR	[Leu1,Asp3]MC-RR										microcystin
+420	Microcystin	[D-Leu1,D-Glu(OMe)6,NMSer7]Microcystin-LR											microcystin
+449	Microcystin	[D-Leu1,D-Glu(OMe)6]Microcystin-HilR											microcystin
+421	Microcystin	[D-Leu1,D-Glu(OMe)6]Microcystin-LR											microcystin
+416	Microcystin	[D-Leu1,D-Glu(OMe)6]Microcystin-LY											microcystin
+417	Microcystin	[D-Leu1,DMAdda5]Microcystin-LR											microcystin
+219	Microcystin	[D-Leu1,Dha7]Microcystin-LR	[Leu1,Dha7]MC-LR										microcystin
+422	Microcystin	[D-Leu1,Mdha-Cys(O)7]Microcystin-LR											microcystin
+423	Microcystin	[D-Leu1,Mdha-Cys7]Microcystin-LR											microcystin
+426	Microcystin	[D-Leu1,Mdha-GS(O)H7]Microcystin-LR											microcystin
+427	Microcystin	[D-Leu1,Mdha-GSH7]Microcystin-LR											microcystin
+424	Microcystin	[D-Leu1,Mdha-GluCys(O)7]Microcystin-LR											microcystin
+425	Microcystin	[D-Leu1,Mdha-GluCys7]Microcystin-LR											microcystin
+428	Microcystin	[D-Leu1,NMSer7]Microcystin-LR	[D-Leu1,NMSer7]MC-LR										microcystin
+429	Microcystin	[D-Leu1,Ser7]Microcystin-HtyR	[D-Leu1,Ser7]MC-HtyR										microcystin
+296	Microcystin	[D-Leu1]Microcystin-FR	[D-Leu1]MC-FR										microcystin
+221	Microcystin	[D-Leu1]Microcystin-HilR	[Leu1]MC-HilR										microcystin
+222	Microcystin	[D-Leu1]Microcystin-HphR	[Leu1]MC-HphR										microcystin
+223	Microcystin	[D-Leu1]Microcystin-HtyR	[Leu1]MC-HtyR										microcystin
+224	Microcystin	[D-Leu1]Microcystin-LHar	[Leu1]MC-LHar										microcystin
+206	Microcystin	[D-Leu1]Microcystin-LR	[D-Leu1]MC-LR										microcystin
+298	Microcystin	[D-Leu1]Microcystin-LY	[D-Leu1]MC-LY										microcystin
+490	Microcystin	[D-Leu1]Microcystin-M(O)R											microcystin
+491	Microcystin	[D-Leu1]Microcystin-M(O2)R											microcystin
+301	Microcystin	[D-Leu1]Microcystin-MR	[D-Leu1]MC-MR										microcystin
+225	Microcystin	[D-Leu1]Microcystin-RR	[Leu1]MC-RR										microcystin
+234	Microcystin	[D-Mala1]Microcystin-LR	[D-Mala1]MC-LR										microcystin
+478	Microcystin	[D-Met(O)1,D-Glu(OMe)6]Microcystin-LR											microcystin
+306	Microcystin	[D-Met(O)1]Microcystin-LR	[D-Met(O)1]MC-LR										microcystin
+433	Microcystin	[D-Met1,D-Asp3]Microcystin-LR											microcystin
+239	Microcystin	[D-Met1]Microcystin-LR	[D-Met1]MC-LR										microcystin
+241	Microcystin	[D-Phe1]Microcystin-LR	[D-Phe1]MC-LR										microcystin
+434	Microcystin	[D-Ser1,ADMAdda5]Microcystin-LR											microcystin
+435	Microcystin	[D-Ser1,D-Asp3,Dha7]Microcystin-LR											microcystin
+436	Microcystin	[D-Ser1,D-Asp3]Microcystin-HtyR											microcystin
+308	Microcystin	[D-Ser1]Microcystin-LA	[D-Ser1]MC-LA										microcystin
+309	Microcystin	[D-Ser1]Microcystin-LR	[D-Ser1]MC-LR										microcystin
+248	Microcystin	[D-Val1]Microcystin-LR	[D-Val1]MC-LR										microcystin
+207	Microcystin	[DMAdda5]Microcystin-(H4)YR	[DMAdda5]MC-(H4)YR										microcystin
+208	Microcystin	[DMAdda5]Microcystin-FR	[DMAdda5]MC-FR										microcystin
+209	Microcystin	[DMAdda5]Microcystin-HilR	[DMAdda5]MC-HilR										microcystin
+210	Microcystin	[DMAdda5]Microcystin-LA	[DMAdda5]MC-LA										microcystin
+211	Microcystin	[DMAdda5]Microcystin-LHar	[DMAdda5]MC-LHar										microcystin
+212	Microcystin	[DMAdda5]Microcystin-LR	[DMAdda5]MC-LR										microcystin
+304	Microcystin	[DMAdda5]Microcystin-RR	[DMAdda5]MC-RR										microcystin
+213	Microcystin	[DMAdda5]Microcystin-WR	[DMAdda5]MC-WR										microcystin
+214	Microcystin	[DMAdda5]Microcystin-Y(OMe)R	[DMAdda5]MC-Y(OMe)R										microcystin
+215	Microcystin	[DMAdda5]Microcystin-YR	[DMAdda5]MC-YR										microcystin
+193	Microcystin	[Dha7]Microcystin-(H4)YR	[Dha7]MC-(H4)YR										microcystin
+407	Microcystin	[Dha7]Microcystin-E(OMe)E(OMe)	[Dha7]MC-E(OMe)E(OMe										microcystin
+195	Microcystin	[Dha7]Microcystin-EE(OMe)	[Dha7]MC-EE(OMe)										microcystin
+196	Microcystin	[Dha7]Microcystin-FR	[Dha7]MC-FR										microcystin
+197	Microcystin	[Dha7]Microcystin-HilR	[Dha7]MC-HilR										microcystin
+198	Microcystin	[Dha7]Microcystin-HphR	[Dha7]MC-HphR										microcystin
+199	Microcystin	[Dha7]Microcystin-HtyR	[Dha7]MC-HtyR										microcystin
+200	Microcystin	[Dha7]Microcystin-LA	[Dha7]MC-LA										microcystin
+201	Microcystin	[Dha7]Microcystin-LR	[Dha7]MC-LR										microcystin
+202	Microcystin	[Dha7]Microcystin-RR	[Dha7]MC-RR										microcystin
+203	Microcystin	[Dha7]Microcystin-RY	[Dha7]MC-RY										microcystin
+204	Microcystin	[Dha7]Microcystin-WR	[Dha7]MC-WR										microcystin
+205	Microcystin	[Dha7]Microcystin-YR	[Dha7]MC-YR										microcystin
+484	Microcystin	[Dhb7]Microcystin-YR											microcystin
+359	Microcystin	[D‐Asp3,(E)-Dhb7]Microcystin-HilR											microcystin
+364	Microcystin	[D‐Asp3,(E)-Dhb7]Microcystin-HtyY											microcystin
+361	Microcystin	[D‐Asp3,(E)‐Dhb7]Microcystin-HtyHty											microcystin
+374	Microcystin	[D‐Asp3,ADMAdda5,Dha7]Microcystin-HilR											microcystin
+377	Microcystin	[D‐Asp3,ADMAdda5]Microcystin-(H4)YR											microcystin
+383	Microcystin	[D‐Asp3,ADMAdda5]Microcystin-VR											microcystin
+395	Microcystin	[D‐Asp3,D-Glu(OMe)6]Microcystin-LAba											microcystin
+391	Microcystin	[D‐Asp3,DMAdda5]Microcystin-LA											microcystin
+392	Microcystin	[D‐Asp3,DMAdda5]Microcystin-LR											microcystin
+386	Microcystin	[D‐Asp3,Dha7]Microcystin-FR											microcystin
+387	Microcystin	[D‐Asp3,Dha7]Microcystin-HphR											microcystin
+400	Microcystin	[D‐Asp3,MSer7]Microcystin-RR											microcystin
+271	Microcystin	[D‐Asp3,Ser7]Microcystin-HtyR	[D‐Asp3,Ser7]MC‐HtyR										microcystin
+488	Microcystin	[D‐Glu(OC3H6O)6]Microcystin-LR											microcystin
+404	Microcystin	[D‐Glu(OCH2CH(CH3)OH)6]Microcystin-LR											microcystin
+410	Microcystin	[D‐Leu1,Adda(OH)5]Microcystin-LR											microcystin
+226	Microcystin	[MLan7]Microcystin-LR	[MLan7]MC-LR										microcystin
+235	Microcystin	[MSer7]Microcystin-HtyR	[MSer7]MC-HtyR										microcystin
+227	Microcystin	[MSer7]Microcystin-LR	[MSer7]MC-LR										microcystin
+322	Microcystin	[MSer7]Microcystin-RR	[MSer7]MC-RR										microcystin
+236	Microcystin	[MSer7]Microcystin-RY	[MSer7]MC-RY										microcystin
+237	Microcystin	[MSer7]Microcystin-YR	[MSer7]MC-YR										microcystin
+315	Microcystin	[Mdha-Cys7]Microcystin-LR	[Mdha-Cys7]MC-LR										microcystin
+316	Microcystin	[Mdha-Cys7]Microcystin-RR	[Mdha-Cys7]MC-RR										microcystin
+317	Microcystin	[Mdha-Cys7]Microcystin-YR	[Mdha-Cys7]MC-YR										microcystin
+318	Microcystin	[Mdha-GSH7]Microcystin-LR	[Mdha-GSH7]MC-LR										microcystin
+319	Microcystin	[Mdha-GSH7]Microcystin-RR	[Mdha-GSH7]MC-RR										microcystin
+320	Microcystin	[Mdha-GSH7]Microcystin-YR	[Mdha-GSH7]MC-YR										microcystin
+321	Microcystin	[Mdha-NAcCys7]Microcystin-RR	[Mdha-NAcCys7]MC-RR										microcystin
+233	Microcystin	[Mdhb7]Microcystin-LR	[Mdhb7]MC-LR										microcystin
+323	Microcystin	[NMAla7]Microcystin-LR	[NMAla7]MC-LR										microcystin
+324	Microcystin	[NMSer7]Microcystin-(H4)YR	[NMSer7]MC-(H4)YR										microcystin
+325	Microcystin	[NMSer7]Microcystin-LA	[NMSer7]MC-LA										microcystin
+326	Microcystin	[NMSer7]Microcystin-LR	[NMSer7]MC-LR										microcystin
+327	Microcystin	[NMSer7]Microcystin-RY	[NMSer7]MC‐RY										microcystin
+240	Microcystin	[NMSer7]Microcystin-YR	[NMSer7]MC-YR										microcystin
+451	Microcystin	[Ser7]Microcystin-E(OMe)E(OMe)											microcystin
+228	Microcystin	[Ser7]Microcystin-EE(OMe)	[Ser7]MC-EE(OMe)										microcystin
+330	Microcystin	[Ser7]Microcystin-HtyR	[Ser7]MC-HtyR										microcystin
+331	Microcystin	[Ser7]Microcystin-LR	[Ser7]MC-LR										microcystin
+332	Microcystin	[Ser7]Microcystin-RR	[Ser7]MC-RR										microcystin
+247	Microcystin	[Ser7]Microcystin-YR	[Ser7]MC-YR										microcystin
+310	Microcystin	[epoxyAdda5]Microcystin-LR	[epoxyAdda5]MC-LR										microcystin
+242	Microcystin	[seco-1/2]Microcystin-FR	[seco-1/2]MC-FR										microcystin
+328	Microcystin	[seco-1/2]Microcystin-HilR	[seco-1/2]MC-HilR										microcystin
+243	Microcystin	[seco-1/2]Microcystin-LR	[seco-1/2]MC-LR										microcystin
+244	Microcystin	[seco-4/5]Microcystin-HtyR	[seco-4/5]MC-HtyR										microcystin
+245	Microcystin	[seco-4/5]Microcystin-LR	[seco-4/5]MC-LR										microcystin
+329	Microcystin	[seco7][D-Asp3]Microcystin-RR	[seco7][D-Asp3]MC-RR										microcystin
+452	Microcystin	[seco‐4/5][D-Asp3]Microcystin-HtyR											microcystin
+453	Microcystin	[seco‐4/5][D-Asp3]Microcystin-LR											microcystin
+251	Nodularin	Linear Nodularin-R	Linear NOD-R										nodularin
+473	Nodularin	Nodularin-R	NOD-R										nodularin
+258	Nodularin	Nodularin-V	NOD-V										nodularin
+119	Nodularin	[D-Asp1]Nodularin-R	[D-Asp1]NOD-R										nodularin
+120	Nodularin	[DMAdda3]Nodularin-R	[DMAdda3]NOD-R										nodularin
+121	Nodularin	[Dhb5]Nodularin-R	[Dhb5]NOD-R										nodularin
+123	Nodularin	[Glu(OMe)4]Nodularin-R	[Glu(OMe)4]NOD-R										nodularin
+124	Nodularin	[Har2]Nodularin	[Har2]NOD										nodularin
+125	Nodularin	[MeAdda3]Nodularin-R	[MeAdda3]NOD-R										nodularin
+689	Okadaic acid	19-epi-okadaic acid	19-epi-OA										
+690	Okadaic acid	C7-diol ester of okadaic acid	C7-diol-OA										
+691	Okadaic acid	C8-diol ester of okadaic acid	C8-diol-OA										
+692	Okadaic acid	C9-diol ester of okadaic acid	C9-diol-OA										
+475	Okadaic acid	Dihydrodinophysistoxin-1	dihydroDTX1		C45H72O13	820.49729	YPDROYATRIXSOM-BKLHYCIZSA-N		Diarrhetic Shellfish Poisoning	109637	Dinophysis norvegica	109637	
+6	Okadaic acid	Dinophysistoxin-1	DTX1	81720-10-7	C45H70O13	818.48164	CLBIEZBAENPDFY-HNXGFDTJSA-N	http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=DSP&mapOnly=1	Diarrhetic Shellfish Poisoning	109604;109612;109624;232209;646201;232261;109603	Dinophysis acuta; Dinophysis caudata; Dinophysis fortii; Dinophysis miles; Dinophysis ovum; Dinophysis sacculus; Dinophysis acuminata	109604;109612;109624;232209;646201;232261;109603	
+8	Okadaic acid	Dinophysistoxin-2	DTX2	948590-12-3	C44H68O13	804.46599	BRFKTXCAUCYQBT-AKHROESGSA-N	http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=DSP&mapOnly=1	Diarrhetic Shellfish Poisoning				
+456	Okadaic acid	Dinophysistoxin-3	DTX3						Diarrhetic Shellfish Poisoning	109462	Dinophysis		
+457	Okadaic acid	Dinophysistoxin-4	DTX4	162795-98-4	C66H104O30S3	1472.57747				232423	Prorocentrum hoffmannianum	232423	
+458	Okadaic acid	Dinophysistoxin-5a	DTX5a	172923-84-1	C65H101NO27S2	1391.60025			Diarrhetic Shellfish Poisoning	232423	Prorocentrum hoffmannianum	232423	
+459	Okadaic acid	Dinophysistoxin-5b	DTX5b	172960-97-3	C66H103NO27S2	1405.6159							
+460	Okadaic acid	Dinophysistoxin-5c	DTX5c	909017-80-7	C68H105NO27S2	1431.63155				232423	Prorocentrum hoffmannianum	232423	
+461	Okadaic acid	Dinophysistoxin-6	DTX6	379699-87-3	C51H76O14	912.52351			Diarrhetic Shellfish Poisoning	110301	Prorocentrum lima	110301	
+1	Okadaic acid	Okadaic acid	OA	78111-17-8	C44H68O13	804.46599	QNDVLZJODHBUFM-WFXQOWMNSA-N	http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=DSP&mapOnly=1	Diarrhetic Shellfish Poisoning	109624;646201;232261;232209;109637;109604;109603;1063494;232461;110301;232298;838471;109612	Dinophysis fortii; Dinophysis ovum; Dinophysis sacculus; Dinophysis miles; Dinophysis norvegica; Dinophysis acuta; Dinophysis acuminata; Prorocentrum caipirignum; Prorocentrum concavum; Prorocentrum lima; Prorocentrum rhathymum; Prorocentrum texanum; Dinophysis caudata	109624;646201;232261;232209;109637;109604;109603;1063494;232461;110301;232298;838471;109612	
+30	Palytoxin	42S-hydroxy-50R-palytoxin	42S-OH-50R-PLTX		C129H223N3O55	2694.4745	AFGYWOQMAMWZKR-QVIDDDBYSA-N						
+31	Palytoxin	42S-hydroxy-50S-palytoxin	42S-OH-50S-PLTX		C129H223N3O55	2694.4745	AFGYWOQMAMWZKR-BINOBZRDSA-N						
+695	Palytoxin	Ostreocin A	OST-A										
+694	Palytoxin	Ostreocin B	OST-B										
+693	Palytoxin	Ostreocin D	OST-D										
+696	Palytoxin	Ostreocin E1	OST-E1										
+32	Palytoxin	Ovatoxin-a	OVTX-a	1009813-91-5	C129H223N3O52	2646.4898	RZASWFCAHPACCD-OMOVSCJFSA-N			110068	Ostreopsis ovata	110068	
+33	Palytoxin	Ovatoxin-b	OVTX-b		C131H227N3O53	2690.516				110068	Ostreopsis ovata	110068	
+34	Palytoxin	Ovatoxin-c	OVTX-c		C131H227N3O54	2706.5109				110068	Ostreopsis ovata	110068	
+35	Palytoxin	Ovatoxin-d	OVTX-d		C129H223N3O53	2662.4847				110068	Ostreopsis ovata	110068	
+36	Palytoxin	Ovatoxin-e	OVTX-e		C129H223N3O53	2662.4847				110068	Ostreopsis ovata	110068	
+37	Palytoxin	Ovatoxin-f	OVTX-f		C131H227N3O52	2674.5211				110068	Ostreopsis ovata	110068	
+38	Palytoxin	Ovatoxin-g	OVTX-g		C129H223N3O51	2630.4948				110068	Ostreopsis ovata	110068	
+39	Palytoxin	Ovatoxin-h	OVTX-h		C129H225N3O51	2632.5105				110068	Ostreopsis ovata	110068	
+29	Palytoxin	Palytoxin	PLTX	77734-91-9	C129H223N3O54	2678.4796	CWODDUGJZSCNGB-BWDFEQBBSA-N			109524;205785	Ostreopsis; Palythoa		
+40	Pectenotoxin	Pectenotoxin-1	PTX1		C47H70O15	874.4715							
+50	Pectenotoxin	Pectenotoxin-11	PTX11										
+51	Pectenotoxin	Pectenotoxin-11b	PTX11b										
+52	Pectenotoxin	Pectenotoxin-11c	PTX11c										
+53	Pectenotoxin	Pectenotoxin-13	PTX13										
+5	Pectenotoxin	Pectenotoxin-2	PTX2		C47H70O14	858.4766	PTKFEDGHUVZLPL-LLUYWJARSA-N	http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs		232261;109604;109612;109662;109629;109603;109624;232209;109637	Dinophysis sacculus; Dinophysis acuta; Dinophysis caudata; Dinophysis tripos; Dinophysis infundibulum; Dinophysis acuminata; Dinophysis fortii; Dinophysis miles; Dinophysis norvegica	232261;109604;109612;109662;109629;109603;109624;232209;109637	
+42	Pectenotoxin	Pectenotoxin-2b	PTX2b										
+43	Pectenotoxin	Pectenotoxin-2c	PTX2c										
+44	Pectenotoxin	Pectenotoxin-3	PTX3		C47H68O15	872.4558	BFHAYPLBUQVNNJ-VWTMXFPPSA-N						
+45	Pectenotoxin	Pectenotoxin-4	PTX4										
+46	Pectenotoxin	Pectenotoxin-6	PTX6		C47H68O16	888.4507	IJSPTHZVVHPQQN-GFWDZPHRSA-N						
+47	Pectenotoxin	Pectenotoxin-7	PTX7										
+48	Pectenotoxin	Pectenotoxin-8	PTX8										
+49	Pectenotoxin	Pectenotoxin-9	PTX9										
+549	Pinnatoxin	Pinnatoxin A	PnTX-A	160759-36-4	C41H61NO9	711.434633	ZYFHPTPXLHNGQK-OICTYLSBSA-N			624488	Vulcanodinium rugosum	624488	
+554	Pinnatoxin	Pinnatoxin B	PnTX-B		C42H64N2O9	740.46118	HSMXADLEHIWNJP-FAJFETRWSA-N			624488	Vulcanodinium rugosum	624488	
+558	Pinnatoxin	Pinnatoxin C	PnTX-C		C42H64N2O9	740.46118	HSMXADLEHIWNJP-CINYWUSPSA-N			624488	Vulcanodinium rugosum	624488	
+559	Pinnatoxin	Pinnatoxin D	PnTX-D		C45H67NO10	781.4765	MRPUCWZEBLNKPU-GWTPBJLHSA-N			624488	Vulcanodinium rugosum	624488	
+560	Pinnatoxin	Pinnatoxin E	PnTX-E	1227167-69-2	C45H69NO10	783.49215	UHUWABBDQXWCRL-YUHUXZIXSA-N			624488	Vulcanodinium rugosum	624488	
+561	Pinnatoxin	Pinnatoxin F	PnTX-F	1227167-70-5	C45H67NO9	765.48158	KMYKHQRQBUANHP-YUHUXZIXSA-N			624488	Vulcanodinium rugosum	624488	
+547	Pinnatoxin	Pinnatoxin G	PnTX-G	1312711-74-2	C42H63NO7	693.46045	HHJLLPFQZCUZAJ-HZOPFIBCSA-N			624488	Vulcanodinium rugosum	624488	
+562	Pinnatoxin	Pinnatoxin H	PnTX-H		C43H65NO7	707.4761	LDTRLBDECCUBLW-UEZLYXATSA-N			624488	Vulcanodinium rugosum	624488	
+565	Pinnatoxin	Pteriatoxin A	PtTX-A		C45H70N2O10S	830.47512	USRUBHGWNUYOFR-MFRLBGOMSA-N			624488	Vulcanodinium rugosum	624488	
+566	Pinnatoxin	Pteriatoxin B	PtTX-B		C45H70N2O10S	830.47512	LFJGSGOBUAJRGA-NMDAINLMSA-N			624488	Vulcanodinium rugosum	624488	
+569	Pinnatoxin	Pteriatoxin C	PtTX-C		C45H70N2O10S	830.47512	LFJGSGOBUAJRGA-MFRLBGOMSA-N			624488	Vulcanodinium rugosum	624488	
+697	Polycavernoside	Polycavernoside A											
+572	Portimine	Portimine A	Port-A		C23H31NO5	401.22022	JYQBXOZZPLFICX-DSUQWPNCSA-N			624488	Vulcanodinium rugosum	624488	
+580	Portimine	Portimine B	Port-B		C23H29NO5	399.20457	PYKGWXPCJKHMSM-JMVHQBGZSA-N			624488	Vulcanodinium rugosum	624488	
+543	Prymnesin	Prymnesin 1	PRM-A1	168180-17-4	C107H154Cl3NO44	2261.8909	JWYXXCZNFFQYGQ-AUTHPEAKSA-N			160564	Prymnesium parvum	160564	
+544	Prymnesin	Prymnesin-2	PRYM-2	168010-52-4	C96H136Cl3NO35	1967.7958	WCHCDYFGLWOFCV-JRQHZKMFSA-N			160564	Prymnesium parvum	160564	
+545	Prymnesin	Prymnesin-B1	PRYM-B1	1989698-44-3	C91H132ClNO34	1817.8319	SRLZRRUFUCRMFX-MINMGAPRSA-N			160564	Prymnesium parvum	160564	
+546	Prymnesin	Prymnesin-B2	PRYM-B2		C90H130ClNO33	1787.8214	SCDVHVJJEWGWLA-KXZRWHHESA-N			160564	Prymnesium parvum	160564	
+513	Saxitoxin	Decarbamoylgonyautoxin-1	dcGTX1										saxitoxin
+514	Saxitoxin	Decarbamoylgonyautoxin-2	dcGTX2										saxitoxin
+515	Saxitoxin	Decarbamoylgonyautoxin-3	dcGTX3										saxitoxin
+516	Saxitoxin	Decarbamoylgonyautoxin-4	dcGTX4										saxitoxin
+518	Saxitoxin	Decarbamoylneosaxitoxin	dcNeoSTX		C9H16N6O4	272.1233	KUMXVBFFVVLQFX-PJPYAQQDSA-N						saxitoxin
+517	Saxitoxin	Decarbamoylsaxitoxin	dcSTX										saxitoxin
+520	Saxitoxin	Deoxydecarbamoylgonoytoxin-1	doGTX1										saxitoxin
+521	Saxitoxin	Deoxydecarbamoylgonoytoxin-2	doGTX2										saxitoxin
+519	Saxitoxin	Deoxydecarbamoylsaxitoxin	doSTX										saxitoxin
+507	Saxitoxin	Gonyautoxin-1	GTX1										saxitoxin
+522	Saxitoxin	Gonyautoxin-2	GTX2										saxitoxin
+508	Saxitoxin	Gonyautoxin-3	GTX3										saxitoxin
+509	Saxitoxin	Gonyautoxin-4	GTX4										saxitoxin
+511	Saxitoxin	Gonyautoxin-5	GTX5										saxitoxin
+512	Saxitoxin	Gonyautoxin-6	GTX6										saxitoxin
+523	Saxitoxin	Neosaxitoxin	NeoSTX		C10H17N7O5	315.12912	PPEKGEBBBBNZKS-HGRQIUPRSA-N						saxitoxin
+476	Saxitoxin	Saxitoxin	STX	35523-89-8	C10H17N7O4	299.13420205	RPQXVSUAYFXFJA-HGRQIUPRSA-N	http://haedat.iode.org/eventSearch.php?searchtext[syndromeID]=6	Paralytical Shellfish Poisoning	231873;109711;109714;109784;233473;231886	Alexandrium catenella; Alexandrium minutum; Alexandrium tamarense; Gymnodinium catenatum; Alexandrium tamiyavanichii; Pyrodinium bahamense	231873;109711;109714;109784;233473;231886	saxitoxin
+10	Sterolysins	Karlotoxin 2	KmTX2	1138665-35-6	C67H121ClO24	1344.7936	KXZUDPZWHWYFBO-AEEKLIKVSA-N			233037	Karlodinium veneficum	233037	
+625	Sterolysins	Leadbeaterin-1			C67H127ClO27	1398.82533	GDAGMDHPHBEZBY-MMQFHRNUSA-N	NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+626	Sterolysins	Leadbeaterin-2			C67H125ClO27	1396.80968		NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+627	Sterolysins	Leadbeaterin-3			C67H124Cl2O27	1430.7707		NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+628	Sterolysins	Leadbeaterin-4			C67H128O27	1364.8643		NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+629	Sterolysins	Leadbeaterin-5			C69H129ClO29	1456.83081		NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+630	Sterolysins	Leadbeaterin-6			C67H127ClO30S	1478.78214		NO-19-025		246591	Chrysochromulina leadbeateri	246591	
+499	Tetrodotoxin	11-Deoxytetrodotoxin	11-deoxyTTX	113564-23-1	C11H17N3O7	303.10664989	XXUFXWUHBMGUMY-FDOMXQSUSA-N		Paralytical Shellfish Poisoning				
+504	Tetrodotoxin	11-nor-TTX-6,6-diol	11-nor-TTX-6,6-diol										
+496	Tetrodotoxin	11-nor-tetrodotoxin-6-ol	11-nor-TTX-6-ol										
+502	Tetrodotoxin	11-oxotetrodotoxin	11-oxoTTX										
+498	Tetrodotoxin	4,9-Anhydrotetrodotoxin	4,9-anhydroTTX										
+495	Tetrodotoxin	4-epi-Tetrodotoxin	4-epi-TTX										
+501	Tetrodotoxin	5,11-Dideoxytetrodotoxin	5,11-dideoxyTTX										
+494	Tetrodotoxin	5,6,11-Trideoxytetrodotoxin	5,6,11-trideoxyTTX										
+497	Tetrodotoxin	5-Deoxytetrodotoxin	5-deoxyTTX										
+500	Tetrodotoxin	6,11-Dideoxytetrodotoxin	6,11-dideoxyTTX										
+503	Tetrodotoxin	6-epi-Tetrodotoxin	6-epiTTX										
+493	Tetrodotoxin	Tetrodotoxin	TTX	4368-28-9	C11H17N3O8	319.101563	CFMYXEVWODSLAX-QOZOJKKESA-N		Paralytical Shellfish Poisoning	422811;395085;232376;570642;415881;178057;415091;567952;393611;393941;559777	Vibrio parahaemolyticus; Vibrio cholerae; Prorocentrum cordatum; Pseudomonas; Pseudoalteromonas; Actinobacteria; Bacillus; Roseobacter; Alteromonas; Aeromonas; Nocardiopsis	232376	
+506	Tetrodotoxin	Tetrodotoxin-11-carboxylic acid	TTX-11-COOH										
+505	Tetrodotoxin	Tetrodotoxin-8-O-hemisuccinate	TTX-8-O-hemisuccinat										
+191	Yessotoxin	40-epi-41-Ketoyessotoxin	40-epi-41-ketoYTX										
+183	Yessotoxin	45,46,47-Trinorhomoyessotoxin	45,46,47-TrinorhomoY										
+182	Yessotoxin	45,46,47-Trinoryessotoxin	45,46,47-TrinorYTX										
+188	Yessotoxin	45-Hydroxycarboxyyessotoxin	45OH-carboxyYTX										
+185	Yessotoxin	45-Hydroxyhomoyessotoxin	45-OH-homoYTX										
+181	Yessotoxin	45-Hydroxyyessotoxin	45-OH-YTX										
+187	Yessotoxin	Carboxyhomoyessotoxin	CarboxyhomoYTX										
+186	Yessotoxin	Carboxyyessotoxin	CarboxyYTX										
+184	Yessotoxin	Homoyessotoxin	HomoYTX										
+190	Yessotoxin	Noroxohomoyessotoxin	NoroxohomoYTX										
+189	Yessotoxin	Noroxoyessotoxin	Noroxo-YTX										
+4	Yessotoxin	Yessotoxin	YTX		C55H82O21S2	1142.47895	HCYDZFJGUKMTQB-AVHIVUAZSA-N						
+11	β-N-methylamino-L-alanine	β-N-Methylamino-L-alanine	BMAA	15920-93-1	C4H10N2O2	118.0742	UJVHVMNGOZXSOZ-VKHMYHEASA-N			376667;109784;148934;146994;418577;149102;148912;148985;175584;624065;149142;149126;839797;1016708;1021992;149153;149151;246606;175738;418577;495542;148925	Skeletonema marinoi; Gymnodinium catenatum; Thalassiosira pseudonana; Leptolyngbya; Planktoniella blanda; Thalassiosira gravida; Thalassiosira; Chaetoceros; Phaeodactylum tricornutum; Halamphora coffeaeformis; Navicula; Chaetoceros decipiens; Pseudo-nitzschia lundholmiae; Pseudo-nitzschia bipertita; Pseudo-nitzschia simulans; Pseudo-nitzschia delicatissima; Pseudo-nitzschia; Pseudo-nitzschia fraudulenta; Pseudo-nitzschia multiseries; Planktoniella blanda; Thalassiosira lundiana; Thalassiosira minima	109784;148934;839797;1016708;1021992;149153;246606;175738	
