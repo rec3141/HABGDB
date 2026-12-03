@@ -27,7 +27,10 @@ endpoints, form fields and filters are the same.
 | `data/ioc_hab_taxlist.tsv` | `get_hab_list(species_only = FALSE)` | [IOC-UNESCO Taxonomic Reference List of Harmful Microalgae](https://www.marinespecies.org/hab/), Lundholm et al. (2009 onwards), doi:[10.14284/362](https://doi.org/10.14284/362) |
 | `data/ioc_harmful_nontoxic.tsv` | `get_hab_list(harmful_non_toxic_only = TRUE)` | Zingone & Escalera (2025), non-toxigenic animal-killing microalgae, via a [WoRMS](https://www.marinespecies.org) note search and the WoRMS REST API |
 | `data/ioc_toxins.json.gz` | `get_toxin_list()` | [IOC-UNESCO Toxins database](https://toxins.hais.ioc-unesco.org/) API |
-| `data/ioc_fetch_log.json` | | Fetch time, URLs, row counts and SHA-256 of each snapshot |
+| `data/ioc_hab_note_producers.tsv` | (not in SHARK4R) | The same WoRMS note search, run once per toxin term: HAB-list species whose "Harmful effects and toxins" note names the toxin |
+| `data/mibig_4.0_hab.json` | | HAB-relevant records from [MIBiG 4.0](https://mibig.secondarymetabolites.org/) |
+| `data/toxgdb_inventory.json` | | [TOXGDB](https://github.com/rec3141/TOXGDB)'s `hab_inventory.json` |
+| `data/{ioc,toxin_refs}_fetch_log.json` | | Fetch time, URLs, row counts and SHA-256 of each snapshot |
 
 The HAB taxlist is stored verbatim, with all ranks and both accepted and
 unaccepted names. The species filter is applied downstream.
@@ -39,6 +42,10 @@ unaccepted names. The species filter is applied downstream.
 | [`index.html`](index.html) | Landing page for github.io |
 | [`habgdb_inventory.html`](habgdb_inventory.html) | Filterable, sortable per-species inventory, tiered against NCBI |
 | [`habgdb_inventory.{tsv,json}`](habgdb_inventory.tsv) | Machine-readable versions. The JSON also carries the snapshot log, the NCBI name-match counts and the toxin producers missing from the species list |
+| [`habgdb_toxin_tiers.html`](habgdb_toxin_tiers.html) | Per-toxin-group tier list and database presence matrix (see below) |
+| [`habgdb_toxin_tiers.{tsv,json}`](habgdb_toxin_tiers.tsv) | Machine-readable versions, with every MIBiG entry and producer per group |
+| [`toxin_tiers.py`](toxin_tiers.py) | Builds the toxin tier list; `TOXIN_GROUPS` holds the per-group search terms |
+| [`fetch_toxin_refs.py`](fetch_toxin_refs.py) | Snapshots MIBiG 4.0 (HAB-relevant records) and TOXGDB's inventory into `data/` |
 | [`habgdb_toxins.tsv`](habgdb_toxins.tsv) | One row per IOC toxin: group, name, CAS, formula, InChIKey, HAEDAT id, syndromes, producer species (AphiaIDs) and the matching TOXGDB reference |
 | [`fetch_ioc_lists.py`](fetch_ioc_lists.py) | Refreshes the `data/` snapshots |
 | [`habgdb_inventory.py`](habgdb_inventory.py) | Builds the species list from `data/`, links toxins, resolves NCBI names and classifies |
@@ -81,7 +88,56 @@ are mostly C or D (3 of 156 in Tier A). Only 57 species have toxins
 attributed in the IOC Toxins database (11 linking to a TOXGDB
 reference). Many toxin records name no producer, or name a genus.
 
-## Tier definitions
+## Toxin tiers
+
+`toxin_tiers.py` asks the same question of the toxins rather than the
+organisms: can this toxin be found in a metagenome from its own
+biosynthetic genes, or only by proxy through a producer's genome? It counts
+per **toxin group**, not per compound, because congeners share one pathway
+(all 321 IOC microcystin entries come from the mcy cluster).
+
+[`habgdb_toxin_tiers.html`](habgdb_toxin_tiers.html) is the presence matrix
+across the reference databases, one row per group:
+
+| Column | What it holds |
+|---|---|
+| IOC Toxins DB | compounds in the group, and how many carry a structure, a formula, a CAS number or a named producer |
+| IOC HAB list notes | HAB-list species whose IOC "Harmful effects and toxins" note names the toxin, found with the same WoRMS note search SHARK4R uses for the non-toxic list |
+| HAEDAT | the HAEDAT event id or event-search link the Toxins database carries |
+| MIBiG 4.0 | biosynthetic gene clusters whose compounds match the group, with organism and status; retired entries are shown but not counted |
+| TOXGDB | the BGC reference and its per-sequence tier counts |
+| Producers | every producer species from both IOC sources, counted by HABGDB species tier |
+
+| Tier | Definition | Groups |
+|---|---|---:|
+| A | Complete gene cluster: an active, complete MIBiG entry or a complete-BGC sequence in TOXGDB | 8 |
+| B | Cluster known but partial or unverified | 1 |
+| C | No cluster; at least one producer has an assembled genome | 4 |
+| D | Producers named, none with an assembled genome | 13 |
+| E | No producer named by either IOC source | 3 |
+
+Tiers A and B mean the toxin's own genes can be searched for. C and D mean
+only the producer can be detected, which says nothing about whether that
+strain makes the toxin.
+
+### Snapshot of 2026-12-03
+
+29 groups, 605 compounds. Every tier-A group is a cyanobacterial toxin:
+microcystin, anatoxin, saxitoxin, nodularin, cylindrospermopsin,
+guanitoxin, aetokthonotoxin and lyngbyatoxin. All but lyngbyatoxin already
+have a TOXGDB reference, which makes lyngbyatoxin the obvious next
+addition there. Domoic acid is the only tier B. The whole
+dinoflagellate-toxin set (azaspiracid, ciguatoxin, brevetoxin, okadaic acid,
+yessotoxin, palytoxin and the rest) sits in C–E: no gene cluster is known
+for any of them, and their producers have few assembled genomes. The IOC
+Toxins database names a producer for only 18 groups, so most producer
+links come from the HAB-list notes.
+
+Producers the toxin sources name at species rank but that are not on the
+IOC HAB list (*Vibrio cholerae*, *Phaeodactylum tricornutum*, …) are tiered
+with the same NCBI classifier, so the proxy tiers see their genomes too.
+
+## Species tier definitions
 
 The same ladder as AISGDB and SARGDB:
 

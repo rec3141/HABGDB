@@ -1,0 +1,3951 @@
+{
+  "generated_at": "2026-12-03T22:10:14Z",
+  "tiers": {
+    "A": "Complete gene cluster",
+    "B": "Partial / unverified gene cluster",
+    "C": "Producer genome only",
+    "D": "Producer named, no genome",
+    "E": "No producer named"
+  },
+  "tier_counts": {
+    "A": 8,
+    "B": 1,
+    "C": 4,
+    "D": 13,
+    "E": 3
+  },
+  "toxin_groups": [
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0001016, BGC0001017; TOXGDB microcystin: 21 complete-BGC sequences",
+      "toxin_group": "Microcystin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 321,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
+      ],
+      "human_syndromes": [],
+      "mibig_active_complete": [
+        "BGC0001016",
+        "BGC0001017"
+      ],
+      "mibig_active_other": [
+        "BGC0001015",
+        "BGC0001667"
+      ],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0001015",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Planktothrix agardhii NIVA-CYA 126/8",
+          "locus": "AJ441056.1",
+          "compounds": [
+            "microcystin"
+          ]
+        },
+        {
+          "accession": "BGC0001016",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Anabaena sp. 90",
+          "locus": "AY212249.1",
+          "compounds": [
+            "microcystin"
+          ]
+        },
+        {
+          "accession": "BGC0001017",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Microcystis aeruginosa PCC 7806",
+          "locus": "AF183408.1",
+          "compounds": [
+            "microcystin LR"
+          ]
+        },
+        {
+          "accession": "BGC0001667",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Fischerella sp. CENA161",
+          "locus": "KX891213.1",
+          "compounds": [
+            "microcystin-LR",
+            "microcystin-FR",
+            "microcystin-LA",
+            "microcystin-LAba",
+            "microcystin-LM",
+            "microcystin-LV",
+            "microcystin-LL"
+          ]
+        }
+      ],
+      "toxgdb_ref": "microcystin",
+      "toxgdb_tiers": {
+        "A": 21,
+        "B": 2,
+        "C": 0,
+        "D": 0
+      },
+      "toxgdb_records": 25,
+      "n_producers": 63,
+      "n_producers_toxins_db": 3,
+      "n_producers_hab_notes": 60,
+      "producer_tier_counts": {
+        "A": 34,
+        "B": 1,
+        "C": 0,
+        "D": 21,
+        "E": 7
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Anabaena cylindrica",
+          "tier": "A",
+          "accession": "GCF_000317695.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anabaenopsis arnoldii",
+          "tier": "A",
+          "accession": "GCF_028331025.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanizomenon flos-aquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanizomenon flosaquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Calothrix parietina",
+          "tier": "A",
+          "accession": "GCF_014696555.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Desmonostoc muscorum",
+          "tier": "A",
+          "accession": "GCF_019734875.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum circinale",
+          "tier": "A",
+          "accession": "GCF_000426905.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum flos-aquae",
+          "tier": "A",
+          "accession": "GCF_012516395.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum lemmermannii",
+          "tier": "A",
+          "accession": "GCF_028330815.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fischerella major",
+          "tier": "A",
+          "accession": "GCF_001904645.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Geitlerinema splendidum",
+          "tier": "A",
+          "accession": "GCF_030055445.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gloeotrichia echinulata",
+          "tier": "A",
+          "accession": "GCA_042692285.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Kaarinaea lacus",
+          "tier": "A",
+          "accession": "GCF_975902315.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Kamptonema formosum",
+          "tier": "A",
+          "accession": "GCF_000332155.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Leptolyngbya boryana",
+          "tier": "A",
+          "accession": "GCF_002142475.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Limnospira fusiformis",
+          "tier": "A",
+          "accession": "GCF_012516315.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Limnothrix redekei",
+          "tier": "A",
+          "accession": "GCF_043235035.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis aeruginosa",
+          "tier": "A",
+          "accession": "GCF_000010625.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis flos-aquae",
+          "tier": "A",
+          "accession": "GCA_003389435.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis ichthyoblabe",
+          "tier": "A",
+          "accession": "GCF_050500245.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis novacekii",
+          "tier": "A",
+          "accession": "GCA_053538685.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis panniformis",
+          "tier": "A",
+          "accession": "GCF_001264245.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis viridis",
+          "tier": "A",
+          "accession": "GCF_003945305.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis wesenbergii",
+          "tier": "A",
+          "accession": "GCA_003386495.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Neowestiellopsis persica",
+          "tier": "A",
+          "accession": "GCA_056386255.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Nostoc carneum",
+          "tier": "A",
+          "accession": "GCF_002368155.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Okeanomitos corallinicola",
+          "tier": "A",
+          "accession": "GCF_038050375.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Parathermosynechococcus lividus",
+          "tier": "A",
+          "accession": "GCF_002754935.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Planktothrix agardhii",
+          "tier": "A",
+          "accession": "GCF_904830935.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Planktothrix prolifica",
+          "tier": "A",
+          "accession": "GCF_000464805.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Planktothrix rubescens",
+          "tier": "A",
+          "accession": "GCF_984783635.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Trichodesmium erythraeum",
+          "tier": "A",
+          "accession": "GCF_000014265.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Trichormus variabilis",
+          "tier": "A",
+          "accession": "GCF_009856605.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Woronichinia naegeliana",
+          "tier": "A",
+          "accession": "GCA_025370055.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis botrys",
+          "tier": "B",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aliinostoc bakau",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anagnostidinema carotinosum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Annamia toxica",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum sigmoideum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Leptolyngbya tenuis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Merismopedia tenuissima",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcoleus autumnalis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis bengalensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis fernandoi",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcystis pseudofilamentosa",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Odorella benthonica",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Oscillatoria limosa",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Oscillatoria tenuis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Phormidium corium",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudanabaena suomiensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudanabaena vesniana",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Rivularia biasolettiana",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Synechococcus nidulans",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Synechococcus rubescens",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Synechocystis aquatilis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Tolypothrix distorta",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anabaenopsis milleri",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanocapsa cumulus",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cyanobacterium cedrorum",
+          "tier": "E",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Cyanobium bacillare",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Perforafilum tunnellii",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Rivularia haematites",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Romeria caruaru",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Aphanizomenon flosaquae",
+        "Cyanobacterium cedrorum",
+        "Microcystis pseudofilamentosa"
+      ],
+      "genus_level_producers": [
+        "Dolichospermum (genus)",
+        "Leptolyngbya (genus)",
+        "Microcystis (genus)",
+        "Nostoc (genus)",
+        "Roseofilum (genus)",
+        "Synechococcus (genus)"
+      ]
+    },
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0000017; TOXGDB anatoxin_a: 1 complete-BGC sequences",
+      "toxin_group": "Anatoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 20,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [
+        "BGC0000017"
+      ],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0000017",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "[Oscillatoria] sp. PCC 6506",
+          "locus": "FJ477836.1",
+          "compounds": [
+            "anatoxin-a",
+            "homoanatoxin-a"
+          ]
+        }
+      ],
+      "toxgdb_ref": "anatoxin_a",
+      "toxgdb_tiers": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 15
+      },
+      "toxgdb_records": 17,
+      "n_producers": 21,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 21,
+      "producer_tier_counts": {
+        "A": 11,
+        "B": 1,
+        "C": 0,
+        "D": 7,
+        "E": 2
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Aphanizomenon flos-aquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cuspidothrix issatschenkoi",
+          "tier": "A",
+          "accession": "GCF_002934005.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum circinale",
+          "tier": "A",
+          "accession": "GCF_000426905.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum flos-aquae",
+          "tier": "A",
+          "accession": "GCF_012516395.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum lemmermannii",
+          "tier": "A",
+          "accession": "GCF_028330815.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum planctonicum",
+          "tier": "A",
+          "accession": "GCF_009712075.2",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Geitlerinema splendidum",
+          "tier": "A",
+          "accession": "GCF_030055445.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Kamptonema formosum",
+          "tier": "A",
+          "accession": "GCF_000332155.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Limnospira fusiformis",
+          "tier": "A",
+          "accession": "GCF_012516315.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Planktothrix rubescens",
+          "tier": "A",
+          "accession": "GCF_984783635.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Tychonema bourrellyi",
+          "tier": "A",
+          "accession": "GCF_002412335.2",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum spiroides",
+          "tier": "B",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anagnostidinema carotinosum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum macrosporum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum mendotae",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum sigmoideum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcoleus autumnalis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudanabaena limnetica",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Raphidiopsis mediterranea",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Blennothrix lyngbyacea",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcoleus favosus",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0000188; TOXGDB saxitoxin: 1 complete-BGC sequences",
+      "toxin_group": "Saxitoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 17,
+      "ioc_with_structure": 3,
+      "ioc_with_formula": 3,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?searchtext[syndromeID]=6"
+      ],
+      "human_syndromes": [
+        "Paralytical Shellfish Poisoning"
+      ],
+      "mibig_active_complete": [
+        "BGC0000188"
+      ],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0000188",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Cylindrospermopsis raciborskii T3",
+          "locus": "DQ787200.1",
+          "compounds": [
+            "saxitoxin",
+            "neosaxitoxin",
+            "decarbamoylsaxitoxin",
+            "gonyautoxin 3",
+            "gonyautoxin 2"
+          ]
+        }
+      ],
+      "toxgdb_ref": "saxitoxin",
+      "toxgdb_tiers": {
+        "A": 1,
+        "B": 0,
+        "C": 14,
+        "D": 19
+      },
+      "toxgdb_records": 34,
+      "n_producers": 30,
+      "n_producers_toxins_db": 6,
+      "n_producers_hab_notes": 28,
+      "producer_tier_counts": {
+        "A": 13,
+        "B": 3,
+        "C": 5,
+        "D": 9,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Aphanizomenon flos-aquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanizomenon gracile",
+          "tier": "A",
+          "accession": "GCA_030336445.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cuspidothrix issatschenkoi",
+          "tier": "A",
+          "accession": "GCF_002934005.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cylindrospermum stagnale",
+          "tier": "A",
+          "accession": "GCF_000317535.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum circinale",
+          "tier": "A",
+          "accession": "GCF_000426905.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum lemmermannii",
+          "tier": "A",
+          "accession": "GCF_028330815.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fischerella major",
+          "tier": "A",
+          "accession": "GCF_001904645.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Heteroscytonema crispum",
+          "tier": "A",
+          "accession": "GCA_044006015.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Limnothrix redekei",
+          "tier": "A",
+          "accession": "GCF_043235035.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Lingulaulax polyedra",
+          "tier": "A",
+          "accession": "GCA_037575995.1",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microseira wollei",
+          "tier": "A",
+          "accession": "GCF_020521235.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Raphidiopsis brookii",
+          "tier": "A",
+          "accession": "GCF_000175855.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Trichodesmium erythraeum",
+          "tier": "A",
+          "accession": "GCF_000014265.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium andersonii",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium catenella",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium tamarense",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium minutum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium pacificum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gymnodinium catenatum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Pyrodinium bahamense",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Pyrodinium bahamense var. compressum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium leei",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium tamiyavanichii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Anagnostidinema amphibium",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anagnostidinema lemmermannii",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Centrodinium punctatum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Hapalosiphon hibernicus",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Leptolyngbya tenuis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcoleus autumnalis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Phormidium uncinatum",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "A",
+      "tier_reason": "TOXGDB nodularin: 2 complete-BGC sequences",
+      "toxin_group": "Nodularin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 9,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [
+        "BGC0000396",
+        "BGC0001705"
+      ],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0000396",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Nostoc sp. 73.1",
+          "locus": "JF342711.1",
+          "compounds": [
+            "nodularin"
+          ]
+        },
+        {
+          "accession": "BGC0001705",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Nostoc sp. CENA543",
+          "locus": "MF668122.1",
+          "compounds": [
+            "nodularin"
+          ]
+        }
+      ],
+      "toxgdb_ref": "nodularin",
+      "toxgdb_tiers": {
+        "A": 2,
+        "B": 1,
+        "C": 0,
+        "D": 3
+      },
+      "toxgdb_records": 6,
+      "n_producers": 10,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 10,
+      "producer_tier_counts": {
+        "A": 3,
+        "B": 0,
+        "C": 0,
+        "D": 2,
+        "E": 5
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Fischerella major",
+          "tier": "A",
+          "accession": "GCF_001904645.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Nodularia sphaerocarpa",
+          "tier": "A",
+          "accession": "GCF_022376295.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Nodularia spumigena",
+          "tier": "A",
+          "accession": "GCF_003054475.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Iningainema pulvinus",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Merismopedia tenuissima",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anathece stratus",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanocapsa delicatissima",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanocapsa incerta",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cyanocatena imperfecta",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cyanodictyon planctonicum",
+          "tier": "E",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0000978; TOXGDB cylindrospermopsin: 7 complete-BGC sequences",
+      "toxin_group": "Cylindrospermopsin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 3,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [
+        "BGC0000978"
+      ],
+      "mibig_active_other": [
+        "BGC0000979",
+        "BGC0000980",
+        "BGC0000981"
+      ],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0000978",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Cylindrospermopsis raciborskii AWT205",
+          "locus": "EU140798.1",
+          "compounds": [
+            "cylindrospermopsin"
+          ]
+        },
+        {
+          "accession": "BGC0000979",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Aphanizomenon sp. 10E9",
+          "locus": "GQ385959.1",
+          "compounds": [
+            "cylindrospermopsin"
+          ]
+        },
+        {
+          "accession": "BGC0000980",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Aphanizomenon sp. 22D11",
+          "locus": "GQ385960.1",
+          "compounds": [
+            "cylindrospermopsin"
+          ]
+        },
+        {
+          "accession": "BGC0000981",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Aphanizomenon sp. 10E6",
+          "locus": "GQ385961.1",
+          "compounds": [
+            "cylindrospermopsin"
+          ]
+        }
+      ],
+      "toxgdb_ref": "cylindrospermopsin",
+      "toxgdb_tiers": {
+        "A": 7,
+        "B": 0,
+        "C": 2,
+        "D": 8
+      },
+      "toxgdb_records": 17,
+      "n_producers": 13,
+      "n_producers_toxins_db": 2,
+      "n_producers_hab_notes": 11,
+      "producer_tier_counts": {
+        "A": 9,
+        "B": 0,
+        "C": 0,
+        "D": 4,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Aphanizomenon flos-aquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Aphanizomenon flosaquae",
+          "tier": "A",
+          "accession": "GCF_000521175.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Aphanizomenon gracile",
+          "tier": "A",
+          "accession": "GCA_030336445.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Chrysosporum bergii",
+          "tier": "A",
+          "accession": "GCF_029891735.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Cylindrospermopsis raciborskii",
+          "tier": "A",
+          "accession": "GCF_003367075.2",
+          "group": "Cyanophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum planctonicum",
+          "tier": "A",
+          "accession": "GCF_009712075.2",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microseira wollei",
+          "tier": "A",
+          "accession": "GCF_020521235.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Raphidiopsis curvata",
+          "tier": "A",
+          "accession": "GCF_002368135.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Umezakia ovalisporum",
+          "tier": "A",
+          "accession": "GCF_029891685.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Anabaena lapponica",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Dolichospermum mendotae",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Microcoleus autumnalis",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Raphidiopsis mediterranea",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Aphanizomenon flosaquae"
+      ],
+      "genus_level_producers": [
+        "Anabaena (genus)",
+        "Aphanizomenon (genus)",
+        "Kamptonema (genus)",
+        "Lyngbya (genus)"
+      ]
+    },
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0000384",
+      "toxin_group": "Lyngbyatoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 1,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [
+        "BGC0000384"
+      ],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [
+        {
+          "accession": "BGC0000384",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Lyngbya majuscula",
+          "locus": "AY588942.1",
+          "compounds": [
+            "lyngbyatoxin"
+          ]
+        }
+      ],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 2,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 2,
+      "producer_tier_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Moorena producens",
+          "tier": "A",
+          "accession": "GCF_001767235.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Lyngbya majuscula",
+          "tier": "D",
+          "accession": "",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": [
+        "Anabaena (genus)",
+        "Moorea (genus)"
+      ]
+    },
+    {
+      "tier": "A",
+      "tier_reason": "TOXGDB aetokthonotoxin: 2 complete-BGC sequences",
+      "toxin_group": "Aetokthonotoxin",
+      "in_ioc_toxins": false,
+      "ioc_compounds": 0,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [
+        "BGC0002643"
+      ],
+      "mibig_retired": [
+        "BGC0002368"
+      ],
+      "mibig": [
+        {
+          "accession": "BGC0002368",
+          "status": "retired",
+          "completeness": "unknown",
+          "organism": "Penicillium citrinum",
+          "locus": "BCKA01000016.1",
+          "compounds": [
+            "21R-citrinadin A",
+            "aetokthonotoxin"
+          ]
+        },
+        {
+          "accession": "BGC0002643",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Aetokthonos hydrillicola Thurmond2011",
+          "locus": "MT225528.1",
+          "compounds": [
+            "aetokthonotoxin"
+          ]
+        }
+      ],
+      "toxgdb_ref": "aetokthonotoxin",
+      "toxgdb_tiers": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "toxgdb_records": 2,
+      "n_producers": 0,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "",
+      "producers": [],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "A",
+      "tier_reason": "MIBiG complete: BGC0002148; TOXGDB guanitoxin: 1 complete-BGC sequences",
+      "toxin_group": "Guanitoxin",
+      "in_ioc_toxins": false,
+      "ioc_compounds": 0,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [
+        "BGC0002148"
+      ],
+      "mibig_active_other": [],
+      "mibig_retired": [
+        "BGC0002717"
+      ],
+      "mibig": [
+        {
+          "accession": "BGC0002148",
+          "status": "active",
+          "completeness": "complete",
+          "organism": "Sphaerospermopsis torques-reginae ITEP-024",
+          "locus": "CP080598.1",
+          "compounds": [
+            "guanitoxin"
+          ]
+        },
+        {
+          "accession": "BGC0002717",
+          "status": "retired",
+          "completeness": "unknown",
+          "organism": "Sphaerospermopsis torques-reginae ITEP-024",
+          "locus": "CP080598.1",
+          "compounds": [
+            "guanitoxin"
+          ]
+        }
+      ],
+      "toxgdb_ref": "guanitoxin",
+      "toxgdb_tiers": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0
+      },
+      "toxgdb_records": 1,
+      "n_producers": 0,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "",
+      "producers": [],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "B",
+      "tier_reason": "MIBiG BGC0002644 (unknown)",
+      "toxin_group": "Domoic Acid",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 2,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
+      ],
+      "human_syndromes": [
+        "Amnesic Shellfish Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [
+        "BGC0002644"
+      ],
+      "mibig_retired": [
+        "BGC0003166"
+      ],
+      "mibig": [
+        {
+          "accession": "BGC0002644",
+          "status": "active",
+          "completeness": "unknown",
+          "organism": "Chondria armata",
+          "locus": "OK169902.1",
+          "compounds": [
+            "domoic acid",
+            "isodomoic acid A",
+            "isodomoic acid B",
+            "prekainic acid",
+            "7'-carboxyN-geranyl-L-glutamic acid",
+            "isodomoic acid C"
+          ]
+        },
+        {
+          "accession": "BGC0003166",
+          "status": "retired",
+          "completeness": "partial",
+          "organism": "Pseudo-nitzschia multistriata",
+          "locus": "GCA_900660405.1",
+          "compounds": [
+            "domoic acid"
+          ]
+        }
+      ],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 26,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 25,
+      "producer_tier_counts": {
+        "A": 3,
+        "B": 8,
+        "C": 4,
+        "D": 11,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Pseudo-nitzschia delicatissima",
+          "tier": "A",
+          "accession": "GCA_037355735.1",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia multiseries",
+          "tier": "A",
+          "accession": "GCA_037355745.1",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia multistriata",
+          "tier": "A",
+          "accession": "GCA_900660405.1",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Amphora coffeaeformis",
+          "tier": "B",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Chaetoceros costatus",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Nitzschia navis-varingica",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia brasiliana",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia calliantha",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia fukuyoi",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia punctionis",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia subpacifica",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia australis",
+          "tier": "C",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia fraudulenta",
+          "tier": "C",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia granii",
+          "tier": "C",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia turgidula",
+          "tier": "C",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Nitzschia bizertensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia abrensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia batesiana",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia bipertita",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia caciantha",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia hasleana",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia kodamae",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia lundholmiae",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia obtusa",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia subcurvata",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia subfraudulenta",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Amphora coffeaeformis"
+      ],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "C",
+      "tier_reason": "1 of 4 producer species have an assembled genome",
+      "toxin_group": "Palytoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 15,
+      "ioc_with_structure": 4,
+      "ioc_with_formula": 11,
+      "ioc_with_cas": 2,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 4,
+      "n_producers_toxins_db": 1,
+      "n_producers_hab_notes": 4,
+      "producer_tier_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "D": 2,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Trichodesmium erythraeum",
+          "tier": "A",
+          "accession": "GCF_000014265.1",
+          "group": "Cyanophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Ostreopsis ovata",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Ostreopsis fattorussoi",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Ostreopsis mascarenensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": [
+        "Ostreopsis (genus)",
+        "Palythoa (genus)"
+      ]
+    },
+    {
+      "tier": "C",
+      "tier_reason": "3 of 3 producer species have an assembled genome",
+      "toxin_group": "Tetrodotoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 14,
+      "ioc_with_structure": 2,
+      "ioc_with_formula": 2,
+      "ioc_with_cas": 2,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [
+        "Paralytical Shellfish Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 3,
+      "n_producers_toxins_db": 1,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 3,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Prorocentrum cordatum",
+          "tier": "A",
+          "accession": "GCA_963575745.1",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Vibrio cholerae",
+          "tier": "A",
+          "accession": "GCF_008369605.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Vibrio parahaemolyticus",
+          "tier": "A",
+          "accession": "GCF_000196095.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Vibrio cholerae",
+        "Vibrio parahaemolyticus"
+      ],
+      "genus_level_producers": [
+        "Actinobacteria (phylum)",
+        "Aeromonas (genus)",
+        "Alteromonas (genus)",
+        "Bacillus (genus)",
+        "Nocardiopsis (genus)",
+        "Pseudoalteromonas (genus)",
+        "Pseudomonas (genus)",
+        "Roseobacter (genus)"
+      ]
+    },
+    {
+      "tier": "C",
+      "tier_reason": "1 of 1 producer species have an assembled genome",
+      "toxin_group": "Prymnesin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 4,
+      "ioc_with_structure": 4,
+      "ioc_with_formula": 4,
+      "ioc_with_cas": 3,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [
+        "BGC0003167"
+      ],
+      "mibig": [
+        {
+          "accession": "BGC0003167",
+          "status": "retired",
+          "completeness": "partial",
+          "organism": "Prymnesium parvum 12B1",
+          "locus": "PRJNA807128",
+          "compounds": [
+            "prymnesin-1"
+          ]
+        }
+      ],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 1,
+      "n_producers_toxins_db": 1,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Prymnesium parvum",
+          "tier": "A",
+          "accession": "GCA_040529105.1",
+          "group": "Coccolithophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "C",
+      "tier_reason": "6 of 16 producer species have an assembled genome",
+      "toxin_group": "\u03b2-N-methylamino-L-alanine",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 1,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 16,
+      "n_producers_toxins_db": 8,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 6,
+        "B": 2,
+        "C": 3,
+        "D": 5,
+        "E": 0
+      },
+      "best_producer_tier": "A",
+      "producers": [
+        {
+          "scientific_name": "Phaeodactylum tricornutum",
+          "tier": "A",
+          "accession": "GCA_055434865.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia delicatissima",
+          "tier": "A",
+          "accession": "GCA_037355735.1",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia multiseries",
+          "tier": "A",
+          "accession": "GCA_037355745.1",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Skeletonema marinoi",
+          "tier": "A",
+          "accession": "GCA_030544225.1",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Thalassiosira gravida",
+          "tier": "A",
+          "accession": "GCA_037356215.2",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Thalassiosira pseudonana",
+          "tier": "A",
+          "accession": "GCF_000149405.2",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Chaetoceros decipiens",
+          "tier": "B",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia simulans",
+          "tier": "B",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gymnodinium catenatum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia fraudulenta",
+          "tier": "C",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Thalassiosira minima",
+          "tier": "C",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Halamphora coffeaeformis",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Planktoniella blanda",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia bipertita",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Pseudo-nitzschia lundholmiae",
+          "tier": "D",
+          "accession": "",
+          "group": "Bacillariophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Thalassiosira lundiana",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Chaetoceros decipiens",
+        "Halamphora coffeaeformis",
+        "Phaeodactylum tricornutum",
+        "Planktoniella blanda",
+        "Skeletonema marinoi",
+        "Thalassiosira gravida",
+        "Thalassiosira lundiana",
+        "Thalassiosira minima"
+      ],
+      "genus_level_producers": [
+        "Chaetoceros (genus)",
+        "Leptolyngbya (genus)",
+        "Navicula (genus)",
+        "Pseudo-nitzschia (genus)",
+        "Thalassiosira (genus)"
+      ]
+    },
+    {
+      "tier": "D",
+      "tier_reason": "5 producer species, none with an assembly",
+      "toxin_group": "Azaspiracid",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 52,
+      "ioc_with_structure": 29,
+      "ioc_with_formula": 47,
+      "ioc_with_cas": 2,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=AZP&mapOnly=1"
+      ],
+      "human_syndromes": [
+        "Azaspiracid Shellfish Poisoning",
+        "Ciguatera Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 5,
+      "n_producers_toxins_db": 3,
+      "n_producers_hab_notes": 4,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "D": 4,
+        "E": 0
+      },
+      "best_producer_tier": "B",
+      "producers": [
+        {
+          "scientific_name": "Azadinium spinosum",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Amphidoma languida",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Azadinium dexteroporum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Azadinium poporum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Protoperidinium crassipes",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Protoperidinium crassipes"
+      ],
+      "genus_level_producers": [
+        "Azadinium (genus)"
+      ]
+    },
+    {
+      "tier": "D",
+      "tier_reason": "11 producer species, none with an assembly",
+      "toxin_group": "Ciguatoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 24,
+      "ioc_with_structure": 3,
+      "ioc_with_formula": 3,
+      "ioc_with_cas": 2,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=CFP"
+      ],
+      "human_syndromes": [
+        "Ciguatera Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 11,
+      "n_producers_toxins_db": 2,
+      "n_producers_hab_notes": 9,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 4,
+        "D": 7,
+        "E": 0
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Gambierdiscus caribaeus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus excentricus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus pacificus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus silvae",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Fukuyoa paulensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fukuyoa ruetzleri",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fukuyoa yasumotoi",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus cheloniae",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus holmesii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus lapillus",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus lewisii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "5 producer species, none with an assembly",
+      "toxin_group": "Brevetoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 14,
+      "ioc_with_structure": 4,
+      "ioc_with_formula": 4,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "https://haedat.iode.org/browse-events/?q=karenia+brevis&nature=toxin&page=1"
+      ],
+      "human_syndromes": [
+        "Neurotoxic Shellfish Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 5,
+      "n_producers_toxins_db": 2,
+      "n_producers_hab_notes": 3,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "E": 2
+      },
+      "best_producer_tier": "B",
+      "producers": [
+        {
+          "scientific_name": "Karenia brevis",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Karenia papilionacea",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Karenia cristata",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Karenia bicuneiformis",
+          "tier": "E",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Karenia concordia",
+          "tier": "E",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "18 producer species, none with an assembly",
+      "toxin_group": "Okadaic acid",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 14,
+      "ioc_with_structure": 4,
+      "ioc_with_formula": 9,
+      "ioc_with_cas": 8,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=DSP&mapOnly=1"
+      ],
+      "human_syndromes": [
+        "Diarrhetic Shellfish Poisoning"
+      ],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 18,
+      "n_producers_toxins_db": 14,
+      "n_producers_hab_notes": 10,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 2,
+        "C": 7,
+        "D": 9,
+        "E": 0
+      },
+      "best_producer_tier": "B",
+      "producers": [
+        {
+          "scientific_name": "Prorocentrum lima",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum texanum",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis acuminata",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis acuta",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis caudata",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis fortii",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis ovum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis sacculus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum hoffmannianum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis miles",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis norvegica",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum caipirignum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum cassubicum",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum concavum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum faustiae",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum formosum",
+          "tier": "D",
+          "accession": "",
+          "group": "",
+          "sources": [
+            "not_on_hab_list"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum leve",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Prorocentrum rhathymum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [
+        "Prorocentrum cassubicum",
+        "Prorocentrum faustiae",
+        "Prorocentrum formosum"
+      ],
+      "genus_level_producers": [
+        "Dinophysis (genus)"
+      ]
+    },
+    {
+      "tier": "D",
+      "tier_reason": "9 producer species, none with an assembly",
+      "toxin_group": "Pectenotoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 14,
+      "ioc_with_structure": 3,
+      "ioc_with_formula": 4,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [
+        "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
+      ],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 9,
+      "n_producers_toxins_db": 9,
+      "n_producers_hab_notes": 5,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 6,
+        "D": 3,
+        "E": 0
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Dinophysis acuminata",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis acuta",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis caudata",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis fortii",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis infundibulum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis sacculus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis miles",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis norvegica",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Dinophysis tripos",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "7 producer species, none with an assembly",
+      "toxin_group": "Yessotoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 12,
+      "ioc_with_structure": 1,
+      "ioc_with_formula": 1,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 7,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 7,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 3,
+        "D": 3,
+        "E": 1
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Coolia palmyrensis",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gonyaulax spinifera",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Protoceratium reticulatum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Coolia canariensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Coolia tropicalis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gonyaulax bohaiensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gonyaulax taylorii",
+          "tier": "E",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "1 producer species, none with an assembly",
+      "toxin_group": "Pinnatoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 11,
+      "ioc_with_structure": 11,
+      "ioc_with_formula": 11,
+      "ioc_with_cas": 4,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 1,
+      "n_producers_toxins_db": 1,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0
+      },
+      "best_producer_tier": "D",
+      "producers": [
+        {
+          "scientific_name": "Vulcanodinium rugosum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "8 producer species, none with an assembly",
+      "toxin_group": "Gambierdiscus-toxins",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 10,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 8,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 8,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 4,
+        "D": 3,
+        "E": 0
+      },
+      "best_producer_tier": "B",
+      "producers": [
+        {
+          "scientific_name": "Gambierdiscus australes",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus caribaeus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus pacificus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus polynesiensis",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus silvae",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fukuyoa yasumotoi",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus holmesii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus lewisii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "7 producer species, none with an assembly",
+      "toxin_group": "Goniodomin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 8,
+      "ioc_with_structure": 8,
+      "ioc_with_formula": 8,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 7,
+      "n_producers_toxins_db": 4,
+      "n_producers_hab_notes": 7,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "D": 5,
+        "E": 1
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Alexandrium monilatum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium hiranoi",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium limii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium pseudogonyaulax",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium taylorii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Centrodinium punctatum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Alexandrium ogatae",
+          "tier": "E",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "3 producer species, none with an assembly",
+      "toxin_group": "Gymnodimine",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 8,
+      "ioc_with_structure": 8,
+      "ioc_with_formula": 8,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 3,
+      "n_producers_toxins_db": 2,
+      "n_producers_hab_notes": 2,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "D": 1,
+        "E": 0
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Alexandrium ostenfeldii",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Karenia selliformis",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Centrodinium punctatum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "11 producer species, none with an assembly",
+      "toxin_group": "Maitotoxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 8,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 8,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 11,
+      "n_producers_toxins_db": 5,
+      "n_producers_hab_notes": 9,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 1,
+        "C": 3,
+        "D": 7,
+        "E": 0
+      },
+      "best_producer_tier": "B",
+      "producers": [
+        {
+          "scientific_name": "Gambierdiscus australes",
+          "tier": "B",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus belizeanus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus excentricus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus pacificus",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Fukuyoa paulensis",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus cheloniae",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes",
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus holmesii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus honu",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus lapillus",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus lewisii",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "hab_notes"
+          ]
+        },
+        {
+          "scientific_name": "Gambierdiscus toxicus",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": [
+        "Gambierdiscus (genus)"
+      ]
+    },
+    {
+      "tier": "D",
+      "tier_reason": "2 producer species, none with an assembly",
+      "toxin_group": "Sterolysins",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 7,
+      "ioc_with_structure": 2,
+      "ioc_with_formula": 7,
+      "ioc_with_cas": 1,
+      "haedat_event_ids": [
+        "NO-19-025"
+      ],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 2,
+      "n_producers_toxins_db": 2,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "C",
+      "producers": [
+        {
+          "scientific_name": "Chrysochromulina leadbeateri",
+          "tier": "C",
+          "accession": "",
+          "group": "Coccolithophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        },
+        {
+          "scientific_name": "Karlodinium veneficum",
+          "tier": "C",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "D",
+      "tier_reason": "1 producer species, none with an assembly",
+      "toxin_group": "Portimine",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 2,
+      "ioc_with_structure": 2,
+      "ioc_with_formula": 2,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 1,
+      "n_producers_toxins_db": 1,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 1,
+        "E": 0
+      },
+      "best_producer_tier": "D",
+      "producers": [
+        {
+          "scientific_name": "Vulcanodinium rugosum",
+          "tier": "D",
+          "accession": "",
+          "group": "Dinophyceae",
+          "sources": [
+            "toxins_db"
+          ]
+        }
+      ],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "E",
+      "tier_reason": "no producer named",
+      "toxin_group": "Karenia brevisulcata toxin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 11,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 0,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "",
+      "producers": [],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "E",
+      "tier_reason": "no producer named",
+      "toxin_group": "Gymnocin",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 2,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 0,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "",
+      "producers": [],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    },
+    {
+      "tier": "E",
+      "tier_reason": "no producer named",
+      "toxin_group": "Polycavernoside",
+      "in_ioc_toxins": true,
+      "ioc_compounds": 1,
+      "ioc_with_structure": 0,
+      "ioc_with_formula": 0,
+      "ioc_with_cas": 0,
+      "haedat_event_ids": [],
+      "haedat_links": [],
+      "human_syndromes": [],
+      "mibig_active_complete": [],
+      "mibig_active_other": [],
+      "mibig_retired": [],
+      "mibig": [],
+      "toxgdb_ref": "",
+      "toxgdb_tiers": {},
+      "toxgdb_records": 0,
+      "n_producers": 0,
+      "n_producers_toxins_db": 0,
+      "n_producers_hab_notes": 0,
+      "producer_tier_counts": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 0,
+        "E": 0
+      },
+      "best_producer_tier": "",
+      "producers": [],
+      "producers_not_in_habgdb": [],
+      "genus_level_producers": []
+    }
+  ]
+}

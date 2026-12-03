@@ -1,0 +1,37 @@
+{
+  "fetched_at": "2026-12-03T21:51:32Z",
+  "files": {
+    "mibig_4.0_hab.json": {
+      "url": "https://dl.secondarymetabolites.org/mibig/mibig_json_4.0.tar.gz",
+      "sha256_tarball": "986f1a69fb5eeb84fd7c0175ae921304c22fd5f8ed04c96d8c1c0c95a145837b",
+      "records_scanned": 3013,
+      "records_kept": 20,
+      "accessions": [
+        "BGC0000017",
+        "BGC0000188",
+        "BGC0000384",
+        "BGC0000396",
+        "BGC0000978",
+        "BGC0000979",
+        "BGC0000980",
+        "BGC0000981",
+        "BGC0001015",
+        "BGC0001016",
+        "BGC0001017",
+        "BGC0001667",
+        "BGC0001705",
+        "BGC0002148",
+        "BGC0002368",
+        "BGC0002643",
+        "BGC0002644",
+        "BGC0002717",
+        "BGC0003166",
+        "BGC0003167"
+      ]
+    },
+    "toxgdb_inventory.json": {
+      "url": "https://raw.githubusercontent.com/rec3141/TOXGDB/main/hab_inventory.json",
+      "sha256": "7d1ce07e296498d495c902df4f68bec40f165c9f812b80be768c3c03c83fc3f2"
+    }
+  }
+}

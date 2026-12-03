@@ -22,6 +22,11 @@ and filters are used:
   get_toxin_list()                           -> data/ioc_toxins.json.gz
       IOC-UNESCO Toxins database API (https://toxins.hais.ioc-unesco.org/).
 
+  (not in SHARK4R)                           -> data/ioc_hab_note_producers.tsv
+      The same WoRMS note search SHARK4R uses for the non-toxic list, run
+      once per toxin search term in toxin_tiers.TOXIN_GROUPS: every taxon
+      whose IOC "Harmful effects and toxins" note mentions the toxin.
+
 Also writes data/ioc_fetch_log.json (URLs, timestamps, row counts, SHA-256).
 Run it to refresh the vendored snapshot, then re-run habgdb_inventory.py.
 """
@@ -53,6 +58,10 @@ NONTOXIC_SEARCH_URL = (
 )
 WORMS_RECORDS_URL = "https://www.marinespecies.org/rest/AphiaRecordsByAphiaIDs"
 TOXINS_URL = "https://toxins.hais.ioc-unesco.org/api/toxins/"
+NOTE_SEARCH_URL = (
+    "https://www.marinespecies.org/aphia.php?p=taxlist"
+    "&nType=Harmful+effects+and+toxins&nComp=contains&nName={term}&rSkips=0&adv=1"
+)
 
 # WoRMS REST field -> column name used by the HAB export (SHARK4R's mapping).
 WORMS_COLS = [
@@ -91,13 +100,33 @@ def fetch_hab_list():
     return text
 
 
-def fetch_nontoxic():
-    html = http(NONTOXIC_SEARCH_URL).decode("utf-8", "replace")
-    ids = []
+def note_search(url):
+    """AphiaID and displayed name of each hit of a WoRMS note search."""
+    html = http(url).decode("utf-8", "replace")
+    hits = []
     for block in re.findall(r'<li class="list-group-item">.*?</li>', html, re.S):
         m = re.search(r"aphia\.php\?p=taxdetails&id=(\d+)", block)
         if m:
-            ids.append(int(m.group(1)))
+            name = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", block)).strip()
+            hits.append((int(m.group(1)), name))
+    return hits
+
+
+def fetch_note_producers():
+    import toxin_tiers
+    lines = ["toxin_group\tsearch_term\tAphiaID\tdisplay_name"]
+    for group, spec in toxin_tiers.TOXIN_GROUPS.items():
+        for term in spec.get("notes") or []:
+            time.sleep(5)
+            hits = note_search(NOTE_SEARCH_URL.format(term=urllib.parse.quote_plus(term)))
+            print(f"[fetch]   {group} / {term}: {len(hits)}", file=sys.stderr)
+            for aid, name in hits:
+                lines.append(f"{group}\t{term}\t{aid}\t{name}")
+    return "\n".join(lines) + "\n"
+
+
+def fetch_nontoxic():
+    ids = [aid for aid, _ in note_search(NONTOXIC_SEARCH_URL)]
     if not ids:
         sys.exit("WoRMS non-toxigenic search returned no records; "
                  "the search parameters may have changed")
@@ -154,6 +183,14 @@ def main():
         "url": NONTOXIC_SEARCH_URL, "records_url": WORMS_RECORDS_URL,
         "search_hits": n_ids, "rows": nt.count("\n") - 1,
         "sha256": sha256(nt.encode())}
+
+    print("[fetch] IOC HAB list toxin notes (WoRMS)", file=sys.stderr)
+    notes = fetch_note_producers()
+    p = os.path.join(args.outdir, "ioc_hab_note_producers.tsv")
+    open(p, "w", encoding="utf-8").write(notes)
+    log["files"]["ioc_hab_note_producers.tsv"] = {
+        "url": NOTE_SEARCH_URL, "rows": notes.count("\n") - 1,
+        "sha256": sha256(notes.encode())}
 
     print("[fetch] IOC-UNESCO toxins", file=sys.stderr)
     raw, n = fetch_toxins()

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:46:10Z",
+  "generated_at": "2026-12-03T22:10:13Z",
   "source": "IOC-UNESCO Harmful Microalgae (toxic + harmful non-toxic)",
   "n_species": 345,
   "tier_counts": {
@@ -11193,7 +11193,7 @@
     }
   ],
   "ioc_snapshot": {
-    "fetched_at": "2026-12-03T20:21:55Z",
+    "fetched_at": "2026-12-03T21:52:49Z",
     "method": "Python port of SHARK4R R/hab_api_functions.R (get_hab_list, get_toxin_list)",
     "files": {
       "ioc_hab_taxlist.tsv": {
@@ -11208,6 +11208,11 @@
         "search_hits": 67,
         "rows": 67,
         "sha256": "50bd0e1fbd8c4ebd623fbb66af883cb0e6fd6f2d705c5ba4b1f5bd4fb653da1f"
+      },
+      "ioc_hab_note_producers.tsv": {
+        "url": "https://www.marinespecies.org/aphia.php?p=taxlist&nType=Harmful+effects+and+toxins&nComp=contains&nName={term}&rSkips=0&adv=1",
+        "rows": 249,
+        "sha256": "7cb205eddd59bd7778c2b7268382c6dc5a2576bcac9f8f24514858771bc8ac78"
       },
       "ioc_toxins.json.gz": {
         "url": "https://toxins.hais.ioc-unesco.org/api/toxins/",

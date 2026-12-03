@@ -73,12 +73,13 @@ def read_tsv(path):
         return list(csv.DictReader(fh, delimiter="\t"))
 
 
-def collapse(rows, list_name, species_only=True):
-    """Collapse IOC rows onto accepted AphiaIDs → OrderedDict[aphia] = record.
+def accepted_resolver(rows):
+    """Return resolve(aphia_id) → (accepted_aphia_id, accepted_name).
 
     AphiaID_accepted can point at a record that is itself unaccepted
     (Gessnerium catenellum → Gessnerium catenella → Alexandrium catenella),
-    so the pointer is followed through the list to its end."""
+    so the pointer is followed through the list to its end. IDs not on the
+    list resolve to themselves with an empty name."""
     link = {}
     for r in rows:
         aid = (r.get("AphiaID") or "").strip()
@@ -87,6 +88,8 @@ def collapse(rows, list_name, species_only=True):
                          (r.get("ScientificName_accepted") or r.get("ScientificName") or "").strip())
 
     def resolve(aid):
+        if aid not in link:
+            return aid, ""
         acc, name = link[aid]
         seen = {aid}
         while acc in link and acc not in seen:
@@ -96,7 +99,13 @@ def collapse(rows, list_name, species_only=True):
                 break
             acc, name = nxt, nxt_name
         return acc, name
+    return resolve
 
+
+def collapse(rows, list_name, species_only=True):
+    """Collapse IOC rows onto accepted AphiaIDs → OrderedDict[aphia] = record,
+    following accepted-name chains (accepted_resolver)."""
+    resolve = accepted_resolver(rows)
     out = OrderedDict()
     for r in rows:
         if species_only and "Species" in r and not (r.get("Species") or "").strip():
@@ -333,6 +342,7 @@ def main():
     mc = Counter(r["ncbi_match"] for r in species.values())
     print(f"[habgdb] NCBI name resolution: {dict(mc)}", file=sys.stderr)
     species, merged = merge_by_taxid(species)
+    lc = Counter(r["list"] for r in species.values())
     print(f"[habgdb] merged {len(merged)} IOC records onto a shared NCBI taxid; "
           f"{len(species)} species remain", file=sys.stderr)
 

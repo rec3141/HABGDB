@@ -1,0 +1,5789 @@
+[
+ {
+  "accession": "BGC0000017",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "GTMWOIPTWIF6ILYNEBGWTDRO"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Removed ketoreductase stereochemistry annotation from modules without ketoreductases"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Added AMP-binding domain substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    },
+    {
+     "version": "5",
+     "entries": [
+      {
+       "contributors": [
+        "4ZBJCWV5NZUBDJXCSIV4TKIA",
+        "AZ5TULIEK5NJ6VTMP7B6DJUW",
+        "B54ZPFB4PBVBWY2K6JZNBOD5"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-06-11",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "FJ477836.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "PKS",
+     "subclass": "Type I",
+     "cyclases": []
+    },
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    }
+   ],
+   "modules": [
+    {
+     "type": "pks-modular",
+     "name": "1",
+     "genes": [
+      "anaE"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "anaE",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "ketoreductase",
+       "gene": "anaE",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "dehydratase",
+       "gene": "anaE",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "enoylreductase",
+       "gene": "anaE",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "anaE",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "anaE",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "2",
+     "genes": [
+      "anaF"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "anaF",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "ketoreductase",
+       "gene": "anaF",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "dehydratase",
+       "gene": "anaF",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "anaF",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "anaF",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "3",
+     "genes": [
+      "anaG"
+     ],
+     "active": true,
+     "carriers": [],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "anaG",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "anaG",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "anatoxin-a",
+    "evidence": [
+     {
+      "method": "MS/MS",
+      "references": [
+       "doi:10.1016/j.toxicon.2009.07.017"
+      ]
+     }
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "doi:10.3390/md403228",
+       "doi:10.1139/v77-189"
+      ]
+     }
+    ],
+    "structure": "CC(=O)C1=CCC[C@@H]2CC[C@H]1N2",
+    "databaseIds": [
+     "pubchem:3034748",
+     "cyanometdb:CyanoMetDB_1772"
+    ],
+    "mass": 165.1153641,
+    "formula": "C10H15NO"
+   },
+   {
+    "name": "homoanatoxin-a",
+    "evidence": [
+     {
+      "method": "MS/MS",
+      "references": [
+       "doi:10.1007/s00216-023-04836-y"
+      ]
+     }
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": false,
+      "references": [
+       "doi:10.1002/etc.5620110306"
+      ],
+      "assays": [
+       {
+        "concentration": "1.39 micromolar",
+        "target": "neurotoxic"
+       }
+      ]
+     }
+    ],
+    "structure": "CCC(=O)C1=CCC[C@@H]2CC[C@H]1N2",
+    "databaseIds": [
+     "pubchem:126727",
+     "cyanometdb:CyanoMetDB_1740"
+    ],
+    "mass": 179.131014164,
+    "formula": "C11H17NO"
+   }
+  ],
+  "taxonomy": {
+   "name": "[Oscillatoria] sp. PCC 6506",
+   "ncbiTaxId": 272129
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "ACR33074.1",
+     "name": "anaB",
+     "product": "Prolyl-ACP oxidase"
+    },
+    {
+     "id": "ACR33075.1",
+     "name": "anaC",
+     "product": "Proline adenylation protein"
+    },
+    {
+     "id": "ACR33076.1",
+     "name": "anaD",
+     "product": "Acyl carrier protein"
+    }
+   ]
+  },
+  "legacy_references": [
+   "pubmed:25108149",
+   "pubmed:24311576",
+   "pubmed:21786780",
+   "pubmed:20675499",
+   "pubmed:19954230",
+   "pubmed:19489636",
+   "pubmed:19447947",
+   "pubmed:21873484",
+   "pubmed:23277585"
+  ]
+ },
+ {
+  "accession": "BGC0000188",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "EI7LXM427LE4WIOQ5U54V3BB"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Cleaned up synonym list"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated bioactivity data"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "DQ787200.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "saxitoxin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C1CN2C(=N[C@H]([C@H]3[C@]2(C1(O)O)N=C(N3)N)COC(=O)N)N",
+    "databaseIds": [
+     "pubchem:37165",
+     "chebi:34970",
+     "chembl:CHEMBL501134",
+     "chemspider:34106"
+    ],
+    "mass": 299.13420202400005,
+    "formula": "C10H17N7O4"
+   },
+   {
+    "name": "neosaxitoxin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C1CN2C(=N)N([C@H]([C@H]3[C@]2(C1(O)O)N=C(N3)N)COC(=O)N)O",
+    "databaseIds": [
+     "pubchem:104753",
+     "chemspider:19975931"
+    ],
+    "mass": 315.129116644,
+    "formula": "C10H17N7O5"
+   },
+   {
+    "name": "decarbamoylsaxitoxin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C1CN2C(=N[C@H]([C@H]3[C@]2(C1(O)O)N=C(N3)N)CO)N",
+    "databaseIds": [
+     "pubchem:24941628",
+     "chemspider:94709"
+    ],
+    "mass": 256.128388372,
+    "formula": "C9H16N6O3"
+   },
+   {
+    "name": "gonyautoxin 3",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "databaseIds": [
+     "chemspider:2342141"
+    ]
+   },
+   {
+    "name": "gonyautoxin 2",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C1[C@H](C([C@@]23N1C(=N[C@H]([C@@H]2NC(=N3)N)COC(=O)N)N)(O)O)OS(=O)(=O)O",
+    "databaseIds": [
+     "pubchem:11593018",
+     "chebi:80769"
+    ],
+    "mass": 395.0859315039999,
+    "formula": "C10H17N7O8S"
+   }
+  ],
+  "taxonomy": {
+   "name": "Cylindrospermopsis raciborskii T3",
+   "ncbiTaxId": 398006
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "ABI75089.1",
+     "name": "sxtD",
+     "product": "sterole desaturase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75092.1",
+     "name": "sxtC",
+     "product": "Unknown"
+    },
+    {
+     "id": "ABI75093.1",
+     "name": "sxtB",
+     "product": "cytidine deaminase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75094.1",
+     "name": "sxtA",
+     "product": "polyketide synthase-related protein",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75095.1",
+     "name": "sxtE",
+     "product": "chaperone-like protein"
+    },
+    {
+     "id": "ABI75096.1",
+     "name": "sxtF",
+     "product": "sodium-driven multidrug and toxic compound extrusion protein",
+     "functions": [
+      {
+       "function": {
+        "name": "Transport"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75097.1",
+     "name": "sxtG",
+     "product": "amidinotransferase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75098.1",
+     "name": "sxtH",
+     "product": "phenylpropionate dioxygenase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75099.1",
+     "name": "sxtI",
+     "product": "NodU/CmcH-related carbamoyltransferase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75100.1",
+     "name": "sxtJ",
+     "product": "hypothetical protein"
+    },
+    {
+     "id": "ABI75101.1",
+     "name": "sxtK",
+     "product": "hypothetical protein"
+    },
+    {
+     "id": "ABI75102.1",
+     "name": "sxtL",
+     "product": "GDSL-lipase"
+    },
+    {
+     "id": "ABI75103.1",
+     "name": "sxtM",
+     "product": "sodium-driven multidrug and toxic compound extrusion protein",
+     "functions": [
+      {
+       "function": {
+        "name": "Transport"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75104.1",
+     "name": "sxtN",
+     "product": "sulfotransferase",
+     "functions": [
+      {
+       "function": {
+        "name": "Tailoring"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75105.1",
+     "name": "sxtX",
+     "product": "cephalosporin hydroxylase",
+     "functions": [
+      {
+       "function": {
+        "name": "Tailoring"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75106.1",
+     "name": "sxtW",
+     "product": "ferredoxin",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75107.1",
+     "name": "sxtV",
+     "product": "FAD-dependent succinate dehydrogenase/fumarate reductase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75108.1",
+     "name": "sxtU",
+     "product": "short-chain alcohol dehydrogenase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75109.1",
+     "name": "sxtT",
+     "product": "phenylpropionate dioxygenase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75110.1",
+     "name": "sxtS",
+     "product": "phytanoyl-CoA dioxygenase",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75111.1",
+     "name": "orf24",
+     "product": "cyanophage S-PM2 protein CAF34141-like protein"
+    },
+    {
+     "id": "ABI75112.1",
+     "name": "sxtR",
+     "product": "acyl-CoA N-acyltransferase"
+    },
+    {
+     "id": "ABI75113.1",
+     "name": "sxtQ",
+     "product": "hypothetical protein"
+    },
+    {
+     "id": "ABI75114.1",
+     "name": "sxtP",
+     "product": "putative saxitoxin-binding protein"
+    },
+    {
+     "id": "ABI75115.1",
+     "name": "sxtO",
+     "product": "adenylylsulfate kinase",
+     "functions": [
+      {
+       "function": {
+        "name": "Activation / processing"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75117.1",
+     "name": "sxtY",
+     "product": "phosphate uptake regulator",
+     "functions": [
+      {
+       "function": {
+        "name": "Regulation"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75118.1",
+     "name": "sxtZ",
+     "product": "histidine kinase",
+     "functions": [
+      {
+       "function": {
+        "name": "Regulation"
+       },
+       "evidence": []
+      }
+     ]
+    },
+    {
+     "id": "ABI75119.1",
+     "name": "OmpR",
+     "product": "transcriptional regulator OmpR family",
+     "functions": [
+      {
+       "function": {
+        "name": "Regulation"
+       },
+       "evidence": []
+      }
+     ]
+    }
+   ]
+  },
+  "legacy_references": [
+   "pubmed:18487408",
+   "pubmed:20692275"
+  ]
+ },
+ {
+  "accession": "BGC0000384",
+  "version": 6,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "YKUWK3FUALS4CFYG5HJIMS53"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Corrected gene identifiers"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    },
+    {
+     "version": "5",
+     "entries": [
+      {
+       "contributors": [
+        "C62OJVVH7XOTOTFZSJT727YU"
+       ],
+       "reviewers": [
+        "25OPJFS6AQU3ROUADEVDYF5E"
+       ],
+       "date": "2023-10-06",
+       "comment": "Removed incorrect literature reference PMID:13880125. Specified locus coordinates."
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "AY588942.1",
+    "location": {
+     "from": 2740,
+     "to": 13999
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     },
+     {
+      "method": "Heterologous expression"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I",
+     "release_types": [
+      {
+       "name": "Reductive release",
+       "references": []
+      }
+     ]
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "2",
+     "genes": [
+      "AAT12283.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAT12283.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "tryptophan",
+        "structure": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAT12283.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "1",
+     "genes": [
+      "AAT12283.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "methyltransferase",
+       "gene": "AAT12283.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAT12283.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "valine",
+        "structure": "CC(C)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAT12283.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "lyngbyatoxin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "cytotoxic"
+      },
+      "observed": true,
+      "references": []
+     },
+     {
+      "name": {
+       "activity": "irritant"
+      },
+      "observed": true,
+      "references": []
+     },
+     {
+      "name": {
+       "activity": "tumor promoter"
+      },
+      "observed": true,
+      "references": []
+     },
+     {
+      "name": {
+       "activity": "vesicant"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "CC(C)[C@H]1C(=O)N[C@@H](CC2=CNC3=C(C=CC(=C23)N1C)[C@](C)(CCC=C(C)C)C=C)CO",
+    "databaseIds": [
+     "pubchem:91706",
+     "chebi:80050",
+     "chemspider:10472344"
+    ],
+    "mass": 437.304227488,
+    "formula": "C27H39N3O2"
+   }
+  ],
+  "taxonomy": {
+   "name": "Lyngbya majuscula",
+   "ncbiTaxId": 158786
+  },
+  "comment": "Only one condensation domain is present within AAT12283",
+  "legacy_references": [
+   "pubmed:107586",
+   "pubmed:15366877",
+   "pubmed:20000453",
+   "pubmed:22314229",
+   "pubmed:24839542",
+   "pubmed:23751865"
+  ]
+ },
+ {
+  "accession": "BGC0000396",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Updated compound(s) information (NPAtlas curation)"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated bioactivity data"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "JF342711.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "nodularin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "phytotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "CO[C@@H](CC1=CC=CC=C1)[C@@H](C)\\C=C(/C)\\C=C\\[C@@H]1NC(=O)[C@H](CCCNC(N)=N)NC(=O)[C@@H](C)[C@@H](NC(=O)\\C(=C\\C)N(C)C(=O)CC[C@@H](NC(=O)[C@H]1C)C(O)=O)C(O)=O",
+    "databaseIds": [
+     "npatlas:NPA05387",
+     "pubchem:14217092"
+    ],
+    "mass": 824.4432401200002,
+    "formula": "C41H60N8O10"
+   }
+  ],
+  "taxonomy": {
+   "name": "Nostoc sp. 73.1",
+   "ncbiTaxId": 707671
+  },
+  "legacy_references": [
+   "pubmed:22456448"
+  ]
+ },
+ {
+  "accession": "BGC0000978",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "EI7LXM427LE4WIOQ5U54V3BB"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Corrected NRP module activity"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Removed ketoreductase stereochemistry annotation from modules without ketoreductases"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "EU140798.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Type I",
+     "cyclases": []
+    },
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "0",
+     "genes": [
+      "ABX60161.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ABX60161.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "guanidinoacetic acid",
+        "structure": "C(C(=O)O)N=C(N)N",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Activity assay"
+       }
+      ]
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "1",
+     "genes": [
+      "ABX60152.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "ABX60152.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "ABX60152.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "ABX60152.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "ABX60152.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "ABX60152.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "2",
+     "genes": [
+      "ABX60153.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "ABX60153.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "ABX60153.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "ABX60153.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "3",
+     "genes": [
+      "ABX60161.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "ABX60161.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "ABX60161.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "ABX60161.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "methyltransferase",
+       "gene": "ABX60161.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "ABX60161.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "ABX60161.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "4",
+     "genes": [
+      "ABX60162.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "ABX60162.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "ABX60162.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "ABX60162.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "ABX60162.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "ABX60162.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "5",
+     "genes": [
+      "ABX60163.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "ABX60163.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "ketoreductase",
+       "gene": "ABX60163.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "ABX60163.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "ABX60163.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "cylindrospermopsin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "cytotoxic"
+      },
+      "observed": true,
+      "references": []
+     },
+     {
+      "name": {
+       "activity": "neurotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C[C@H]1[C@H](C[C@@H]2C[C@@H](NC3=NC[C@H]1N23)[C@@H](C4=CC(=O)NC(=O)N4)O)OS(=O)(=O)O",
+    "databaseIds": [
+     "pubchem:115005",
+     "chemspider:26396261"
+    ],
+    "mass": 415.11616901199994,
+    "formula": "C15H21N5O7S"
+   }
+  ],
+  "taxonomy": {
+   "name": "Cylindrospermopsis raciborskii AWT205",
+   "ncbiTaxId": 478021
+  },
+  "legacy_references": [
+   "pubmed:18065631"
+  ]
+ },
+ {
+  "accession": "BGC0000979",
+  "version": 3,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "GQ385959.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "cylindrospermopsin",
+    "evidence": [],
+    "structure": "C[C@H]1[C@H](C[C@@H]2C[C@@H](NC3=NC[C@H]1N23)[C@@H](C4=CC(=O)NC(=O)N4)O)OS(=O)(=O)O",
+    "databaseIds": [
+     "pubchem:115005"
+    ],
+    "mass": 415.11616901199994,
+    "formula": "C15H21N5O7S"
+   }
+  ],
+  "taxonomy": {
+   "name": "Aphanizomenon sp. 10E9",
+   "ncbiTaxId": 459665
+  },
+  "legacy_references": [
+   "pubmed:20430808"
+  ]
+ },
+ {
+  "accession": "BGC0000980",
+  "version": 3,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "GQ385960.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "cylindrospermopsin",
+    "evidence": [],
+    "structure": "C[C@H]1[C@H](C[C@@H]2C[C@@H](NC3=NC[C@H]1N23)[C@@H](C4=CC(=O)NC(=O)N4)O)OS(=O)(=O)O",
+    "databaseIds": [
+     "pubchem:115005"
+    ],
+    "mass": 415.11616901199994,
+    "formula": "C15H21N5O7S"
+   }
+  ],
+  "taxonomy": {
+   "name": "Aphanizomenon sp. 22D11",
+   "ncbiTaxId": 459668
+  },
+  "legacy_references": [
+   "pubmed:20430808"
+  ]
+ },
+ {
+  "accession": "BGC0000981",
+  "version": 3,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "GQ385961.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "cylindrospermopsin",
+    "evidence": [],
+    "structure": "C[C@H]1[C@H](C[C@@H]2C[C@@H](NC3=NC[C@H]1N23)[C@@H](C4=CC(=O)NC(=O)N4)O)OS(=O)(=O)O",
+    "databaseIds": [
+     "pubchem:115005"
+    ],
+    "mass": 415.11616901199994,
+    "formula": "C15H21N5O7S"
+   }
+  ],
+  "taxonomy": {
+   "name": "Aphanizomenon sp. 10E6",
+   "ncbiTaxId": 459664
+  },
+  "legacy_references": [
+   "pubmed:20430808"
+  ]
+ },
+ {
+  "accession": "BGC0001015",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Linked new NPAtlas id for microcystin (npatlas:NPA02920)"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated bioactivity data"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Added NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "AJ441056.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "Unk01",
+     "genes": [
+      "CAD29794.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29794.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "D-glutamic acid branched",
+        "structure": "C(CC(=O)O)[C@H](C(=O)O)N",
+        "proteinogenic": false
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk02",
+     "genes": [
+      "CAD29795.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29795.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "cinnamic acid",
+        "structure": "C1=CC=C(C=C1)/C=C/C(=O)O",
+        "proteinogenic": false
+       },
+       {
+        "name": "hydrocinnamic acid",
+        "structure": "C1=CC=C(C=C1)CCC(=O)O",
+        "proteinogenic": false
+       },
+       {
+        "name": "D-phenylalanine",
+        "structure": "C1=CC=C(C=C1)C[C@H](C(=O)O)N",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk03",
+     "genes": [
+      "CAD29797.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29797.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "serine",
+        "structure": "C([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk04",
+     "genes": [
+      "CAD29797.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29797.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1016/s1074-5521(00)00021-1"
+      ],
+      "substrates": [
+       {
+        "name": "alanine",
+        "structure": "C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1016/s1074-5521(00)00021-1"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk05",
+     "genes": [
+      "CAD29798.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29798.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1127/archiv-hydrobiol/145/1999/147",
+       "doi:10.1128/jb.185.2.564-572.2003"
+      ],
+      "substrates": [
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "leucine",
+        "structure": "CC(C)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1127/archiv-hydrobiol/145/1999/147",
+         "doi:10.1128/jb.185.2.564-572.2003"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk06",
+     "genes": [
+      "CAD29798.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29798.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1127/archiv-hydrobiol/145/1999/147",
+       "doi:10.1128/jb.185.2.564-572.2003"
+      ],
+      "substrates": [
+       {
+        "name": "D-aspartic acid branched",
+        "structure": "C([C@H](C(=O)O)N)C(=O)O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1127/archiv-hydrobiol/145/1999/147",
+         "doi:10.1128/jb.185.2.564-572.2003"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk07",
+     "genes": [
+      "CAD29799.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "CAD29799.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1016/s1074-5521(00)00021-1"
+      ],
+      "substrates": [
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1016/s1074-5521(00)00021-1"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "microcystin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "cytotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CCCN=C(N)N)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "databaseIds": [
+     "pubchem:6437057",
+     "npatlas:NPA02920"
+    ],
+    "mass": 994.548767808,
+    "formula": "C49H74N10O12"
+   }
+  ],
+  "taxonomy": {
+   "name": "Planktothrix agardhii NIVA-CYA 126/8",
+   "ncbiTaxId": 388467
+  },
+  "legacy_references": [
+   "pubmed:12511503"
+  ]
+ },
+ {
+  "accession": "BGC0001016",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "BAJIZJS2YANDM4M7JHS5DFUK"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Corrected NRP module activity"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Removed ketoreductase stereochemistry annotation from modules without ketoreductases"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "AY212249.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I",
+     "release_types": [
+      {
+       "name": "Hydrolysis",
+       "references": []
+      }
+     ]
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "11",
+     "genes": [
+      "AAO62588.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62588.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1128/aem.58.8.2495-2500.1992",
+       "doi:10.1128/AEM.70.2.686-692.2004"
+      ],
+      "substrates": [
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1128/aem.58.8.2495-2500.1992",
+         "doi:10.1128/AEM.70.2.686-692.2004"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAO62588.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "9",
+     "genes": [
+      "AAO62587.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62587.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1128/aem.58.8.2495-2500.1992",
+       "doi:10.1128/AEM.70.2.686-692.2004"
+      ],
+      "substrates": [
+       {
+        "name": "leucine",
+        "structure": "CC(C)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1128/aem.58.8.2495-2500.1992",
+         "doi:10.1128/AEM.70.2.686-692.2004"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAO62587.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "DCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "10",
+     "genes": [
+      "AAO62587.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62587.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1128/aem.58.8.2495-2500.1992",
+       "doi:10.1128/AEM.70.2.686-692.2004"
+      ],
+      "substrates": [
+       {
+        "name": "3S-methyl-D-aspartic acid branched",
+        "structure": "N[C@H]([C@H](O)C(O)=O)C(O)=O",
+        "proteinogenic": false
+       },
+       {
+        "name": "aspartic acid branched",
+        "structure": "C([C@@H](C(=O)O)N)C(=O)O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1128/aem.58.8.2495-2500.1992",
+         "doi:10.1128/AEM.70.2.686-692.2004"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAO62587.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "7",
+     "genes": [
+      "AAO62586.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "methyltransferase",
+       "gene": "AAO62586.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62586.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "serine",
+        "structure": "C([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "8",
+     "genes": [
+      "AAO62586.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "epimerase",
+       "gene": "AAO62586.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "active": true
+      }
+     ],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62586.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1128/aem.58.8.2495-2500.1992",
+       "doi:10.1128/AEM.70.2.686-692.2004"
+      ],
+      "substrates": [
+       {
+        "name": "alanine",
+        "structure": "C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1128/aem.58.8.2495-2500.1992",
+         "doi:10.1128/AEM.70.2.686-692.2004"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAO62586.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "DCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "0",
+     "genes": [
+      "AAO62585.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62585.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "cinnamic acid",
+        "structure": "C1=CC=C(C=C1)/C=C/C(=O)O",
+        "proteinogenic": false
+       },
+       {
+        "name": "hydrocinnamic acid",
+        "structure": "C1=CC=C(C=C1)CCC(=O)O",
+        "proteinogenic": false
+       },
+       {
+        "name": "D-phenylalanine",
+        "structure": "C1=CC=C(C=C1)C[C@H](C(=O)O)N",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "6",
+     "genes": [
+      "AAO62582.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAO62582.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1128/aem.58.8.2495-2500.1992",
+       "doi:10.1128/AEM.70.2.686-692.2004"
+      ],
+      "substrates": [
+       {
+        "name": "D-glutamic acid branched",
+        "structure": "C(CC(=O)O)[C@H](C(=O)O)N",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1128/aem.58.8.2495-2500.1992",
+         "doi:10.1128/AEM.70.2.686-692.2004"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAO62582.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "1",
+     "genes": [
+      "AAO62585.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAO62585.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "ketoreductase",
+       "gene": "AAO62585.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "methyltransferase",
+       "gene": "AAO62585.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAO62585.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAO62585.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-trans-at",
+     "name": "2",
+     "genes": [
+      "AAO62584.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "methyltransferase",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAO62584.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "3",
+     "genes": [
+      "AAO62584.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "AAO62584.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAO62584.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAO62584.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "4",
+     "genes": [
+      "AAO62582.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAO62582.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "methyltransferase",
+       "gene": "AAO62582.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAO62582.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAO62582.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "microcystin",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "hepatotoxic"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CCCN=C(N)N)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "databaseIds": [
+     "pubchem:445434"
+    ],
+    "mass": 994.548767808,
+    "formula": "C49H74N10O12"
+   }
+  ],
+  "taxonomy": {
+   "name": "Anabaena sp. 90",
+   "ncbiTaxId": 46234
+  },
+  "legacy_references": [
+   "pubmed:14766543",
+   "pubmed:17163649"
+  ]
+ },
+ {
+  "accession": "BGC0001017",
+  "version": 5,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "EI7LXM427LE4WIOQ5U54V3BB"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2015-06-12",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2015-06-12"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Linked new NPAtlas id for microcystin LR (npatlas:NPA0593)"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Corrected NRP module activity"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Removed ketoreductase stereochemistry annotation from modules without ketoreductases"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Updated NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "4",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Update chemical activity to schema version 2.11"
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "AF183408.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": [
+     {
+      "method": "Knock-out studies"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I",
+     "release_types": [
+      {
+       "name": "Hydrolysis",
+       "references": []
+      }
+     ],
+     "thioesterases": [
+      {
+       "type": "thioesterase",
+       "gene": "mcyC",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "Type I"
+      }
+     ]
+    },
+    {
+     "class": "PKS",
+     "subclass": "Type I",
+     "cyclases": []
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "0",
+     "genes": [
+      "AAF00957.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00957.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "cinnamic acid",
+        "structure": "C1=CC=C(C=C1)/C=C/C(=O)O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "3",
+     "genes": [
+      "AAF00958.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00958.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1021/ja00013a066",
+       "doi:10.1016/S0723-2020(11)80184-0",
+       "doi:10.1042/BJ20030396"
+      ],
+      "substrates": [
+       {
+        "name": "D-glutamic acid branched",
+        "structure": "C(CC(=O)O)[C@H](C(=O)O)N",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1021/ja00013a066",
+         "doi:10.1016/S0723-2020(11)80184-0",
+         "doi:10.1042/BJ20030396"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAF00958.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "6",
+     "genes": [
+      "AAF00960.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "methyltransferase",
+       "gene": "AAF00960.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00960.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1046/j.1365-2958.1997.6131982.x",
+       "doi:10.1074/jbc.M606986200"
+      ],
+      "substrates": [
+       {
+        "name": "serine",
+        "structure": "C([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1046/j.1365-2958.1997.6131982.x",
+         "doi:10.1074/jbc.M606986200"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "7",
+     "genes": [
+      "AAF00960.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "epimerase",
+       "gene": "AAF00960.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "active": true
+      }
+     ],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00960.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1016/j.chembiol.2016.03.011",
+       "doi:10.1016/S0723-2020(11)80184-0"
+      ],
+      "substrates": [
+       {
+        "name": "alanine",
+        "structure": "C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference",
+        "references": [
+         "doi:10.1016/j.chembiol.2016.03.011",
+         "doi:10.1016/S0723-2020(11)80184-0"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAF00960.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "DCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "8",
+     "genes": [
+      "AAF00961.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00961.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1016/j.chembiol.2016.03.011"
+      ],
+      "substrates": [
+       {
+        "name": "leucine",
+        "structure": "CC(C)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "valine",
+        "structure": "CC(C)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "tyrosine",
+        "structure": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       },
+       {
+        "name": "isoleucine",
+        "structure": "CC[C@H](C)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "glycine",
+        "structure": "NCC(=O)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "ATP-PPi exchange assay",
+        "references": [
+         "doi:10.1016/j.chembiol.2016.03.011"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAF00961.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "DCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "9",
+     "genes": [
+      "AAF00961.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00961.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "3S-methyl-D-aspartic acid branched",
+        "structure": "N[C@H]([C@H](O)C(O)=O)C(O)=O",
+        "proteinogenic": false
+       },
+       {
+        "name": "D-aspartic acid branched",
+        "structure": "C([C@H](C(=O)O)N)C(=O)O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Feeding study"
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAF00961.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "10",
+     "genes": [
+      "AAF00962.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AAF00962.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "references": [
+       "doi:10.1016/j.chembiol.2016.03.011"
+      ],
+      "substrates": [
+       {
+        "name": "valine",
+        "structure": "CC(C)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "leucine",
+        "structure": "CC(C)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "isoleucine",
+        "structure": "CC[C@H](C)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       },
+       {
+        "name": "glycine",
+        "structure": "NCC(=O)O",
+        "proteinogenic": true
+       },
+       {
+        "name": "lysine",
+        "structure": "C(CCN)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "ATP-PPi exchange assay",
+        "references": [
+         "doi:10.1016/j.chembiol.2016.03.011"
+        ]
+       }
+      ]
+     },
+     "c_domain": {
+      "type": "condensation",
+      "gene": "AAF00962.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "subtype": "LCL"
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "1",
+     "genes": [
+      "AAF00957.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAF00957.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "ketoreductase",
+       "gene": "AAF00957.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "methyltransferase",
+       "gene": "AAF00957.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAF00957.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAF00957.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "2",
+     "genes": [
+      "AAF00958.1"
+     ],
+     "active": true,
+     "carriers": [],
+     "modification_domains": [
+      {
+       "type": "methyltransferase",
+       "gene": "AAF00958.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAF00958.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAF00958.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-trans-at",
+     "name": "5",
+     "genes": [
+      "AAF00959.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "methyltransferase",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAF00959.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    },
+    {
+     "type": "pks-modular",
+     "name": "6",
+     "genes": [
+      "AAF00959.1"
+     ],
+     "active": true,
+     "carriers": [
+      {
+       "type": "carrier",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       },
+       "subtype": "ACP",
+       "beta_branching": false
+      }
+     ],
+     "modification_domains": [
+      {
+       "type": "dehydratase",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      },
+      {
+       "type": "ketoreductase",
+       "gene": "AAF00959.1",
+       "location": {
+        "from": -1,
+        "to": -1
+       }
+      }
+     ],
+     "at_domain": {
+      "type": "acyltransferase",
+      "gene": "AAF00959.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [],
+      "evidence": []
+     },
+     "ks_domain": {
+      "type": "ketosynthase",
+      "gene": "AAF00959.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      }
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "microcystin LR",
+    "evidence": [],
+    "bioactivities": [
+     {
+      "name": {
+       "activity": "cytotoxic"
+      },
+      "observed": true,
+      "references": []
+     },
+     {
+      "name": {
+       "activity": "inhibitor"
+      },
+      "observed": true,
+      "references": []
+     }
+    ],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CCCN=C(N)N)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "databaseIds": [
+     "pubchem:445434",
+     "chebi:6925",
+     "chembl:CHEMBL444092",
+     "chemspider:4941647",
+     "npatlas:NPA0593"
+    ],
+    "mass": 994.548767808,
+    "formula": "C49H74N10O12"
+   }
+  ],
+  "taxonomy": {
+   "name": "Microcystis aeruginosa PCC 7806",
+   "ncbiTaxId": 267872
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "AAF00953.1",
+     "name": "dnaN",
+     "product": "DNA polymerase III beta subunit"
+    },
+    {
+     "id": "AAF00954.1",
+     "name": "mcyJ",
+     "product": "mcyJ",
+     "functions": [
+      {
+       "function": {
+        "name": "Tailoring"
+       },
+       "evidence": [
+        {
+         "method": "Knock-out"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00955.1",
+     "name": "mcyI",
+     "product": "mcyI",
+     "functions": [
+      {
+       "function": {
+        "name": "Tailoring"
+       },
+       "evidence": [
+        {
+         "method": "Activity assay"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00956.1",
+     "name": "mcyH",
+     "product": "mcyH",
+     "functions": [
+      {
+       "function": {
+        "name": "Transport"
+       },
+       "evidence": [
+        {
+         "method": "Knock-out"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00957.1",
+     "name": "mcyG",
+     "product": "mcyG"
+    },
+    {
+     "id": "AAF00963.1",
+     "name": "mcyF",
+     "product": "mcyF"
+    },
+    {
+     "id": "AAF00958.1",
+     "name": "mcyE",
+     "product": "mcyE"
+    },
+    {
+     "id": "AAF00959.1",
+     "name": "mcyD",
+     "product": "mcyD",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": [
+        {
+         "method": "Knock-out"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00960.1",
+     "name": "mcyA",
+     "product": "mcyA",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": [
+        {
+         "method": "Knock-out"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00961.1",
+     "name": "mcyB",
+     "product": "mcyB",
+     "functions": [
+      {
+       "function": {
+        "name": "Scaffold biosynthesis"
+       },
+       "evidence": [
+        {
+         "method": "Knock-out"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "AAF00962.1",
+     "name": "mcyC",
+     "product": "mcyC"
+    },
+    {
+     "id": "AAF00964.1",
+     "name": "uma1",
+     "product": "uma1"
+    },
+    {
+     "id": "AAF00965.1",
+     "name": "uma2",
+     "product": "uma2"
+    },
+    {
+     "id": "AAF00966.1",
+     "name": "uma3",
+     "product": "uma3"
+    },
+    {
+     "id": "AAF00967.1",
+     "name": "uma4",
+     "product": "uma4"
+    },
+    {
+     "id": "AAF00968.1",
+     "name": "uma5",
+     "product": "uma5"
+    },
+    {
+     "id": "AAF00969.1",
+     "name": "uma6",
+     "product": "uma6"
+    }
+   ]
+  },
+  "comment": "This cyclic peptide is an inhibitor of eukaryotic protein phosphatases type 1 and 2A. Synthesized nonribosomally by NRPS, PKS and hybrid PKS-NRPS enzymes, the microcystins contain a number of unusual amino acid residues, including the L-amino polyketide moiety Adda (3-amino-9-methoxy-2,6,8-trimethyl-10-phenyl-4,6-decadienoic acid).",
+  "legacy_references": [
+   "pubmed:11033079",
+   "pubmed:12713441",
+   "pubmed:15528494",
+   "pubmed:17142460",
+   "pubmed:17163649",
+   "pubmed:27105282",
+   "pubmed:28570054"
+  ]
+ },
+ {
+  "accession": "BGC0001667",
+  "version": 4,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2018-08-06",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2018-08-06"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Updated compound(s) information (NPAtlas curation)"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Added NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "KX891213.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "Unk01",
+     "genes": [
+      "AQH32481.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32481.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "glutamic acid",
+        "structure": "C(CC(=O)O)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk02",
+     "genes": [
+      "AQH32484.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32484.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "serine",
+        "structure": "C([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk03",
+     "genes": [
+      "AQH32484.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32484.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "alanine",
+        "structure": "C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk04",
+     "genes": [
+      "AQH32485.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32485.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "leucine",
+        "structure": "CC(C)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk05",
+     "genes": [
+      "AQH32485.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32485.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "tyrosine",
+        "structure": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk06",
+     "genes": [
+      "AQH32486.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "AQH32486.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "serine",
+        "structure": "C([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "microcystin-LR",
+    "evidence": [],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CCCN=C(N)N)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "mass": 994.548767808,
+    "formula": "C49H74N10O12"
+   },
+   {
+    "name": "microcystin-FR",
+    "evidence": [],
+    "structure": "CO[C@@H](CC1=CC=CC=C1)[C@@H](C)\\C=C(/C)\\C=C\\[C@@H]1NC(=O)[C@H](CCCNC(N)=N)NC(=O)[C@@H](C)[C@@H](NC(=O)[C@H](CC2=CC=CC=C2)NC(=O)[C@@H](C)NC(=O)C(=C)N(C)C(=O)CC[C@@H](NC(=O)[C@H]1C)C(O)=O)C(O)=O",
+    "databaseIds": [
+     "npatlas:NPA0266"
+    ],
+    "mass": 1028.5331177440003,
+    "formula": "C52H72N10O12"
+   },
+   {
+    "name": "microcystin-LA",
+    "evidence": [],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)C)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "mass": 909.484770584,
+    "formula": "C46H67N7O12"
+   },
+   {
+    "name": "microcystin-LAba",
+    "evidence": [],
+    "structure": "C[C@H]1[C@@H](NC(=O)C(NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)(C)C)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "mass": 923.500420648,
+    "formula": "C47H69N7O12"
+   },
+   {
+    "name": "microcystin-LM",
+    "evidence": [],
+    "structure": "C[C@@H](/C=C(\\C)/C=C/C([C@H](C)C(=O)N(C)[C@H](CC[C]=O)C(=O)O)NC(=O)[C@H](CCSC)NC(=O)[C@@H](C)[C@H](C(=O)O)NC(=O)[C@H](CC(C)C)NC(=O)[C@@H](C)NC(=O)C(=C)N)[C@H](CC1=CC=CC=C1)OC",
+    "mass": 970.4959667439999,
+    "formula": "C48H72N7O12S"
+   },
+   {
+    "name": "microcystin-LV",
+    "evidence": []
+   },
+   {
+    "name": "microcystin-LL",
+    "evidence": [],
+    "structure": "C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)C(NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CC(C)C)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C",
+    "mass": 951.531720776,
+    "formula": "C49H73N7O12"
+   }
+  ],
+  "taxonomy": {
+   "name": "Fischerella sp. CENA161",
+   "ncbiTaxId": 548826
+  },
+  "legacy_references": [
+   "pubmed:29154789"
+  ]
+ },
+ {
+  "accession": "BGC0001705",
+  "version": 4,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2018-08-06",
+       "comment": "Submitted"
+      }
+     ],
+     "date": "2018-08-06"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2019-10-16",
+       "comment": "Migrated from v1.4"
+      }
+     ],
+     "date": "2019-10-16"
+    },
+    {
+     "version": "3",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Added NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "MF668122.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": []
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    },
+    {
+     "class": "PKS",
+     "subclass": "Unknown",
+     "cyclases": []
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "Unk01",
+     "genes": [
+      "ATP76239.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ATP76239.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "glutamic acid",
+        "structure": "C(CC(=O)O)[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk02",
+     "genes": [
+      "ATP76243.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ATP76243.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "threonine",
+        "structure": "C[C@H]([C@@H](C(=O)O)N)O",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk03",
+     "genes": [
+      "ATP76243.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ATP76243.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "3R-methyl-D-aspartic acid branched",
+        "structure": "N[C@H]([C@@H](O)C(O)=O)C(O)=O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk04",
+     "genes": [
+      "ATP76244.1"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ATP76244.1",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "arginine",
+        "structure": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Sequence-based prediction"
+       },
+       {
+        "method": "Mass spectrometry"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "nodularin",
+    "evidence": [],
+    "structure": "C/C=C\\1/C(=O)N[C@H]([C@H](C(=O)N[C@@H](C(=O)N[C@@H]([C@@H](C(=O)N[C@H](CCC(=O)N1C)C(=O)O)C)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C)CCCN=C(N)N)C)C(=O)O",
+    "mass": 824.4432401199999,
+    "formula": "C41H60N8O10"
+   }
+  ],
+  "taxonomy": {
+   "name": "Nostoc sp. CENA543",
+   "ncbiTaxId": 1869241
+  },
+  "legacy_references": [
+   "pubmed:29062311"
+  ]
+ },
+ {
+  "accession": "BGC0002148",
+  "version": 2,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Entry added"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Cleaned up synonym list"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "5YHEW7BMWFDRKNSFQDCWZN7L",
+        "B54ZPFB4PBVBWY2K6JZNBOD5",
+        "4CEPXXFDQQ46VQJXBT4B4AUO"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-08-18",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "complete",
+  "loci": [
+   {
+    "accession": "CP080598.1",
+    "location": {
+     "from": 3534861,
+     "to": 3547442
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     },
+     {
+      "method": "Gene expression correlated with compound production"
+     },
+     {
+      "method": "Heterologous expression"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    }
+   ],
+   "paths": [
+    {
+     "products": [
+      {
+       "name": "guanitoxin",
+       "structure": "CN(C)C[C@H]1CN=C(N1OP(=O)(O)OC)N"
+      }
+     ],
+     "steps": "GntB > GntC > GntD > GntG > GntE > GntF > GntA > GntI > GntJ",
+     "references": [
+      "doi:10.1021/jacs.2c01424"
+     ],
+     "isSubcluster": false,
+     "producesPrecursor": true
+    },
+    {
+     "products": [
+      {
+       "name": "pre-guanitoxin",
+       "structure": "CN(C)C[C@H]1NC(NC1)=N"
+      }
+     ],
+     "steps": "GntB > GntC > GntD > GntG > GntE > GntF",
+     "references": [
+      "doi:10.1021/jacs.2c01424"
+     ],
+     "isSubcluster": false,
+     "producesPrecursor": false
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "guanitoxin",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1021/jacs.2c01424"
+      ]
+     }
+    ],
+    "classes": [
+     "Arginine-derived"
+    ],
+    "bioactivities": [
+     {
+      "name": "inhibitor",
+      "observed": true,
+      "references": [
+       "doi:10.1002/jbt.2570060305"
+      ]
+     },
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "doi:10.1002/jbt.2570060305"
+      ]
+     },
+     {
+      "name": "cytotoxic",
+      "observed": true,
+      "references": [
+       "doi:10.1002/jbt.2570060305"
+      ]
+     }
+    ],
+    "structure": "CN(C)C[C@H]1CN=C(N1OP(=O)(O)OC)N",
+    "synonyms": [
+     "anatoxin-a(S)"
+    ],
+    "databaseIds": [
+     "cyanometdb:CyanoMetDB_0313",
+     "pubchem:114989"
+    ],
+    "moieties": [
+     "organophosphate"
+    ],
+    "cyclic": true,
+    "mass": 252.098742,
+    "formula": "C7H17N4O4P"
+   }
+  ],
+  "taxonomy": {
+   "name": "Sphaerospermopsis torques-reginae ITEP-024",
+   "ncbiTaxId": 984208
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "QYX30481.1",
+     "name": "gntA",
+     "product": "heme dependent pre-guanitoxin N-hydroxylase"
+    },
+    {
+     "id": "QYX30480.1",
+     "name": "gntJ",
+     "product": "guanitoxin forming phosphate O-methyltransferase"
+    },
+    {
+     "id": "QYX30482.1",
+     "name": "gntB",
+     "product": "L-arginine gamma (S) hydroxylase"
+    },
+    {
+     "id": "QYX30483.1",
+     "name": "gntC",
+     "product": "PLP-dependent (S)-gamma-hydroxy-L-arginine cyclodehydratase"
+    },
+    {
+     "id": "K2F26_16470",
+     "name": "gntD",
+     "product": "L-enduracididine beta-hydroxylase"
+    },
+    {
+     "id": "QYX30485.1",
+     "name": "gntE",
+     "product": "PLP-dependent transaminase"
+    },
+    {
+     "id": "QYX30486.1",
+     "name": "gntF",
+     "product": "pre-guanitoxin forming N-methyltransferase"
+    },
+    {
+     "id": "QYX30487.1",
+     "name": "gntG",
+     "product": "PLP-dependent aldolase"
+    },
+    {
+     "id": "QYX30488.1",
+     "name": "gntH",
+     "product": "MBL fold metallo-hydrolase"
+    },
+    {
+     "id": "QYX30489.1",
+     "name": "gntI",
+     "product": "pre-guanitoxin N-oxide kinase"
+    },
+    {
+     "id": "QYX30490.1",
+     "name": "gntT",
+     "product": "MATE family efflux transporter"
+    }
+   ]
+  },
+  "legacy_references": [
+   "pubmed:35583956"
+  ]
+ },
+ {
+  "accession": "BGC0002368",
+  "version": 3,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Entry added"
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Added NRP substrate specificities"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Added chemical structures for compounds: 21R-citrinadin A."
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Added compounds: aetokthonotoxin."
+      },
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-10-07",
+       "comment": "Added NPAtlas links to compounds: aetokthonotoxin, 21R-citrinadin A."
+      }
+     ],
+     "date": "2022-10-07"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "retired",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "BCKA01000016.1",
+    "location": {
+     "from": 210729,
+     "to": 263083
+    },
+    "evidence": [
+     {
+      "method": "Knock-out studies"
+     },
+     {
+      "method": "Enzymatic assays"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    },
+    {
+     "class": "NRPS",
+     "subclass": "Type I"
+    }
+   ],
+   "modules": [
+    {
+     "type": "nrps-type1",
+     "name": "Unk01",
+     "genes": [
+      "ctg16_307"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ctg16_307",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "6S-methyl-pipecolic acid",
+        "structure": "C1C[C@H](C)N[C@@H](C1)C(=O)O",
+        "proteinogenic": false
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    },
+    {
+     "type": "nrps-type1",
+     "name": "Unk02",
+     "genes": [
+      "ctg16_307"
+     ],
+     "active": null,
+     "carriers": [],
+     "a_domain": {
+      "type": "adenylation",
+      "gene": "ctg16_307",
+      "location": {
+       "from": -1,
+       "to": -1
+      },
+      "substrates": [
+       {
+        "name": "tryptophan",
+        "structure": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+        "proteinogenic": true
+       }
+      ],
+      "evidence": [
+       {
+        "method": "Structure-based inference"
+       },
+       {
+        "method": "Homology"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "21R-citrinadin A",
+    "evidence": [],
+    "structure": "CN[C@]12CN3[C@@H](C)C[C@@H](OC(=O)[C@@H](C(C)C)N(C)C)C[C@@H]3C[C@]1(O)C(C)(C)[C@]1(C2)C(=O)NC2=C(C(=O)[C@@H]3OC3(C)C)C=CC=C21",
+    "databaseIds": [
+     "npatlas:NPA033504"
+    ]
+   },
+   {
+    "name": "aetokthonotoxin",
+    "evidence": [],
+    "structure": "N#CC1=C(N2C(Br)=C(Br)C3=C2C=CC(Br)=C3)[NH]C2=C1C=C(Br)C=C2Br",
+    "databaseIds": [
+     "npatlas:NPA033237"
+    ]
+   }
+  ],
+  "taxonomy": {
+   "name": "Penicillium citrinum",
+   "ncbiTaxId": 5077
+  },
+  "retirement_reasons": [
+   "Missing gene annotations"
+  ],
+  "legacy_references": [
+   "pubmed:34230497",
+   "doi:10.1038/s41467-021-24421-0"
+  ]
+ },
+ {
+  "accession": "BGC0002643",
+  "version": 2,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Entry added"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "E3BGRDDSXQC4BVVGLJQTVJNI",
+        "NHJ6M55E7ZEHUFNMEG4QIZWY",
+        "5YHEW7BMWFDRKNSFQDCWZN7L"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-06-08",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "MT225528.1",
+    "location": {
+     "from": 1,
+     "to": 9229
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from 'Alkaloid'"
+    }
+   ],
+   "paths": [
+    {
+     "products": [
+      {
+       "name": "aetokthonotoxin"
+      }
+     ],
+     "steps": "AetF/AetD/AetB/AetE/AetA",
+     "references": [
+      "doi:10.1021/jacs.1c12778"
+     ],
+     "isSubcluster": false,
+     "producesPrecursor": false
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "aetokthonotoxin",
+    "evidence": [
+     {
+      "method": "X-ray crystallography",
+      "references": [
+       "pubmed:33766860"
+      ]
+     },
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1021/jacs.1c12778"
+      ]
+     }
+    ],
+    "classes": [
+     "Tryptophan-derived"
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "pubmed:33766860"
+      ]
+     },
+     {
+      "name": "anthelmintic",
+      "observed": false,
+      "references": [
+       "pubmed:33766860"
+      ],
+      "assays": [
+       {
+        "concentration": "40.0 nanomolar",
+        "target": "anthelmintic"
+       }
+      ]
+     }
+    ],
+    "structure": "N#CC1=C(N2C(Br)=C(Br)C3=C2C=CC(Br)=C3)NC4=C(Br)C=C(Br)C=C41",
+    "databaseIds": [
+     "cyanometdb:CyanoMetDB_2448"
+    ],
+    "moieties": [
+     "brominated",
+     "biindole alkaloid"
+    ],
+    "cyclic": true,
+    "mass": 646.6479,
+    "formula": "C17H6Br5N3"
+   }
+  ],
+  "taxonomy": {
+   "name": "Aetokthonos hydrillicola Thurmond2011",
+   "ncbiTaxId": 2712845
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "QNL15171.1",
+     "name": "aetA",
+     "product": "flavin-dependent tryptophan halogenases"
+    },
+    {
+     "id": "QNL15172.1",
+     "name": "aetB",
+     "product": "cytochrome P450"
+    },
+    {
+     "id": "QNL15174.1",
+     "name": "aetD",
+     "product": "nitrile synthase"
+    },
+    {
+     "id": "QNL15175.1",
+     "name": "aetE",
+     "product": "pyridoxal phosphate (PLP)-dependent tryptophanase"
+    },
+    {
+     "id": "QNL15176.1",
+     "name": "aetF",
+     "product": "single-component flavin-dependent tryptophan halogenase"
+    }
+   ]
+  },
+  "legacy_references": [
+   "pubmed:33766860"
+  ]
+ },
+ {
+  "accession": "BGC0002644",
+  "version": 2,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Entry added"
+      }
+     ],
+     "date": "2022-09-15"
+    },
+    {
+     "version": "2",
+     "entries": [
+      {
+       "contributors": [
+        "RQC4INAEW544B5HWWLI3CX2V",
+        "5YHEW7BMWFDRKNSFQDCWZN7L"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-06-13",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "active",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "OK169902.1",
+    "location": {
+     "from": 0,
+     "to": 7903
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from v3 without extra details"
+    },
+    {
+     "class": "terpene",
+     "subclass": "Unknown"
+    }
+   ],
+   "paths": [
+    {
+     "products": [
+      {
+       "name": "isodomoic acid A"
+      }
+     ],
+     "steps": "RadA > RadD > RadC",
+     "references": [
+      "doi:10.1073/pnas.2117407119"
+     ],
+     "isSubcluster": false,
+     "producesPrecursor": false
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "domoic acid",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Monoterpenoid"
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "pubmed:1971709"
+      ]
+     }
+    ],
+    "structure": "OC(C(C)/C=C/C=C([C@@]1([H])CN[C@H](C(O)=O)[C@H]1CC(O)=O)/C)=O",
+    "moieties": [
+     "glutamate-derived"
+    ],
+    "cyclic": true,
+    "mass": 311.33,
+    "formula": "C15H21NO6"
+   },
+   {
+    "name": "isodomoic acid A",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Monoterpenoid"
+    ],
+    "structure": "OC(/C(C)=C/C/C=C([C@@]1([H])CN[C@H](C(O)=O)[C@H]1CC(O)=O)/C)=O",
+    "cyclic": true,
+    "mass": 311.33,
+    "formula": "C15H21NO6"
+   },
+   {
+    "name": "isodomoic acid B",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Tryptophan-derived"
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "doi:10.1016/j.toxicon.2008.10.005",
+       "pubmed:17640694",
+       "doi:10.1016/j.neuropharm.2008.09.001"
+      ]
+     }
+    ],
+    "structure": "O=C(/C(C)=C/C/C=C(C)/[C@@]1([H])CN[C@H](C(O)=O)[C@H]1CC(O)=O)O",
+    "moieties": [
+     "glutamate-derived alkaloid"
+    ],
+    "mass": 311.13688739,
+    "formula": "C15H21NO6"
+   },
+   {
+    "name": "prekainic acid",
+    "evidence": [
+     {
+      "method": "MS/MS",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Terpenoid-alkaloid"
+    ],
+    "structure": "CC(=CC[NH2+][C@@H](CCC(=O)[O-])C(=O)[O-])C",
+    "synonyms": [
+     "prekainate",
+     "N-dimethylallyl-l-glutamic acid"
+    ],
+    "databaseIds": [
+     "pubchem:145865137"
+    ],
+    "mass": 214.10793299,
+    "formula": "C10H16NO4"
+   },
+   {
+    "name": "7'-carboxyN-geranyl-L-glutamic acid",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Terpenoid-alkaloid"
+    ],
+    "structure": "O=C(/C(C)=C/CC/C(C)=C/CN[C@H](C(O)=O)CCC(O)=O)O",
+    "synonyms": [
+     "7'-carboxy-L-NGG"
+    ]
+   },
+   {
+    "name": "isodomoic acid C",
+    "evidence": [
+     {
+      "method": "NMR",
+      "references": [
+       "doi:10.1073/pnas.2117407119"
+      ]
+     }
+    ],
+    "classes": [
+     "Tryptophan-derived"
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "doi:10.1016/j.toxicon.2008.10.005",
+       "pubmed:17640694",
+       "doi:10.1016/j.neuropharm.2008.09.001"
+      ]
+     }
+    ],
+    "structure": "O=C(/C(C)=C/CCC([C@@]1([H])CN[C@H](C(O)=O)[C@H]1CC(O)=O)=C)O",
+    "databaseIds": [
+     "pubchem:11301378"
+    ],
+    "moieties": [
+     "glutamate-derived"
+    ],
+    "cyclic": true,
+    "mass": 311.13688739,
+    "formula": "C15H21NO6"
+   }
+  ],
+  "taxonomy": {
+   "name": "Chondria armata",
+   "ncbiTaxId": 860625
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "UJI64970.1",
+     "name": "radA",
+     "product": "N-prenyltransferase"
+    },
+    {
+     "id": "UJI64971.1",
+     "name": "radC",
+     "product": "kainoid synthase"
+    }
+   ]
+  },
+  "legacy_references": [
+   "pubmed:35110408",
+   "doi:10.1073/pnas.2117407119"
+  ]
+ },
+ {
+  "accession": "BGC0002717",
+  "version": 2,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2022-09-15",
+       "comment": "Entry added"
+      }
+     ],
+     "date": "2022-09-15"
+    }
+   ]
+  },
+  "quality": "questionable",
+  "status": "retired",
+  "completeness": "unknown",
+  "loci": [
+   {
+    "accession": "CP080598.1",
+    "location": {
+     "from": 3534866,
+     "to": 3547437
+    },
+    "evidence": [
+     {
+      "method": "Enzymatic assays"
+     },
+     {
+      "method": "Gene expression correlated with compound production"
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "other",
+     "subclass": "other",
+     "details": "converted from v3 without extra details"
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "guanitoxin",
+    "evidence": []
+   }
+  ],
+  "taxonomy": {
+   "name": "Sphaerospermopsis torques-reginae ITEP-024",
+   "ncbiTaxId": 984208
+  },
+  "retirement_reasons": [
+   "Duplicate of BGC0002148"
+  ],
+  "see_also": [
+   "BGC0002148"
+  ],
+  "legacy_references": [
+   "pubmed:35583956"
+  ]
+ },
+ {
+  "accession": "BGC0003166",
+  "version": 1,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "5YHEW7BMWFDRKNSFQDCWZN7L",
+        "PK3KAPGHQJXJCKMJ4SU7V5JW"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-07-23",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "high",
+  "status": "retired",
+  "completeness": "partial",
+  "loci": [
+   {
+    "accession": "GCA_900660405.1",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": [
+     {
+      "method": "Correlation of genomic and metabolomic data",
+      "references": [
+       "doi:10.1126/science.aau0382",
+       "doi:10.1038/s41467-018-07496-0"
+      ]
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "terpene",
+     "subclass": "Monoterpene",
+     "precursor": "GPP"
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "domoic acid",
+    "evidence": [
+     {
+      "method": "Experimental values match with authentic standard",
+      "references": [
+       "doi:10.1038/s41467-018-07496-0",
+       "doi:10.1111/nph.14557"
+      ]
+     }
+    ],
+    "classes": [
+     "Terpenoid-alkaloid"
+    ],
+    "bioactivities": [
+     {
+      "name": "neurotoxic",
+      "observed": true,
+      "references": [
+       "pubmed:1971709"
+      ]
+     }
+    ],
+    "structure": "O=C(O)[C@H]1NCC(/C(C)=C\\C=C\\[C@@H](C)C(O)=O)[C@@H]1CC(O)=O",
+    "synonyms": [
+     "domoate",
+     "L-Domoic acid"
+    ],
+    "databaseIds": [
+     "pubchem:5282253"
+    ],
+    "moieties": [
+     "glutamate-derived"
+    ],
+    "cyclic": true,
+    "mass": 311.13688739,
+    "formula": "C15H21NO6"
+   }
+  ],
+  "taxonomy": {
+   "name": "Pseudo-nitzschia multistriata ",
+   "ncbiTaxId": 183589
+  },
+  "genes": {
+   "annotations": [
+    {
+     "id": "VEU44695.1",
+     "name": "dabA",
+     "product": "N-prenyltransferase"
+    },
+    {
+     "id": "VEU44694.1",
+     "name": "dabC",
+     "product": "kainoid synthase"
+    },
+    {
+     "id": "VEU44693.1",
+     "name": "dabD",
+     "product": "CYP450"
+    }
+   ]
+  },
+  "retirement_reasons": [
+   "Invalid locus information GCA_900660405.1"
+  ]
+ },
+ {
+  "accession": "BGC0003167",
+  "version": 1,
+  "changelog": {
+   "releases": [
+    {
+     "version": "1",
+     "entries": [
+      {
+       "contributors": [
+        "5YHEW7BMWFDRKNSFQDCWZN7L",
+        "PK3KAPGHQJXJCKMJ4SU7V5JW"
+       ],
+       "reviewers": [
+        "AAAAAAAAAAAAAAAAAAAAAAAA"
+       ],
+       "date": "2024-07-23",
+       "comment": "MIBiG v4 annotathon"
+      }
+     ],
+     "date": "2024-11-15"
+    }
+   ]
+  },
+  "quality": "high",
+  "status": "retired",
+  "completeness": "partial",
+  "loci": [
+   {
+    "accession": "PRJNA807128",
+    "location": {
+     "from": 0,
+     "to": 0
+    },
+    "evidence": [
+     {
+      "method": "Correlation of genomic and metabolomic data",
+      "references": [
+       "doi:10.1101/2024.01.29.577497"
+      ]
+     }
+    ]
+   }
+  ],
+  "biosynthesis": {
+   "classes": [
+    {
+     "class": "PKS",
+     "subclass": "Type I",
+     "cyclases": [],
+     "ketide_length": 112
+    }
+   ]
+  },
+  "compounds": [
+   {
+    "name": "prymnesin-1",
+    "evidence": [
+     {
+      "method": "MS/MS",
+      "references": [
+       "doi:10.1101/2024.01.29.577497"
+      ]
+     }
+    ],
+    "bioactivities": [
+     {
+      "name": "hemolytic",
+      "observed": true,
+      "references": [
+       "doi:10.1021/ja991740e"
+      ]
+     },
+     {
+      "name": "other",
+      "observed": true,
+      "references": [
+       "doi:10.1021/ja991740e"
+      ]
+     }
+    ],
+    "structure": "OC(C(CC(O[C@@]1([H])[C@H](O)[C@@H](O)[C@@H](O)CO1)C(O[C@@]2([H])O[C@H](CO)[C@@H](O)[C@H]2O)C(O)C[C@@]3([H])O[C@]([H])([C@H]([C@@H]([C@@H]3O)O)O)[C@@]4([H])O[C@@]5([C@@]([H])([C@H]([C@H]4O)O)O[C@](CC5)([C@@]6([H])O[C@]7([C@H](C[C@@](O[C@@]7(C[C@H]6O)[H])([C@](O[C@]8([H])[C@]([H])(O[C@@]([C@@](O[C@@]9%10[H])([H])CC[C@@]9(O[C@]([C@@]%11([H])O[C@]%12([C@H](C[C@]%13(O[C@]%14(C[C@]%15(O[C@@](/C=C/C=C/C[C@H](C/C=C/C=C/C#CCCC#C/C=C/Cl)N)(CC[C@@]%15(O[C@@]%14(C[C@@]%13(O[C@@]%12(CC%11)[H])[H])[H])[H])[H])[H])[H])[H])O)[H])([C@@H](C%10)C)[H])[H])(C[C@@H]8O)[H])C%16)([H])[C@H]%16O)[H])Cl)[H])[H])[H])O)C(C(C([C@H](CC#CC#C)Cl)O)O)O[C@@]%17([H])[C@H](O)[C@@H](O)[C@@](C(CO)O)([H])O%17",
+    "mass": 2261.89093,
+    "formula": "C107H154Cl3NO44"
+   }
+  ],
+  "taxonomy": {
+   "name": "Prymnesium parvum 12B1",
+   "ncbiTaxId": 97485
+  },
+  "retirement_reasons": [
+   "Invalid locus information PRJNA807128"
+  ]
+ }
+]
