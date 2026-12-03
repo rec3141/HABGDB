@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T21:51:32Z",
+  "fetched_at": "2026-12-03T22:27:11Z",
   "files": {
     "mibig_4.0_hab.json": {
       "url": "https://dl.secondarymetabolites.org/mibig/mibig_json_4.0.tar.gz",
@@ -32,6 +32,11 @@
     "toxgdb_inventory.json": {
       "url": "https://raw.githubusercontent.com/rec3141/TOXGDB/main/hab_inventory.json",
       "sha256": "7d1ce07e296498d495c902df4f68bec40f165c9f812b80be768c3c03c83fc3f2"
+    },
+    "haedat_syndromes.json": {
+      "url": "https://haedat.iode.org/browse-events/",
+      "syndromes": 8,
+      "total_events": 11787
     }
   }
 }

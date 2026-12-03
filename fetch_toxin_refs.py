@@ -6,6 +6,12 @@
                                (full records, all statuses incl. retired).
   data/toxgdb_inventory.json   TOXGDB's hab_inventory.json (per-reference
                                BGC tier counts), from github.com/rec3141/TOXGDB.
+  data/haedat_syndromes.json   HAEDAT's live syndrome vocabulary and event
+                               counts, scraped from its Browse Events filter
+                               panel. The IOC Toxins database stores HAEDAT
+                               eventSearch.php URLs, which 404 since HAEDAT
+                               moved to /browse-events/, so toxin_tiers.py
+                               builds its links from this instead.
   data/toxin_refs_fetch_log.json
 
 Run it to refresh the snapshot, then re-run toxin_tiers.py.
@@ -14,7 +20,9 @@ import argparse
 import hashlib
 import io
 import json
+import html
 import os
+import re
 import sys
 import tarfile
 import time
@@ -26,6 +34,7 @@ USER_AGENT = "HABGDB-fetch/1.0 (https://github.com/rec3141/HABGDB)"
 MIBIG_VERSION = "4.0"
 MIBIG_URL = f"https://dl.secondarymetabolites.org/mibig/mibig_json_{MIBIG_VERSION}.tar.gz"
 TOXGDB_URL = "https://raw.githubusercontent.com/rec3141/TOXGDB/main/hab_inventory.json"
+HAEDAT_BROWSE_URL = "https://haedat.iode.org/browse-events/"
 
 
 def http(url, timeout=300):
@@ -68,10 +77,30 @@ def main():
     log["files"]["toxgdb_inventory.json"] = {
         "url": TOXGDB_URL, "sha256": hashlib.sha256(raw).hexdigest()}
 
+    print("[fetch] HAEDAT syndrome vocabulary", file=sys.stderr)
+    page = http(HAEDAT_BROWSE_URL).decode("utf-8", "replace")
+    syndromes = []
+    for m in re.finditer(r'<a href="\?syndrome=(\d+)"[^>]*>(.*?)</a>', page, re.S):
+        text = [t for t in (x.strip() for x in
+                            re.split(r"<[^>]+>", html.unescape(m.group(2)))) if t]
+        label = text[0] if text else ""
+        count = next((int(x.replace(",", "")) for x in text[1:]
+                      if x.replace(",", "").isdigit()), None)
+        if label and not any(s["id"] == int(m.group(1)) for s in syndromes):
+            syndromes.append({"id": int(m.group(1)), "label": label, "events": count})
+    if len(syndromes) < 5:
+        sys.exit(f"parsed only {len(syndromes)} HAEDAT syndromes; the filter panel changed")
+    syndromes.sort(key=lambda s: s["id"])
+    with open(os.path.join(args.outdir, "haedat_syndromes.json"), "w") as f:
+        json.dump({"source": HAEDAT_BROWSE_URL, "syndromes": syndromes}, f, indent=1)
+    log["files"]["haedat_syndromes.json"] = {
+        "url": HAEDAT_BROWSE_URL, "syndromes": len(syndromes),
+        "total_events": sum(s["events"] or 0 for s in syndromes)}
+
     with open(os.path.join(args.outdir, "toxin_refs_fetch_log.json"), "w") as f:
         json.dump(log, f, indent=2)
-    print(f"[fetch] MIBiG {len(kept)}/{n} records kept; TOXGDB inventory saved",
-          file=sys.stderr)
+    print(f"[fetch] MIBiG {len(kept)}/{n} records kept; TOXGDB inventory saved; "
+          f"{len(syndromes)} HAEDAT syndromes", file=sys.stderr)
 
 
 if __name__ == "__main__":

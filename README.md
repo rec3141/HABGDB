@@ -103,7 +103,7 @@ across the reference databases, one row per group:
 |---|---|
 | IOC Toxins DB | compounds in the group, and how many carry a structure, a formula, a CAS number or a named producer |
 | IOC HAB list notes | HAB-list species whose IOC "Harmful effects and toxins" note names the toxin, found with the same WoRMS note search SHARK4R uses for the non-toxic list |
-| HAEDAT | the HAEDAT event id or event-search link the Toxins database carries |
+| HAEDAT events | event counts and links for the syndrome(s) the toxin causes, built against HAEDAT's current Browse Events interface (see below) |
 | MIBiG 4.0 | biosynthetic gene clusters whose compounds match the group, with organism and status; retired entries are shown but not counted |
 | TOXGDB | the BGC reference and its per-sequence tier counts |
 | Producers | every producer species from both IOC sources, counted by HABGDB species tier |
@@ -132,6 +132,25 @@ yessotoxin, palytoxin and the rest) sits in C–E: no gene cluster is known
 for any of them, and their producers have few assembled genomes. The IOC
 Toxins database names a producer for only 18 groups, so most producer
 links come from the HAB-list notes.
+
+### HAEDAT links
+
+The IOC Toxins database's `haedat_identifier` field is unusable as given.
+Of its 16 values, 15 are HAEDAT `eventSearch.php` search URLs, which now
+404 because HAEDAT has moved to `/browse-events/`, and three of those are
+truncated at 100 characters mid-parameter by the upstream column. Only one
+value is an actual event id (`NO-19-025`, for the Norwegian
+*Chrysochromulina leadbeateri* event).
+
+So the links are generated rather than passed through. `fetch_toxin_refs.py`
+snapshots HAEDAT's syndrome vocabulary and event counts from its Browse
+Events filter panel into `data/haedat_syndromes.json`, and each toxin group
+is linked to the syndromes it causes: the IOC compound field
+`human_toxic_syndrome` mapped to HAEDAT's syndrome ids
+(`IOC_SYNDROME_TO_HAEDAT` in `toxin_tiers.py`, needed because the wording
+differs — IOC's "Paralytical Shellfish Poisoning" is HAEDAT's PSP), plus the
+CYANO syndrome for any group with a cyanobacterial producer. The raw
+upstream value is kept in the TSV and JSON as `ioc_haedat_raw`.
 
 Producers the toxin sources name at species rank but that are not on the
 IOC HAB list (*Vibrio cholerae*, *Phaeodactylum tricornutum*, …) are tiered

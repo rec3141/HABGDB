@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:10:14Z",
+  "generated_at": "2026-12-03T22:28:12Z",
   "tiers": {
     "A": "Complete gene cluster",
     "B": "Partial / unverified gene cluster",
@@ -24,8 +24,16 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
       ],
       "human_syndromes": [],
@@ -97,6 +105,9 @@
       "n_producers": 63,
       "n_producers_toxins_db": 3,
       "n_producers_hab_notes": 60,
+      "producer_classes": [
+        "Cyanophyceae"
+      ],
       "producer_tier_counts": {
         "A": 34,
         "B": 1,
@@ -700,8 +711,16 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [
         "BGC0000017"
@@ -732,6 +751,9 @@
       "n_producers": 21,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 21,
+      "producer_classes": [
+        "Cyanophyceae"
+      ],
       "producer_tier_counts": {
         "A": 11,
         "B": 1,
@@ -943,8 +965,22 @@
       "ioc_with_structure": 3,
       "ioc_with_formula": 3,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [
+        {
+          "id": 6,
+          "label": "Paralytic Shellfish Poisoning (PSP)",
+          "events": 3513,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=6"
+        },
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?searchtext[syndromeID]=6"
       ],
       "human_syndromes": [
@@ -982,6 +1018,10 @@
       "n_producers": 30,
       "n_producers_toxins_db": 6,
       "n_producers_hab_notes": 28,
+      "producer_classes": [
+        "Cyanophyceae",
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 13,
         "B": 3,
@@ -1278,8 +1318,16 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [
@@ -1320,6 +1368,9 @@
       "n_producers": 10,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 10,
+      "producer_classes": [
+        "Cyanophyceae"
+      ],
       "producer_tier_counts": {
         "A": 3,
         "B": 0,
@@ -1432,8 +1483,16 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [
         "BGC0000978"
@@ -1497,6 +1556,9 @@
       "n_producers": 13,
       "n_producers_toxins_db": 2,
       "n_producers_hab_notes": 11,
+      "producer_classes": [
+        "Cyanophyceae"
+      ],
       "producer_tier_counts": {
         "A": 9,
         "B": 0,
@@ -1644,8 +1706,16 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [
         "BGC0000384"
@@ -1670,6 +1740,9 @@
       "n_producers": 2,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 2,
+      "producer_classes": [
+        "Cyanophyceae"
+      ],
       "producer_tier_counts": {
         "A": 1,
         "B": 0,
@@ -1713,8 +1786,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [
@@ -1757,6 +1831,7 @@
       "n_producers": 0,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 0,
+      "producer_classes": [],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -1778,8 +1853,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [
         "BGC0002148"
@@ -1821,6 +1897,7 @@
       "n_producers": 0,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 0,
+      "producer_classes": [],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -1842,8 +1919,16 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [
+        {
+          "id": 1,
+          "label": "Amnesic Shellfish Poisoning (ASP)",
+          "events": 608,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=1"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
       ],
       "human_syndromes": [
@@ -1889,6 +1974,9 @@
       "n_producers": 26,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 25,
+      "producer_classes": [
+        "Bacillariophyceae"
+      ],
       "producer_tier_counts": {
         "A": 3,
         "B": 8,
@@ -2147,8 +2235,16 @@
       "ioc_with_structure": 4,
       "ioc_with_formula": 11,
       "ioc_with_cas": 2,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -2160,6 +2256,10 @@
       "n_producers": 4,
       "n_producers_toxins_db": 1,
       "n_producers_hab_notes": 4,
+      "producer_classes": [
+        "Cyanophyceae",
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 1,
         "B": 0,
@@ -2222,8 +2322,16 @@
       "ioc_with_structure": 2,
       "ioc_with_formula": 2,
       "ioc_with_cas": 2,
+      "haedat_syndromes": [
+        {
+          "id": 6,
+          "label": "Paralytic Shellfish Poisoning (PSP)",
+          "events": 3513,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=6"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [
         "Paralytical Shellfish Poisoning"
       ],
@@ -2237,6 +2345,9 @@
       "n_producers": 3,
       "n_producers_toxins_db": 1,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 3,
         "B": 0,
@@ -2298,8 +2409,9 @@
       "ioc_with_structure": 4,
       "ioc_with_formula": 4,
       "ioc_with_cas": 3,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -2324,6 +2436,9 @@
       "n_producers": 1,
       "n_producers_toxins_db": 1,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Coccolithophyceae"
+      ],
       "producer_tier_counts": {
         "A": 1,
         "B": 0,
@@ -2355,8 +2470,16 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [
+        {
+          "id": 8,
+          "label": "Cyanobacterial Toxins (CYANO)",
+          "events": 572,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=8"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -2368,6 +2491,11 @@
       "n_producers": 16,
       "n_producers_toxins_db": 8,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Bacillariophyceae",
+        "Cyanophyceae",
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 6,
         "B": 2,
@@ -2549,8 +2677,22 @@
       "ioc_with_structure": 29,
       "ioc_with_formula": 47,
       "ioc_with_cas": 2,
+      "haedat_syndromes": [
+        {
+          "id": 2,
+          "label": "Ciguatera Fish Poisoning (CFP)",
+          "events": 4019,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=2"
+        },
+        {
+          "id": 7,
+          "label": "Azaspiracid Shellfish Poisoning (AZP)",
+          "events": 74,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=7"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=AZP&mapOnly=1"
       ],
       "human_syndromes": [
@@ -2567,6 +2709,9 @@
       "n_producers": 5,
       "n_producers_toxins_db": 3,
       "n_producers_hab_notes": 4,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 1,
@@ -2641,8 +2786,16 @@
       "ioc_with_structure": 3,
       "ioc_with_formula": 3,
       "ioc_with_cas": 2,
+      "haedat_syndromes": [
+        {
+          "id": 2,
+          "label": "Ciguatera Fish Poisoning (CFP)",
+          "events": 4019,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=2"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=CFP"
       ],
       "human_syndromes": [
@@ -2658,6 +2811,9 @@
       "n_producers": 11,
       "n_producers_toxins_db": 2,
       "n_producers_hab_notes": 9,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -2779,8 +2935,16 @@
       "ioc_with_structure": 4,
       "ioc_with_formula": 4,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [
+        {
+          "id": 4,
+          "label": "Neurotoxic Shellfish Poisoning (NSP)",
+          "events": 89,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=4"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "https://haedat.iode.org/browse-events/?q=karenia+brevis&nature=toxin&page=1"
       ],
       "human_syndromes": [
@@ -2796,6 +2960,9 @@
       "n_producers": 5,
       "n_producers_toxins_db": 2,
       "n_producers_hab_notes": 3,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 1,
@@ -2863,8 +3030,16 @@
       "ioc_with_structure": 4,
       "ioc_with_formula": 9,
       "ioc_with_cas": 8,
+      "haedat_syndromes": [
+        {
+          "id": 3,
+          "label": "Diarrhetic Shellfish Poisoning (DSP)",
+          "events": 2441,
+          "url": "https://haedat.iode.org/browse-events/?syndrome=3"
+        }
+      ],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?search=true&field=event&searchtext=DSP&mapOnly=1"
       ],
       "human_syndromes": [
@@ -2880,6 +3055,9 @@
       "n_producers": 18,
       "n_producers_toxins_db": 14,
       "n_producers_hab_notes": 10,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 2,
@@ -3079,8 +3257,9 @@
       "ioc_with_structure": 3,
       "ioc_with_formula": 4,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [
+      "ioc_haedat_raw": [
         "http://haedat.iode.org/eventSearch.php?searchtext%5Bspecies%5D%5B0%5D%5Btaxonomy%5D=0&searchtext%5Bs"
       ],
       "human_syndromes": [],
@@ -3094,6 +3273,9 @@
       "n_producers": 9,
       "n_producers_toxins_db": 9,
       "n_producers_hab_notes": 5,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3202,8 +3384,9 @@
       "ioc_with_structure": 1,
       "ioc_with_formula": 1,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3215,6 +3398,9 @@
       "n_producers": 7,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 7,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3300,8 +3486,9 @@
       "ioc_with_structure": 11,
       "ioc_with_formula": 11,
       "ioc_with_cas": 4,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3313,6 +3500,9 @@
       "n_producers": 1,
       "n_producers_toxins_db": 1,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3344,8 +3534,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3357,6 +3548,9 @@
       "n_producers": 8,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 8,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 1,
@@ -3451,8 +3645,9 @@
       "ioc_with_structure": 8,
       "ioc_with_formula": 8,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3464,6 +3659,9 @@
       "n_producers": 7,
       "n_producers_toxins_db": 4,
       "n_producers_hab_notes": 7,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3553,8 +3751,9 @@
       "ioc_with_structure": 8,
       "ioc_with_formula": 8,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3566,6 +3765,9 @@
       "n_producers": 3,
       "n_producers_toxins_db": 2,
       "n_producers_hab_notes": 2,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3616,8 +3818,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 8,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3629,6 +3832,9 @@
       "n_producers": 11,
       "n_producers_toxins_db": 5,
       "n_producers_hab_notes": 9,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 1,
@@ -3755,10 +3961,13 @@
       "ioc_with_structure": 2,
       "ioc_with_formula": 7,
       "ioc_with_cas": 1,
+      "haedat_syndromes": [],
       "haedat_event_ids": [
         "NO-19-025"
       ],
-      "haedat_links": [],
+      "ioc_haedat_raw": [
+        "NO-19-025"
+      ],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3770,6 +3979,10 @@
       "n_producers": 2,
       "n_producers_toxins_db": 2,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Coccolithophyceae",
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3810,8 +4023,9 @@
       "ioc_with_structure": 2,
       "ioc_with_formula": 2,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3823,6 +4037,9 @@
       "n_producers": 1,
       "n_producers_toxins_db": 1,
       "n_producers_hab_notes": 0,
+      "producer_classes": [
+        "Dinophyceae"
+      ],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3854,8 +4071,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3867,6 +4085,7 @@
       "n_producers": 0,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 0,
+      "producer_classes": [],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3888,8 +4107,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3901,6 +4121,7 @@
       "n_producers": 0,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 0,
+      "producer_classes": [],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,
@@ -3922,8 +4143,9 @@
       "ioc_with_structure": 0,
       "ioc_with_formula": 0,
       "ioc_with_cas": 0,
+      "haedat_syndromes": [],
       "haedat_event_ids": [],
-      "haedat_links": [],
+      "ioc_haedat_raw": [],
       "human_syndromes": [],
       "mibig_active_complete": [],
       "mibig_active_other": [],
@@ -3935,6 +4157,7 @@
       "n_producers": 0,
       "n_producers_toxins_db": 0,
       "n_producers_hab_notes": 0,
+      "producer_classes": [],
       "producer_tier_counts": {
         "A": 0,
         "B": 0,

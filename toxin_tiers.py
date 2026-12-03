@@ -11,7 +11,7 @@ microcystin entries all come from the mcy cluster).
 For every group it records what each database holds (the presence matrix):
 
   IOC Toxins   compounds in the IOC-UNESCO Toxins database, how many carry
-               a structure (InChIKey), a CAS number or a HAEDAT identifier
+               a structure, a formula or a CAS number
   MIBiG 4.0    biosynthetic gene clusters whose compounds match the group
                (data/mibig_4.0_hab.json, from fetch_toxin_refs.py)
   TOXGDB       the toxin's BGC reference and its per-sequence tier counts
@@ -101,6 +101,25 @@ TIER_META = {
 SPECIES_TIER_ORDER = "ABCDE"
 MIBIG_URL = "https://mibig.secondarymetabolites.org/repository/{acc}/index.html"
 
+# HAEDAT event search. The IOC Toxins database stores haedat_identifier values
+# that are mostly old eventSearch.php URLs, which 404 since HAEDAT moved to
+# /browse-events/ (and three of them are truncated at 100 characters by the
+# upstream column), so links are built here instead. The syndrome vocabulary
+# and event counts come from data/haedat_syndromes.json; the IOC compound
+# field human_toxic_syndrome names the syndrome, under slightly different
+# wording, and cyanobacterial producers add the CYANO syndrome.
+HAEDAT_EVENTS_URL = "https://haedat.iode.org/browse-events/?syndrome={id}"
+HAEDAT_SPECIES_URL = "https://haedat.iode.org/browse-events/?q={name}&nature=toxin"
+IOC_SYNDROME_TO_HAEDAT = {
+    "amnesic shellfish poisoning": 1,
+    "ciguatera poisoning": 2,
+    "diarrhetic shellfish poisoning": 3,
+    "neurotoxic shellfish poisoning": 4,
+    "paralytical shellfish poisoning": 6,
+    "azaspiracid shellfish poisoning": 7,
+}
+CYANO_SYNDROME_ID = 8
+
 
 def mibig_groups(rec):
     """Toxin groups whose regex matches any compound name in a MIBiG record."""
@@ -133,6 +152,8 @@ def build(args):
     mibig = json.load(open(os.path.join(args.data, "mibig_4.0_hab.json")))
     toxgdb = {t["id"]: t for t in json.load(open(os.path.join(args.data, "toxgdb_inventory.json")))["toxins"]}
     inv = json.load(open(args.species_json))
+    haedat_syn = {s["id"]: s for s in
+                  json.load(open(os.path.join(args.data, "haedat_syndromes.json")))["syndromes"]}
 
     # AphiaID (incl. merged ones) → species inventory row
     by_aphia = {}
@@ -150,13 +171,23 @@ def build(args):
     taxlist = hi.read_tsv(os.path.join(args.data, "ioc_hab_taxlist.tsv"))
     resolve = hi.accepted_resolver(taxlist)
     rank_of = {r["AphiaID"]: (r.get("taxonRank") or "").lower() for r in taxlist}
+    class_of = {r["AphiaID"]: (r.get("Class") or "").strip() for r in taxlist}
+    class_by_name = {}
+    for r in taxlist:
+        for key in (r.get("ScientificName"), r.get("Genus")):
+            if key and (r.get("Class") or "").strip():
+                class_by_name.setdefault(key.strip(), r["Class"].strip())
 
     per = {g: {"compounds": [], "producers": {}, "sources": defaultdict(set),
-               "genus_producers": set(), "other_producers": set(), "mibig": []}
+               "genus_producers": set(), "other_producers": set(),
+               "producer_classes": set(), "mibig": []}
            for g in TOXIN_GROUPS}
 
     def add_producer(g, aid, name, rank, source):
         acc, _ = resolve(aid)
+        cls = class_of.get(acc) or class_of.get(aid) or class_by_name.get(name.split()[0] if name else "")
+        if cls:
+            per[g]["producer_classes"].add(cls)
         s = by_aphia.get(acc) or by_aphia.get(aid)
         if s:
             per[g]["producers"][s["scientific_name"]] = s
@@ -236,7 +267,22 @@ def build(args):
                               if p["genus_producers"] else "no producer named")
 
         syndromes = Counter(s for t in cs for s in (t.get("human_toxic_syndrome") or []))
-        haedat = {str(t["haedat_identifier"]).strip() for t in cs if t.get("haedat_identifier")}
+        raw_haedat = sorted({str(t["haedat_identifier"]).strip()
+                             for t in cs if t.get("haedat_identifier")})
+        syn_ids, unmapped = set(), []
+        for name in syndromes:
+            sid = IOC_SYNDROME_TO_HAEDAT.get(name.strip().lower())
+            if sid:
+                syn_ids.add(sid)
+            else:
+                unmapped.append(name)
+        if unmapped:
+            sys.exit(f"{g}: IOC syndrome(s) {unmapped} not in IOC_SYNDROME_TO_HAEDAT")
+        # Cyanophyceae among the producers (including the genus-level ones,
+        # whose class comes from the IOC taxlist) means HAEDAT's CYANO events.
+        if "Cyanophyceae" in p["producer_classes"] or any(
+                x.get("group") == "Cyanophyceae" for x in prods):
+            syn_ids.add(CYANO_SYNDROME_ID)
         rows.append({
             "tier": tier, "tier_reason": why, "toxin_group": g,
             "in_ioc_toxins": spec.get("ioc", True),
@@ -245,10 +291,14 @@ def build(args):
                                       or t.get("smiles") or t.get("molfile")),
             "ioc_with_formula": sum(1 for t in cs if t.get("formula")),
             "ioc_with_cas": sum(1 for t in cs if t.get("cas_number")),
-            # haedat_identifier holds either a HAEDAT event id (NO-19-025) or
-            # a HAEDAT event-search URL, depending on the compound.
-            "haedat_event_ids": sorted({h for h in haedat if not h.startswith("http")}),
-            "haedat_links": sorted({h for h in haedat if h.startswith("http")}),
+            "haedat_syndromes": [{"id": i, "label": haedat_syn[i]["label"],
+                                  "events": haedat_syn[i]["events"],
+                                  "url": HAEDAT_EVENTS_URL.format(id=i)}
+                                 for i in sorted(syn_ids) if i in haedat_syn],
+            # Event ids the IOC database carries (most values are stale search
+            # URLs instead, kept verbatim as provenance in ioc_haedat_raw).
+            "haedat_event_ids": [h for h in raw_haedat if not h.startswith("http")],
+            "ioc_haedat_raw": raw_haedat,
             "human_syndromes": sorted(syndromes),
             "mibig_active_complete": [m["accession"] for m in mib_complete],
             "mibig_active_other": [m["accession"] for m in mib_active if m not in mib_complete],
@@ -260,6 +310,7 @@ def build(args):
             "n_producers": len(prods),
             "n_producers_toxins_db": sum(1 for x in prods if "toxins_db" in p["sources"][x["scientific_name"]]),
             "n_producers_hab_notes": sum(1 for x in prods if "hab_notes" in p["sources"][x["scientific_name"]]),
+            "producer_classes": sorted(p["producer_classes"]),
             "producer_tier_counts": {k: prod_tiers.get(k, 0) for k in SPECIES_TIER_ORDER},
             "best_producer_tier": best_prod,
             "producers": [{"scientific_name": s["scientific_name"], "tier": s["tier"],
@@ -275,7 +326,8 @@ def build(args):
 
 def write_tsv(path, rows):
     cols = ["tier", "toxin_group", "in_ioc_toxins", "ioc_compounds", "ioc_with_structure",
-            "ioc_with_cas", "ioc_with_formula", "haedat_event_ids", "haedat_links", "human_syndromes", "n_producers_toxins_db",
+            "ioc_with_cas", "ioc_with_formula", "haedat_syndromes", "haedat_event_ids",
+            "ioc_haedat_raw", "human_syndromes", "n_producers_toxins_db",
             "n_producers_hab_notes", "mibig_active_complete",
             "mibig_active_other", "mibig_retired", "toxgdb_ref", "toxgdb_tiers",
             "n_producers", "best_producer_tier", "producer_tier_counts", "producers",
@@ -286,12 +338,21 @@ def write_tsv(path, rows):
         if isinstance(v, dict):
             return " ".join(f"{k}:{n}" for k, n in v.items() if n)
         if isinstance(v, list):
-            return ";".join(x["scientific_name"] + f"[{x['tier']}]" if isinstance(x, dict) else str(x) for x in v)
+            return ";".join(
+                (x["scientific_name"] + f"[{x['tier']}]" if "scientific_name" in x
+                 else f"{acronym(x['label'])}:{x['events']}") if isinstance(x, dict) else str(x)
+                for x in v)
         return str(v)
     with open(path, "w", encoding="utf-8") as fh:
         fh.write("\t".join(cols) + "\n")
         for r in rows:
             fh.write("\t".join(fmt(r[c]) for c in cols) + "\n")
+
+
+def acronym(label):
+    """'Paralytic Shellfish Poisoning (PSP)' → 'PSP'; else the label itself."""
+    m = re.search(r"\(([A-Z]+)\)\s*$", label)
+    return m.group(1) if m else label
 
 
 def badge(text, color, title=""):
@@ -314,12 +375,14 @@ def write_html(path, rows, intro):
                f'{r["n_producers_toxins_db"]} producers</div>'
                ) if r["in_ioc_toxins"] else '<span class="muted">not listed</span>'
         notes = str(r["n_producers_hab_notes"]) if r["n_producers_hab_notes"] else ""
+        haedat = "".join(
+            f'<div><a href="{e(h["url"])}" title="{e(h["label"])}: '
+            f'{h["events"]:,} HAEDAT events">{e(acronym(h["label"]))}</a> '
+            f'<span class="muted small">{h["events"]:,}</span></div>'
+            for h in r["haedat_syndromes"])
         if r["haedat_event_ids"]:
-            haedat = "<br>".join(e(i) for i in r["haedat_event_ids"])
-        elif r["haedat_links"]:
-            haedat = f'<a href="{e(r["haedat_links"][0])}" title="HAEDAT event search">search</a>'
-        else:
-            haedat = ""
+            haedat += ('<div class="muted small">event '
+                       + ", ".join(e(i) for i in r["haedat_event_ids"]) + "</div>")
         mib = []
         for m in r["mibig"]:
             colr = ("#047857" if m["status"] == "active" and m["completeness"] == "complete"
@@ -348,7 +411,7 @@ def write_html(path, rows, intro):
         trs.append(
             f'<tr><td>{badge(r["tier"], col, lab)}</td>'
             f'<td><b>{e(r["toxin_group"])}</b><div class="muted small">{e("; ".join(r["human_syndromes"]))}</div></td>'
-            f'<td class="right">{ioc}</td><td class="right">{notes}</td><td class="center">{haedat}</td>'
+            f'<td class="right">{ioc}</td><td class="right">{notes}</td><td class="small">{haedat}</td>'
             f'<td>{"".join(f"<div>{x}</div>" for x in mib)}</td><td>{tg}</td><td>{prod}</td>'
             f'<td class="small muted">{e(r["tier_reason"])}</td></tr>')
     legend = "".join(f'<tr><td>{badge(k, c)}</td><td>{lab}</td></tr>' for k, (lab, c) in TIER_META.items())
@@ -379,7 +442,7 @@ def write_html(path, rows, intro):
 <div class="meta">{intro}</div>
 <div class="tier-summary">{pills}</div>
 <div class="scroll"><table>
-<thead><tr><th>Tier</th><th>Toxin group</th><th class="right" title="Compounds in the IOC-UNESCO Toxins database">IOC Toxins DB</th><th class="right" title="HAB-list species whose IOC toxin note mentions this toxin">IOC HAB list notes</th><th>HAEDAT</th>
+<thead><tr><th>Tier</th><th>Toxin group</th><th class="right" title="Compounds in the IOC-UNESCO Toxins database">IOC Toxins DB</th><th class="right" title="HAB-list species whose IOC toxin note mentions this toxin">IOC HAB list notes</th><th title="HAEDAT event counts for the syndrome(s) this toxin causes">HAEDAT events</th>
 <th>MIBiG 4.0 BGC</th><th>TOXGDB</th><th>Producers (species tier)</th><th>Why this tier</th></tr></thead>
 <tbody>{"".join(trs)}</tbody></table></div>
 <h2>Tier definitions</h2>

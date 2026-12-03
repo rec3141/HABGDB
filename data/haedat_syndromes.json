@@ -1,0 +1,45 @@
+{
+ "source": "https://haedat.iode.org/browse-events/",
+ "syndromes": [
+  {
+   "id": 1,
+   "label": "Amnesic Shellfish Poisoning (ASP)",
+   "events": 608
+  },
+  {
+   "id": 2,
+   "label": "Ciguatera Fish Poisoning (CFP)",
+   "events": 4019
+  },
+  {
+   "id": 3,
+   "label": "Diarrhetic Shellfish Poisoning (DSP)",
+   "events": 2441
+  },
+  {
+   "id": 4,
+   "label": "Neurotoxic Shellfish Poisoning (NSP)",
+   "events": 89
+  },
+  {
+   "id": 5,
+   "label": "Other Effects",
+   "events": 471
+  },
+  {
+   "id": 6,
+   "label": "Paralytic Shellfish Poisoning (PSP)",
+   "events": 3513
+  },
+  {
+   "id": 7,
+   "label": "Azaspiracid Shellfish Poisoning (AZP)",
+   "events": 74
+  },
+  {
+   "id": 8,
+   "label": "Cyanobacterial Toxins (CYANO)",
+   "events": 572
+  }
+ ]
+}
