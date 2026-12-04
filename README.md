@@ -44,6 +44,7 @@ unaccepted names. The species filter is applied downstream.
 | [`habgdb_inventory.{tsv,json}`](habgdb_inventory.tsv) | Machine-readable versions. The JSON also carries the snapshot log, the NCBI name-match counts and the toxin producers missing from the species list |
 | [`habgdb_toxin_tiers.html`](habgdb_toxin_tiers.html) | Per-toxin-group tier list and database presence matrix (see below) |
 | [`habgdb_toxin_tiers.{tsv,json}`](habgdb_toxin_tiers.tsv) | Machine-readable versions, with every MIBiG entry and producer per group |
+| [`notes_toxin_gene_discovery.html`](notes_toxin_gene_discovery.html) | Hand-written notes: how to find biosynthetic genes for the tier C–E toxin groups (see below) |
 | [`toxin_tiers.py`](toxin_tiers.py) | Builds the toxin tier list; `TOXIN_GROUPS` holds the per-group search terms |
 | [`fetch_toxin_refs.py`](fetch_toxin_refs.py) | Snapshots MIBiG 4.0 (HAB-relevant records) and TOXGDB's inventory into `data/` |
 | [`habgdb_toxins.tsv`](habgdb_toxins.tsv) | One row per IOC toxin: group, name, CAS, formula, InChIKey, HAEDAT id, syndromes, producer species (AphiaIDs) and the matching TOXGDB reference |
@@ -151,6 +152,21 @@ is linked to the syndromes it causes: the IOC compound field
 differs — IOC's "Paralytical Shellfish Poisoning" is HAEDAT's PSP), plus the
 CYANO syndrome for any group with a cyanobacterial producer. The raw
 upstream value is kept in the TSV and JSON as `ioc_haedat_raw`.
+
+### Finding the genes for tiers C–E
+
+[`notes_toxin_gene_discovery.html`](notes_toxin_gene_discovery.html) is the
+companion to the tier table: 20 of the 29 groups are in C–E, so what would it
+take to move them up? Survey notes of 2026-12-04, hand-written rather than
+generated. The short answer is that the 2025–2026 co-folding and interaction
+models are not the lever — structure-based remote homology search
+(ProstT5 → Foldseek → Folddisco, unioned with the HMMs rather than replacing
+them) is the useful part of that cohort, and length-unbiased long-read RNA-seq
+matters more than any model, since the bottleneck is recovering a full-length
+giant-PKS transcript at all. Every claim is graded by provenance, and two open
+questions are named: NaPDoS2, and whether the MMETSP libraries were poly-A
+selected (which also bears on how much the crowded Tier C of the species
+inventory is worth for gene discovery).
 
 Producers the toxin sources name at species rank but that are not on the
 IOC HAB list (*Vibrio cholerae*, *Phaeodactylum tricornutum*, …) are tiered
